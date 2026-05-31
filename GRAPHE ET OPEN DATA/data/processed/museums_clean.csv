@@ -1,0 +1,87 @@
+id,name,category,subcategory,address,postcode,city,opening_hours,website,phone,fee,wheelchair,visit_minutes,score,latitude,longitude
+node/130102845,Musée de l'Armée (Les Invalides),museum,museum,129 Rue de Grenelle,75007,Paris,Nov-Mar: Mo-Su 10:00-17:00; Apr-Oct: Mo-Su 10:00-18:00; Apr-Sep: Tu 21:00+; Jan 1 off; May 1 off; Dec 25 off,http://www.musee-armee.fr/,+33 1 44 42 38 77,"full:12;discount:10;free: under 26, handicap, press, unemployment",yes,150,10,48.8570374,2.3118779
+node/247584452,Musée des Arts Décoratifs,museum,museum,107 Rue de Rivoli,75001,,,https://madparis.fr/musee-des-arts-decoratifs,+33 1 44 55 57 50,,limited,120,10,48.8631692,2.3329513
+node/247618453,Musée des Arts et Métiers,museum,museum,60 Rue Réaumur,75003,,Tu-Th 10:00-18:00; Fr 10:00-21:00; Sa-Su 10:00-18:00,https://www.arts-et-metiers.net,+33 1 53 01 82 20,yes,yes,120,10,48.8660977,2.3554138
+node/251318666,Musée national Gustave Moreau,museum,museum,14 Rue Catherine de La Rochefoucauld,,,,https://musee-moreau.fr,+33 1 48 74 38 50,,,60,10,48.8778955,2.3345468
+node/251851363,Musée Grévin,museum,museum,10 Boulevard Montmartre,75009,Paris,"Mo-Fr 09:30-18:30; Sa,Su 09:30-19:00",https://www.grevin.com/,+33 1 47 70 85 05,yes,yes,90,10,48.8718365,2.3420974
+node/252211317,Musée Edith Piaf,museum,museum,5 Rue Camille Crespin du Gast,75011,Paris,"Mo-We 13:00-18:00; Th 10:00-12:00 ""mandatory reservation by phone""",https://www.parisinfo.com/musee-monument-paris/71402/Musee-Edith-Piaf,+33 1 43 55 52 72,yes,,120,10,48.8662368,2.3817367
+node/252970813,Espace Dali,museum,museum,11 Rue Poulbot,,,Mo-Su 10:00-18:00,https://www.daliparis.com,+33142644010,,,120,10,48.88648,2.3399022
+node/253065826,Cité des Sciences et de l'Industrie,museum,museum,30 Avenue Corentin Cariou,75019,Paris,Tu-Sa 10:00-18:00; Su 10:00-19:00,https://www.cite-sciences.fr/,+33 1 40 05 70 00,yes,yes,180,10,48.8957518,2.3879761
+node/254033221,Maison de Victor Hugo,museum,museum,6 Place des Vosges,75004,Paris,Tu-Su 10:00-18:00,https://www.maisonsvictorhugo.paris.fr/paris,+33 1 42 72 10 16,no,no,60,10,48.854799,2.3661358
+node/323911913,Maison européenne de la Photographie,museum,museum,5-7 Rue de Fourcy,75004,Paris,We-Su 11:00-20:00,https://www.mep-fr.org/,+33 1 44 78 75 00,yes,limited,120,10,48.8551205,2.3589562
+node/410272989,Cité des Enfants (5-12 ans),museum,museum,,,,,https://www.cite-sciences.fr/fr/au-programme/expos-permanentes/la-cite-des-enfants,,yes,yes,120,10,48.8957352,2.3886935
+node/493870538,Les Catacombes de Paris,museum,museum,1 Avenue du Colonel Henri Rol Tanguy,75014,Paris,Tu-Su 09:45-20:30,https://www.catacombes.paris.fr,+33 1 43224763,yes,no,120,10,48.8337439,2.3322925
+node/910390736,Conciergerie,museum,museum,2 Boulevard du Palais,75001,,Mo-Su 09:30-18:00,https://www.paris-conciergerie.fr,,yes,,120,10,48.8559492,2.3460263
+node/975987576,Musée du Vin,museum,museum,5 Square Charles Dickens,75016,Paris,,http://museeduvinparis.com,+33145256326,yes,,120,10,48.8575222,2.284569
+node/993828548,Musée de la Poste,museum,museum,34 Boulevard de Vaugirard,,,Mo-Sa 10:00-18:00,https://www.museedelaposte.fr,+33 1 42 79 24 24,,yes,120,10,48.8414555,2.317219
+node/993828560,Galerie-musée Baccarat,museum,museum,11 Place des États-Unis,,,closed,https://www.baccarat.fr/fr/univers-baccarat/musees/gallery-opening-hours.htm,+33 1 40 22 11 00,,yes,120,10,48.8677391,2.2936393
+node/1142933435,Musée du Service de Santé des Armées,museum,museum,,,,"Jan-Jul,Sep-Dec: Tu-Su 11:00-18:00; Jan 01,May 01,Dec 25 off",,,,,120,10,48.8403652,2.3414281
+node/1209893702,Musée du chocolat,museum,museum,28 Boulevard de Bonne Nouvelle,75010,Paris,Mo-Su 10:00-18:00,https://www.museeduchocolat.fr,+33 1 42 29 68 60,yes,yes,120,10,48.870585,2.3500955
+node/1296750671,Cité de l'Architecture et du Patrimoine,museum,museum,1 Place du Trocadéro et du 11 Novembre 1918,75016,Paris,"Mo,We,Fr,Sa,Su 11:00-19:00; Th 11:00-21:00",https://www.citedelarchitecture.fr,+33158515200,yes,limited,120,10,48.8628901,2.288981
+node/1296754169,Musée de la Marine,museum,museum,,,,"Mo,We,Th,Fr 11:00-18:00; Sa,Su 11:00-19:00; May 1 off; Dec 25 off; Jan 1 off; Tu off",http://www.musee-marine.fr,+33 1 53 65 69 69;+33 1 53 65 69 53,yes,yes,90,10,48.8618163,2.2873421
+node/1336873192,Musée de la Franc-Maçonnerie,museum,museum,16 Rue Cadet,,,"Tu-Fr 10:00-12:30,14:00-18:00; Sa 10:00-13:00,14:00-19:00; Su 10:00-12:30,14:00-18:00",http://www.museefm.org,+33 1 45 23 20 92,yes,yes,120,10,48.8749151,2.3431481
+node/1367996793,Espace des Sciences Pierre-Gilles de Gennes,museum,museum,,,,Tu-Sa 14:00-17:00,https://www.espgg.org,,no,,120,10,48.8411575,2.3473052
+node/1399910027,Fondation Le Corbusier,museum,museum,10 Square du Docteur Blanche,75016,Paris,Tu-Sa 10:00-18:00; Mo 13:30-18:00,https://www.fondationlecorbusier.fr,+33 1 42 88 41 53,yes,limited,120,10,48.8519022,2.2652413
+node/1399929421,Musée de la Contrefaçon,museum,museum,Rue de la Faisanderie,75116,Paris,Tu-Su 14:00-17:30,,,yes,,120,10,48.8703234,2.2765175
+node/1419519631,Pavillons de Bercy,museum,museum,53 Avenue des Terroirs de France,75012,Paris,,https://arts-forains.com,+33 1 43 40 16 22,yes,limited,120,10,48.8327663,2.3893382
+node/1426016793,Musée Adam Mickiewicz,museum,museum,6 Quai d'Orléans,,,"Tu-Fr 10:00-13:00, 14:00-18:00; Sa 10:00-18:00",http://www.ibpp.eu,+33 1 55 42 83 89,no,,120,10,48.8513494,2.355588
+node/1426089606,Musée Clemenceau,museum,museum,8 Rue Benjamin Franklin,75016,Paris,Tu-Sa 14:00-17:30,https://musee-clemenceau.fr/,+33 1 45 20 53 41,yes,,120,10,48.8591945,2.285142
+node/1426093837,Musée-Librairie du Compagnonnage,museum,museum,10 Rue Mabillon,,,Tu-Fr 14:00-18:00,http://www.compagnons.org,+33 1 43 26 25 03,no,,120,10,48.8522269,2.335005
+node/1426135888,Musée Valentin Haüy,museum,museum,5 Rue Duroc,,,,https://www.avh.asso.fr,+331 44 49 27 27,,,120,10,48.8476741,2.3140391
+node/1426176059,Musée d'Histoire de la Médecine,museum,museum,12 Rue de l'École de Médecine,,,"Mo-We,Fr,Sa 14:00-17:30",https://u-paris.fr/musee-de-lhistoire-de-la-medecine,,,,120,10,48.8513247,2.3409022
+node/1426215340,Musée Maillol,museum,museum,59-61 Rue de Grenelle,75007,Paris,,https://www.museemaillol.com,+33 1 42 22 59 58,yes,limited,120,10,48.8547723,2.3249025
+node/1426245245,Musée de Minéralogie,museum,museum,60 Boulevard Saint-Michel,,,"Tu-Fr 13:30-18:00; Sa 10:00-12:30,14:00-17:00",https://www.musee.minesparis.psl.eu,+33140519290,yes,limited,120,10,48.8453935,2.3394599
+node/1426245253,Musée Moissan,museum,museum,,,,"""Entrée sur Rdv ou durant les journées du patrimoine""",,,no,,120,10,48.8434624,2.3362665
+node/1426281644,Bibliothèque-Musée de l'Opéra,museum,museum,8 Rue Scribe,75009,Paris,Mo-Su 10:00-17:00,https://www.bnf.fr,+33153793747,yes,yes,120,10,48.871882,2.331212
+node/1426816232,Musée de la Préfecture de police,museum,museum,4 Rue de la Montagne Sainte-Geneviève,75005,Paris,,https://www.prefecturedepolice.interieur.gouv.fr/musee,+33144415250,no,,120,10,48.8494311,2.3483534
+node/1913411918,Trésor de Notre-Dame,museum,museum,,,,Mo-Fr 09:30-18:00; Sa 09:30-18:30; Su 13:30-18:30,https://www.notredamedeparis.fr/visiter/visiter-le-tresor,,yes,limited,120,10,48.8526313,2.3500601
+node/2486352415,Art Ludique - Le Musée,museum,museum,,,,"Mo-Th 11:00-19:00; Fr 11:00-22:00; Sa,Su 10:00-20:00",http://www.artludique.com,,,,120,10,48.8405179,2.3703276
+node/2526898729,Collection des minéraux,museum,museum,4 Place Jussieu,,,Tu-Sa 13:00-18:00; Su off;Mo off,http://collection-mineraux.sorbonne-universite.fr/fr/index.html,,yes,,120,10,48.8475408,2.3548406
+node/3303412973,Musée de l'Ordre de la Libération,museum,museum,129 Rue de Grenelle,75007,Paris,"Apr 01-Oct 31: Mo-Su 10:00-18:00; Nov 01,Mar 31: Mo-Su 10:00-17:00",https://www.ordredelaliberation.fr/fr_doc/musee.html,,"full:12;discount:10;free: under 26, handicap, press, unemployment",yes,120,10,48.8556933,2.311332
+node/3303412974,Musée des Plans-Reliefs,museum,museum,129 Rue de Grenelle,75007,Paris,Oct-Mar: Mo-Su 10:00-17:00; Apr-Sep: Mo-Su 10:00-18:00; Mo[1] off; Jan 1 off; May 1 off; Nov 1 off; Dec 25 off,https://www.museedesplansreliefs.culture.fr/,+33 1 45 51 95 05,full:9.5;discount:7.5,yes,120,10,48.8564589,2.3132374
+node/3787532339,Musée de l'Homme,museum,museum,,,,"We-Mo,PH 10:00-18:00",,,yes,yes,120,10,48.8620467,2.2876525
+node/3882655722,Cité des Enfants (2-7 ans),museum,museum,,,,,https://www.cite-sciences.fr/fr/au-programme/expos-permanentes/la-cite-des-enfants,,yes,,120,10,48.8961521,2.3880996
+node/4249899936,Musée en Herbe,museum,museum,,,,Mo-Su 10:00-19:00,,,yes,yes,120,10,48.8601457,2.3421021
+node/4664509356,Musée des Archives nationales,museum,museum,60 Rue des Francs Bourgeois,75003,Paris,"Mo,We-Fr 10:00-17:30, Sa,Su 14:00-17:30",https://www.archives-nationales.culture.gouv.fr/le-musee-des-archives-nationales,,no,,120,10,48.8604503,2.3578119
+node/4679772363,Musée Boleslas Biegas,museum,museum,6 Quai d'Orléans,,,"Tu-Fr 10:00-13:00, 14:00-18:00; Sa 10:00-18:00",https://ibpp.eu/,+33 1 55 42 83 89,no,,120,10,48.8513131,2.35562
+node/4908819676,Musée National de l'Histoire de l'Immigration,museum,museum,293 Avenue Daumesnil,75012,,Tu-Fr 10:00-17:30; Sa-Su 10:00-19:00,https://www.histoire-immigration.fr,+33 1 53 59 58 60,yes,,120,10,48.8351424,2.4093613
+node/5304864568,Musée de la Musique,museum,museum,221 Avenue Jean Jaurès,75019,Paris,"Tu-Fr 12:00-18:00; Sa,Su 10:00-18:00",,,yes,yes,120,10,48.8901928,2.393712
+node/5504182322,Musée de la psychiatrie et des neurosciences,museum,museum,1 Rue Cabanis,75014,,,https://musee.mahhsa.fr,+33145658696,,no,120,10,48.8297287,2.3400182
+node/5880925982,Musée du papillon,museum,museum,,,,,,,,,120,10,48.8651689,2.4076338
+node/6548929685,Cité de l'Économie,museum,museum,1 Place du Général Catroux,75017,Paris,"Tu-Fr,Su 10:00-18:00, Sa 10:00-19:00",https://www.citeco.fr/,,yes,,120,10,48.8818908,2.3106965
+node/6860970815,Le Musée du Fumeur,museum,museum,,,,Mo-Sa 12:30-19:30,https://www.museedufumeur.net/,+33146590551,yes,limited,120,10,48.8586455,2.382222
+node/7243243931,Musée du flipper,museum,museum,141 Rue du Mont Cenis,75018,Paris,Sa-Su 14:30,http://pinball-gallery.com,+33 1 42 59 95 38,yes,,120,10,48.8973362,2.3467198
+node/7552537853,Musée de la Magie,museum,museum,11 Rue Saint-Paul,,,,http://www.museedelamagie.com,,,,120,10,48.8531207,2.361167
+node/8100021822,Mundolingua,museum,museum,10 Rue Servandoni,,,,https://www.mundolingua.org,,no,,120,10,48.8501854,2.3346494
+node/8101192510,Little Villette,museum,museum,221 Avenue Jean Jaurès,75019,Paris,Sa 14:30-18:30; Su 14:30-18:30,,,no,,120,10,48.8906392,2.3898159
+node/8555209092,Musée de l'illusion,museum,museum,98 Rue Saint-Denis,75001,,"Mo-We,Su 10:00-21:00; Th-Sa 10:00-22:00",https://museedelillusion.fr,+33 9 73 67 01 27,yes,limited,120,10,48.863307,2.3499796
+node/9212188092,Fondation Azzedine Alaïa,museum,museum,,,,,https://fondationazzedinealaia.org,,,yes,120,10,48.8575225,2.3550725
+node/9610301944,The Walled Off Hotel,museum,museum,44 Rue du Faubourg Montmartre,,,,https://www.walledoffhotel.paris,,yes,,120,10,48.8746674,2.3416609
+node/9610343418,Musée Banksy,museum,museum,44 Rue du Faubourg Montmartre,,,"Mo-Fr 12:00-20:15, Sa 10:00-20:15, Su 10:00-18:15",https://museebanksy.fr,+33 1 82 83 28 55,yes,yes,120,10,48.8746285,2.3417156
+node/9793127612,Europa Expérience,museum,museum,28 Place de la Madeleine,,,We-Mo 10:00-18:00,https://visiting.europarl.europa.eu/fr/visitor-offer/other-locations/europa-experience/paris,,no,yes,120,10,48.8707339,2.3258194
+node/10728056200,Lamar County Historical Museum,museum,museum,1009 West Kaufman Street,75460,Paris,Fr-Sa 10:00-16:00,http://lchsparistx.org/,,,,120,10,33.6592701,-95.5661904
+node/10728056201,Valley of the Caddo Museum and Cultural Center,museum,museum,1115 Bonham Street,75460,Paris,Fr-Sa 10:00-16:00,,,,,120,10,33.659863,-95.5670563
+node/10941387207,Grand Palais immersif,museum,museum,110 Rue de Lyon,,,Mo-Su 10:00-19:00,https://grandpalais-immersif.fr,,yes,yes,120,10,48.8512072,2.3704445
+node/11081169654,Maison Gainsbourg,museum,museum,14 Rue de Verneuil,,,,https://www.maisongainsbourg.fr,,yes,,120,10,48.8574457,2.3311429
+node/11126996661,Paradox Museum,museum,museum,30 Boulevard des Italiens,,,Mo-Fr 10:00-20:00; Sa-Su 10:00-21:00,https://www.paradoxmuseumparis.com,,yes,,120,10,48.8712146,2.3344291
+node/11148144370,Musée des égouts,museum,museum,Esplanade Habib Bourguiba,75007,Paris,"Tu-Su 10:00-17:00; Dec 25,Jan 01-Jan 15 closed",https://musee-egouts.paris.fr,+33 1 53 68 27 84,yes,yes,120,10,48.8626334,2.3025814
+node/11209951498,Musée social,museum,museum,5 Rue Las Cases,75007,,"Mo-Th 09:00-12:00, 14:00-18:00; Fr 09:00-12:00, 14:00-17:00",https://www.cedias.org/,+33 1 45 51 99 51,,,120,10,48.8578592,2.321811
+node/11229782554,Maison Poincaré,museum,museum,11 Rue Pierre et Marie Curie,75005,Paris,,https://www.ihp.fr/fr/musee-maison-poincare,,no,,120,10,48.8441489,2.3439751
+node/11259580512,Musée Curie,museum,museum,,,,We-Sa 13:00-17:00,https://musee.curie.fr/,+33156245533,no,,120,10,48.8442383,2.3447906
+node/12127746270,La Maison Elysée,museum,museum,88 Rue du Faubourg Saint-Honoré,,,Tu-Sa 11:00-18:30,https://www.elysee.fr/maison-elysee.fr,,,,120,10,48.8708455,2.3170121
+node/12139277959,Musée du Parfum Fragonard,museum,museum,9 Rue Scribe,,,Mo-Sa 09:00-17:30; Su 09:00-17:00,https://musee-parfum-paris.fragonard.com/le-musee,+33 1 47 42 04 56,no,,120,10,48.8715287,2.330216
+node/12272813918,Musée français de la radiologie et de l'imagerie médicale,museum,museum,47 Rue de la Colonie,75013,Paris,,https://www.radiologie.fr/musee-radiologie,+33 1 53 59 59 69,,,120,10,48.8242959,2.3481253
+node/12424734601,Musée Méliès,museum,museum,51 Rue de Bercy,,,,https://www.cinematheque.fr/musee-melies-la-magie-du-cinema.html,,yes,,120,10,48.8368258,2.3823836
+node/12424857994,Musée de l'Arc de Triomphe,museum,museum,Place Charles de Gaulle,75008,Paris,,https://www.paris-arc-de-triomphe.fr,,yes,no,120,10,48.8739094,2.2952454
+node/12424871812,Salle des traditions de la Garde républicaine,museum,museum,18 Boulevard Henri IV,,,,https://www.gendarmerie.interieur.gouv.fr,,,,120,10,48.8513463,2.3638643
+node/12424873849,Maison d'Auguste Comte,museum,museum,,,,,https://augustecomte.org/,,yes,,120,10,48.851041,2.3393342
+node/12770227249,Musée national Jean-Jacques Henner,museum,museum,43 Avenue de Villiers,,,"We-Mo,PH 11:00-18:00",https://musee-henner.fr,+33 1 47 63 42 73,yes,yes,120,10,48.8830349,2.3076969
+node/12977566999,Musée de la Légion d'Honneur et des Ordres de Chevalerie,museum,museum,2 Rue de la Légion d'Honneur,,,"We-Su 13:00-18:00; Jan 01,May 01,Aug 15,Nov 01,Dec 25 off",https://www.legiondhonneur.fr/fr,+33 1 40 62 84 25,no,,120,10,48.8602946,2.3247235
+node/13015583493,Phono Museum,museum,museum,53 Boulevard de Rochechouart,75009,,Th-Su 14:00-18:00,https://phonomuseum.fr,+33 680615937,yes,,120,10,48.8820921,2.3413277
+node/13020383327,Musée Hector Guimard,museum,museum,60 Rue Jean de la Fontaine,75016,Paris,,,,,,120,10,48.8506221,2.2708181
+node/13081265277,Pagoda Paris,museum,museum,48 Rue de Courcelles,,,,http://www.pagodaparis.com/,+33 1 45 61 06 93,,no,120,10,48.8766896,2.3076952
+node/13107824309,Espace Krajcberg,museum,museum,,,,Tu-Sa 14:00-18:00,https://www.espacekrajcberg.fr/,,,,120,10,48.84353,2.3216046
+node/13204344422,Astrolabe ESA HQ Visitor Center and Space Shop,museum,museum,6 Rue Mario Nikis,75015,,Mo-Th 10:00-18:00; Fr-Sa 10:00-14:00; Su off,https://www.esa.int/ESA_Multimedia/Images/2024/01/Inside_the_Astrolabe_exhibition_at_ESA_s_Paris_headquarters,,,yes,120,10,48.8484072,2.3041079
+node/13260320434,La maison des histoires,museum,museum,7 Cité de la Roquette,75011,Paris,,https://www.lamaisondeshistoires.com/bastille,,,yes,60,10,48.8547976,2.3742376
+node/13260353506,Fondation Cartier pour l'art contemporain,museum,museum,,,,,https://www.fondationcartier.com,,,,120,10,48.8621189,2.3382323
+node/13397808355,La Maison des histoires,museum,museum,13 Rue de Sèvres,75006,Paris,We-Su 09:30-18:30,https://www.lamaisondeshistoires.com/chantelivre,,,yes,60,10,48.8516688,2.3283045

@@ -1,0 +1,607 @@
+id,name,amenity,cuisine,primary_cuisine,address,opening_hours,website,phone,latitude,longitude
+way/54033785,Okito,restaurant,japanese,japanese,27 Quai de Grenelle,"Mo-Sa 12:00-14:30, 19:00-22:30",https://birhakeim.okito.fr/,,48.8529099,2.2868718
+way/79107033,Ukiyo Ramen,restaurant,japanese;ramen,japanese,6 Rue de Douai,"Mo-Su 12:00-14:30,19:00-22:30",https://ukiyoramen.fr,+33 1 73 74 85 02,48.8816025,2.3358135
+way/205012173,Tora,restaurant,japanese,japanese,,"18:30-23:00, Mo-Fr 11:30-14:30",,+33145427976,48.8279031,2.3155377
+node/256931651,Yotaro sushi,restaurant,japanese,japanese,,,,,48.8523799,2.4036853
+node/289437629,Kokohana,restaurant,japanese,japanese,,,,+33 1 45 62 15 68,48.8697776,2.3105917
+node/304964735,Sweet KT,restaurant,japanese,japanese,42 Rue de la Montagne Sainte-Geneviève,"18:00-22:45, Mo-Sa 11:00-15:30",,,48.8477383,2.3484392
+node/306911840,Matsuyama,restaurant,japanese,japanese,155 Rue Lecourbe,"We-Su 11:30-15:00, Mo-Su 18:30-24:00",https://www.matsuyama.fr/,+33 1 45 32 96 88,48.841429,2.2990451
+node/394660622,Hanawa,restaurant,japanese,japanese,,,,,48.8672258,2.3079158
+way/395687730,Bensaï,restaurant,thai;japanese,thai,,"Mo-Fr 12:00-15:00,19:00-22:30; Sa 19:00-22:30",https://www.bensai.fr,+33 1 42 99 44 90,48.8745264,2.3060708
+node/418077550,Kouchi Yaki,restaurant,japanese,japanese,122 Rue Oberkampf,"Mo-Sa 11:30-15:00,18:00-23:30; Su 18:00-23:30",,+33 1 43 55 46 61,48.866153,2.3798466
+node/418080843,Kyobashi,restaurant,japanese,japanese,,"Mo-Su 12:00-15:00,19:00-23:30",,,48.8662313,2.3766863
+node/432470096,Osaka Sushi,restaurant,japanese,japanese,,,,,48.8297431,2.3515115
+node/473827196,Sushi Yuki,restaurant,japanese;korean,japanese,20 Rue Baron Le Roy,"Mo-Su 11:00-15:00,18:00-23:00",http://www.sushi-yuki.com/index.html,+33 1 43 43 83 57,48.8347357,2.3876562
+node/493870582,Oh Sushi,restaurant,japanese;sushi,japanese,,"Mo-Su 11:00-15:00,18:00-23:00",,,48.8284431,2.3428787
+node/494660190,Wako,restaurant,japanese,japanese,92 Rue Raymond Losserand,"12:00-14:30,19:00-22:30",https://www.wako14.fr,,48.8330479,2.3162878
+node/495633106,Mosuke,restaurant,japanese;african,japanese,,,,+33 1 43 20 21 39,48.8362236,2.3223968
+node/499980286,Foujita,restaurant,sushi;japanese,sushi,,"Tu-Su 12:00-14:15,19:00-22:00",,+33 9 83 96 77 55,48.8663999,2.3328148
+node/508599773,Edo Sushi,restaurant,japanese,japanese,,Mo-Sa 11:30-14:30; Mo-Su 18:00-22:30,,,48.8410573,2.3873134
+node/530272921,Ginza,restaurant,japanese,japanese,,,,+33143408898,48.8470772,2.3727405
+node/535867999,Osaka,restaurant,japanese,japanese,,"Mo-Sa 12:00-14:30,19:00-22:30",,,48.846728,2.3702882
+node/582743160,OKA sushi,restaurant,japanese,japanese,,,,,48.8567473,2.3041925
+node/617047054,Sukoshi,restaurant,japanese;korean,japanese,,,,,48.8330119,2.3635033
+node/617827763,Benihana,restaurant,japanese,japanese,,12:00-22:30,https://www.benihana.fr,+33 1 86 04 06 44,48.8633846,2.334854
+node/626614315,Aki,restaurant,japanese,japanese,,Mo-Sa 11:30-22:45,https://akiparis.fr/pages/aki-restaurant,+33 1 42 97 54 27,48.8661465,2.3353287
+node/667338347,Asahi,restaurant,japanese,japanese,30 Rue Bézout,"Mo-Sa 11:00-14:30,18:30-22:40; Su 18:30-22:40",http://www.asahi14.fr/,+33 1 43 22 08 21;+33 7 61 10 68 68,48.8289613,2.3298869
+node/674021607,Le Clos Y,restaurant,japanese;french,japanese,,,,,48.8429862,2.3209463
+node/678802776,Midory,restaurant,japanese,japanese,,"Mo-Sa 11:00-14:30,18:00-22:45; Su 18:00-22:45",,+33 1 42 97 47 30,48.8612791,2.3423684
+node/682302355,Sapporo,restaurant,japanese,japanese,,"Mo-Su,PH 11:30-22:00",,+33 1 42 60 60 98,48.8663406,2.3354494
+node/682302359,Higuma,restaurant,japanese,japanese,,11:30-22:00,,,48.866598,2.3357796
+node/682305773,Udon Jubey,restaurant,japanese;udon,japanese,,Mo-Sa 11:30-22:30,,,48.8664432,2.3355148
+node/682316108,Hakata Choten,restaurant,japanese,japanese,,,,,48.8671614,2.3348035
+node/682316112,Ryo,restaurant,japanese;sushi,japanese,7 Rue des Moulins,,,,48.8669477,2.3350387
+node/682340351,Sanukiya,restaurant,japanese;udon,japanese,9 Rue d'Argenteuil,Mo-Su 11:30-22:30,,,48.8646927,2.3338041
+node/682395334,Koyuki,restaurant,japanese,japanese,22 Rue Gramme,,,+33 1 45 32 67 56,48.8447867,2.2964549
+node/683095024,Echizen Soba Togo,restaurant,japanese,japanese,,"Mo-Tu,Th-Sa 12:00-14:30,19:00-22:00",,,48.86593,2.3325216
+node/683260122,Kinugawa Vendôme,restaurant,japanese,japanese,,,,,48.8655217,2.3289587
+node/684572787,Yako,restaurant,japanese,japanese,30,"Mo-Sa 11:30-15:00,18:00-22:30; Su 18:00-22:30",,+33 1 45 78 67 58,48.8517565,2.2895333
+node/699897179,Sun Café,restaurant,japanese,japanese,,,,,48.8595507,2.3490695
+node/702296020,Kyo,restaurant,japanese,japanese,,"12:00-15:00,19:00-23:30",,+33 1 42 72 56 48,48.8571142,2.3550378
+node/702537440,Matsu Sushi,restaurant,japanese,japanese,18 Rue de Turbigo,,,+33 1 40 26 35 06,48.864016,2.3502461
+node/714161366,Soma,restaurant,japanese,japanese,,"Tu-Sa 12:00-14:30,19:30-23:00",https://www.facebook.com/pages/S%C5%8CMA-Japanese-Bistro/1532292707003379,+33 9 81 82 53 51,48.861498,2.3620399
+node/735171919,Tokioyaki,restaurant,japanese,japanese,,"Su-Fr 11:30-14:30, 18:00-23:00; Sa 18:00-23:00",,,48.8820694,2.3660922
+node/814099336,Saitama,restaurant,japanese,japanese,,,,,48.8744845,2.3184754
+node/819031352,Tachibana,restaurant,japanese,japanese,,,,,48.8803557,2.3235567
+node/822037602,Niigata,restaurant,japanese,japanese,,,,,48.8801215,2.320312
+node/986921168,Uzu,restaurant,japanese,japanese,Rue Falguière,"Mo-Su 12:00-14:30,18:30-23:00",,+33 9 73 12 15 58,48.8408995,2.3133856
+node/990384075,Oishii,restaurant,japanese,japanese,,"Mo-Sa 12:00-22:30, Su 18:45-22:30",,+33 140351412,48.8815607,2.3646012
+node/990536038,Sakura,restaurant,japanese,japanese,11b Rue Pierre Guérin,"Mo-Sa 11:45-14:30, 18:45-22:30",https://sakuraauteuil.com/pc_index.php,+33 1 45 20 29 50,48.8483714,2.2664428
+node/993828534,Okirama,restaurant,japanese,japanese,,"19:00-23:00, Mo-Sa 12:00-14:30",https://www.okirama.fr,,48.841015,2.316026
+node/1041617651,Yuki,restaurant,japanese,japanese,,"Mo-Sa 12:00-15:00,18:30-23:00; Su 18:30-23:00",,,48.8378544,2.2962158
+node/1042663143,Yamamoto,restaurant,japanese,japanese,,"12:00-14:30,19:00-22:30; PH 12:00-14:30 closed; Mo,Su closed",,,48.8672772,2.3368959
+node/1194033471,Tokyotori,restaurant,japanese,japanese,,,,+33 1 55 42 02 88,48.8501505,2.3397562
+node/1211150598,Sakura Sushi,restaurant,japanese,japanese,,"Mo-Fr 12:00-14:30,18:00-22:00; Sa-Su 18:00-22:00",,+33 1 42 52 36 88,48.8898861,2.3460629
+node/1215380047,Ichirin,restaurant,japanese,japanese,,"Mo-Sa 12:00-14:30, 19:00-22:00",,+33 9 73 52 81 78,48.835346,2.285441
+node/1215494562,GYū+,restaurant,barbecue;japanese,barbecue,78 Rue Baudricourt,"Mo-Su 12:00-14:00, 18:30-22:00",https://gyuplus.fr/,+33950548888,48.8247155,2.3622282
+node/1243135895,Sakura,restaurant,japanese,japanese,,"Tu-Su 11:30-14:30,18:00-22:30; Mo off",,,48.8366296,2.4029905
+node/1260668940,Sushi Eiffel,restaurant,japanese,japanese,,"Mo-Sa 11:30-14:30,18:30-22:30; Su 18:30-22:30",,,48.8482418,2.3105178
+node/1274091269,Au Comptoir Nippon,restaurant,japanese,japanese,,"Tu-Su 19:00-23:00, We-Su 11:45-14:30",https://www.comptoirnippon.com,,48.8445902,2.320294
+node/1275834537,Moshimoshi,restaurant,japanese,japanese,,,,,48.89742,2.3849029
+node/1279440218,Sushi Ren,restaurant,japanese,japanese,,,,,48.875605,2.2866195
+node/1293504445,Dolsotbat,restaurant,asian;korean;japanese,asian,77 Rue Taitbout,"Mo-Sa 12:00-14:30, 19:00-22:30",,+33 1 48 78 47 44,48.8765206,2.3352931
+node/1300607549,Mineko,restaurant,japanese,japanese,,,,+33 1 44 09 03 28,48.8768047,2.2885234
+node/1319967012,Shinotaku,restaurant,japanese,japanese,,"Mo-Fr 11:15-15:00,18:30-23:00, Sa-Su 18:30-23:00",,+33 1 45 89 53 88,48.8264444,2.3410846
+node/1395428219,Yeko,restaurant,japanese,japanese,,"Mo-Sa 12:00-15:00, Mo-Su 19:00-23:00",,,48.8401706,2.3924398
+node/1407190689,Wadon,restaurant,japanese,japanese,,"Mo-Sa 12:00-14:00, Tu-Sa 19:00-22:00",,+33 1 86 04 50 36,48.8500048,2.353366
+node/1429604981,Oishi Sushi,restaurant,japanese,japanese,,,,+33145545345,48.8365723,2.2822513
+node/1440842571,Robata,restaurant,japanese,japanese,,"Mo,Su 18:00-24:00; Tu-Sa 11:00-15:00,18:00-24:00",https://restaurant-robata.wixsite.com/robata,+33 1 43 07 68 79,48.838742,2.3963264
+node/1477602783,Gyoza Hohei,restaurant,japanese,japanese,,Tu-Su 12:00-22:30,https://gyozahohei.fr,+33 1 40 39 01 01,48.8662137,2.3353607
+node/1477602784,Naniwa-ya,restaurant,japanese,japanese,,Mo-Su 11:30-22:30,,,48.8660452,2.3352669
+node/1477602785,Laï-laï Ken,restaurant,japanese,japanese,,,,,48.8657884,2.3351488
+node/1483017733,Yokhama,restaurant,japanese,japanese,,,,,48.8768003,2.3367627
+node/1483017735,Sakura,restaurant,japanese,japanese,,"Mo-Sa 11:30-15:00,18:30-22:30; Su 18:30-22:30",,,48.8767676,2.3379529
+node/1486313938,Ohayō,restaurant,japanese,japanese,,"Mo-Sa 11:30-14:30,19:00-23:00",,,48.8716416,2.3409433
+node/1490922341,Fuji Sushi,restaurant,sushi;japanese,sushi,,,,,48.8682398,2.3365168
+node/1490922346,Hokkaido,restaurant,japanese;asian,japanese,14 Rue Chabanais,Mo-Su 11:30-22:30,https://kintarogroup.com/hokkaido/,+33 1 42 60 50 95,48.8676561,2.3370904
+node/1490922397,Satoshi,restaurant,japanese,japanese,29 Rue des Petits Champs,,,,48.8666564,2.336983
+node/1490922403,Toyotomi,restaurant,japanese,japanese,,"12:00-15:00,18:00-23:00",https://www.toyotomi.fr,+33 1 42 86 02 86,48.8669021,2.3365053
+node/1494265643,Neko Ramen Green,restaurant,japanese,japanese,,"Mo-Su 12:00-14:30,18:30-22:00",,+33 6 11 48 91 73,48.8751347,2.3514639
+node/1503093279,Kunitoraya,restaurant,japanese,japanese,,"Mo-Sa 12:00-14:30,19:00-22:00",,+33 1 47 03 33 65,48.8659036,2.3367736
+node/1568009723,CokiSushi,restaurant,japanese,japanese,,,,+33 1 45 54 85 34,48.8373866,2.2787405
+node/1568009735,Eizosushi,restaurant,japanese,japanese,,"Mo-Su 11:30-14:30,18:00-22:15",,,48.8377517,2.278336
+node/1569035224,Zen,restaurant,japanese,japanese,8 Rue de l'Échelle,"Mo-Su 12:00-14:30, 19:00-22:30",https://www.zenrestaurantparis.fr/,+33 1 42 61 93 99,48.8640363,2.3346102
+node/1596738672,Sushi Star,restaurant,japanese,japanese,,"Tu-Su 11:30-14:30,18:30-22:30",,,48.8469541,2.4077243
+node/1619521171,Fuji Yama,restaurant,japanese,japanese,8 Rue Mathis,"Mo-Su 11:00-14:30,17:30-23:00",,,48.8907863,2.375994
+node/1667270067,Hoki Sushi,restaurant,japanese,japanese,,"Mo-Su 12:00-15:00,19:00-23:00",,,48.8430256,2.3492697
+node/1670354413,Yamato,restaurant,japanese,japanese,,,,,48.8717618,2.3624941
+node/1681555581,Edogawa,restaurant,japanese,japanese,,"12:00-15:00,18:45-22:00",,,48.843674,2.3495038
+node/1682765919,Shinko,restaurant,japanese;sushi,japanese,,,,,48.8715946,2.3262057
+node/1696042962,Oi Sushi,restaurant,japanese,japanese,,"Mo-Sa 11:30-15:00, Mo-Su 18:30-23:30",,,48.8447729,2.3492912
+node/1765229211,Kim,restaurant,japanese,japanese,,,,,48.8827606,2.3283572
+node/1785369632,Zendo,restaurant,japanese,japanese,,"Mo-Sa 12:00-15:00,19:00-23:00",,+33 1 43 44 88 60,48.8349253,2.3855809
+node/1823551387,Mayutako,restaurant,japanese,japanese,,,,,48.8801158,2.3291143
+node/1824509122,Momoko,restaurant,japanese,japanese,,Th-Tu 12:00-23:00,,,48.8742131,2.3339381
+node/1824509139,Kiriko,restaurant,japanese,japanese,,,,+33 1 48 74 65 17,48.8742326,2.3334984
+node/1824509206,Yichiban,restaurant,japanese,japanese,,,,,48.87423,2.3335755
+node/1835773228,Bonsai,restaurant,japanese,japanese,,Mo 11:00-15:00; Tu-Su 11:00-22:00,,,48.8331152,2.2888236
+node/1887533200,Sushi Gozen,restaurant,japanese,japanese,,"Mo-Sa 12:00-14:30,19:00-23:00",https://sushi-gozen.fr/,+33 1 40 47 55 01,48.8416788,2.3272221
+node/1896099864,Edo,restaurant,japanese,japanese,82 Villa Vauvenargues,,,,48.8959871,2.3304855
+node/1896283672,Chiyoda,restaurant,japanese,japanese,,,,,48.8905518,2.3349318
+node/1909834932,Miyazaki,restaurant,japanese,japanese,,,,,48.8947585,2.3282626
+node/1917523418,Arashi Yama,restaurant,japanese,japanese,,,,,48.8220277,2.3582482
+node/1928862528,Kadoya,restaurant,japanese,japanese,,,,,48.866262,2.3356061
+node/1928862529,Dosanko Larmen,restaurant,japanese,japanese,30 Rue des Petits Champs,"Mo-Fr 12:00-15:00,17:00-22:30; Sa,Su 12:00-15:30,18:00-22:30",,+33 1 42 61 11 59,48.867052,2.3359949
+node/1931492454,Yoki Sushi,restaurant,japanese,japanese,157 Rue Raymond Losserand,"Mo-Sa 11:30-15:00,18:30-23:00; Su 18:30-23:00",http://www.yokisushi14.fr/,+33 1 45 45 25 61,48.8308414,2.312348
+node/1980801745,Sushi Gourmet,restaurant,japanese,japanese,1 Rue de l'Assomption,"Tu-Sa 12:00-14:30,19:00-22:30",http://sushimarche.fr/fr/,+33 1 45 27 09 02,48.8529966,2.2754471
+node/1986782626,C'Roll Sushi,restaurant,japanese,japanese,,,,,48.8618029,2.351834
+node/2003145850,Sakura,restaurant,japanese,japanese,,"Mo-Su 12:00-15:00,18:00-23:15",,,48.8611413,2.3539846
+node/2003233913,Hoki Sushi,restaurant,japanese,japanese,,,,,48.8629594,2.3487932
+node/2043534734,La Maison des Frigos,restaurant,japanese,japanese,,,https://www.les-frigos.com,,48.8310317,2.3791154
+node/2074923995,Poki Poka,restaurant,japanese,japanese,,,,,48.8810748,2.3732873
+node/2086423564,Shikoku,restaurant,japanese,japanese,1 Rue Pergolèse,"Mo-Sa 11:00-14:30, 18:00-23:00; Su 18:00-23:00",https://shikoku16.com,+33 9 70 90 62 17,48.8756941,2.2862216
+node/2112672788,Sakura,restaurant,japanese,japanese,50 Boulevard Exelmans,,https://sakurasushi16.fr/,+33 1 46 47 72 20,48.8420551,2.2629038
+node/2122702317,Top Sushi,restaurant,japanese,japanese,,,https://topsushi75014.fr/,,48.8273002,2.3061847
+node/2123947089,Bloom Sushi – Wagram,restaurant,japanese;sushi,japanese,99 Rue Jouffroy d'Abbans,"Mo-Su 12:00-14:30, 19:00-22:00",https://bloomsushi.fr/,+33 1 42 27 26 16,48.8819545,2.3016489
+node/2126310150,Okayama,restaurant,japanese,japanese,,"Mo-Sa 11:30-15:00,18:30-23:00; Su 18:00-23:00",,+33 1 45 78 80 01,48.8495349,2.2915103
+node/2139915871,Aji Ramen,restaurant,japanese,japanese,46 Rue des Dames,"Mo-Su 11:30-15:00,18:00-23:00",,,48.8841484,2.3227392
+node/2139915880,Japikeo,restaurant,japanese;sushi,japanese,43 Rue des Dames,,https://www.facebook.com/pages/Japikeo/149449241759769,+33 1 42 93 42 74,48.8840872,2.32301
+node/2145339067,Fukuyama,restaurant,japanese,japanese,,"Mo-Fr 11:45-14:15,18:30-23:00; Sa-Su 18:30-23:00",http://www.fukuyama.fr,+33 1 43 45 27 58,48.8447543,2.3894381
+node/2157467188,Saveurs de Tokyo,restaurant,japanese,japanese,,"Tu-Su 11:30-14:30,18:30-22:55",,,48.8405949,2.264347
+node/2206863506,Jioko,restaurant,japanese,japanese,,,,,48.8768498,2.4058148
+node/2206863798,Osaka Shiyato,restaurant,japanese,japanese,,,,,48.8758469,2.4020073
+node/2207102167,Fukuda Sushi,restaurant,japanese,japanese,1 Rue des Gâtines,"Mo-Sa 12:00-14:30,19:00-23:00; Su 19:00-23:00",,,48.8650895,2.397283
+node/2217434316,Fuku Sushi,restaurant,japanese,japanese,,"Tu-Sa 11:30-14:30, Mo-Su 18:30-22:45",,+33 1 45 83 67 59,48.8226533,2.36075
+node/2247185920,E Ma Ho,restaurant,japanese,japanese,,,,,48.8909716,2.3611648
+node/2252720273,Tagawa,restaurant,japanese,japanese,,,,,48.826342,2.3124497
+node/2255926623,Kasumi,restaurant,japanese;fusion,japanese,38 Rue Balard,"Tu-Su 12:00-14:30,19:00-23:00",https://kasumi-restaurant.com,+33 1 86 04 13 58,48.8430969,2.2772758
+node/2256128289,Osaka,restaurant,japanese,japanese,,"Mo-Su 11:30-14:30,18:30-22:30",,+33 1 45 32 48 66,48.8344429,2.284434
+node/2270829888,Wako,restaurant,japanese,japanese,,"Mo-Sa 11:30-15:00,18:00-23:00; Su 18:00-23:00",http://www.wako10.fr/,+33146070888,48.8816643,2.3664685
+node/2273212662,Saitama Balard,restaurant,japanese,japanese,,"Mo-Sa 11:30-14:30,18:30-22:30; Su 18:30-22:30",,,48.8378574,2.2780721
+node/2273226201,Kokoro Sushi,restaurant,japanese,japanese,145 Rue Saint-Charles,Tu-Su,https://www.kokorosushi.com,+33 1 53 81 40 14,48.8430956,2.2826636
+node/2296500921,Azabu,restaurant,japanese,japanese,,"Mo-Sa 19:15-21:30, Tu-Sa 12:15-14:00",https://www.azabuparis.com,+33 1 46 33 72 05,48.8541446,2.3390911
+node/2296500922,Toyo,restaurant,japanese,japanese,,"Tu-Su 18:00-21:00, Sa-Su 12:00-14:00",https://www.restaurant-toyo.fr,+33 1 43 54 28 03,48.842608,2.330158
+node/2298689223,Ikko,restaurant,japanese,japanese,,"Mo-Su 12:00-15:00,19:00-23:00",,+33142406035,48.8751593,2.3701002
+node/2327299564,Sushi Masséna,restaurant,japanese,japanese,,"Mo-Sa 11:45-14:30,19:00-22:30",,,48.8306485,2.381366
+node/2333397315,Sushi Ciel,restaurant,japanese,japanese,,,,,48.8901495,2.3592264
+node/2383717233,Uma Nota,restaurant,bresilian;japanese,bresilian,86 Rue Réaumur,Mo-Th 18:30-24:30; Fr-Sa 18:30-01:30; Su off,https://uma-nota.com/en-fr/home/,,48.8667904,2.3505377
+node/2387384258,Asian Touch,restaurant,thai;japanese,thai,,"Tu-Fr 12:00-15:00, 18:30-22:30; Sa 12:00-15:00, 19:00-23:00; Su 10:30-15:00",,,48.8726847,2.3710038
+node/2394890265,Yooki Sushi,restaurant,japanese,japanese,,"Mo-Su 11:00-15:00,18:00-23:00",https://yookisushi.com,+33 1 43 43 08 53,48.8482653,2.3722957
+node/2397031881,Guilo Guilo,restaurant,japanese,japanese,,,http://www.guiloguilo.com/,+33 1 42 54 23 92,48.8860248,2.3369308
+node/2409683707,Zen Sushi,restaurant,japanese,japanese,,"Mo-Sa 11:00-15:00,18:00-23:00; Su 18:00-23:00",https://www.zensushi.fr,+33 1 46 28 39 16,48.843117,2.4096136
+node/2445450649,Tsuru,restaurant,japanese,japanese,,"Mo-Sa 11:45-14:45,18:45-22:45",https://www.tsuruparis.com,+33 1 40 51 88 88,48.8438463,2.3424556
+node/2450486148,Tott Ori,restaurant,japanese,japanese,,,,,48.8566728,2.3031742
+node/2458280772,Man Cha,restaurant,japanese,japanese,,Mo-Sa 10:30-19:00,,,48.8461887,2.2852785
+node/2458325623,Kyoto,restaurant,japanese,japanese,,"Mo-Sa 12:00-14:30,19:00-22:30",,,48.8459685,2.285089
+node/2468703980,Toritcho,restaurant,japanese,japanese,47 Rue du Montparnasse,"Tu-Sa 12:00-14:20, Tu-Su 19:00-22:20",,+33 1 43 21 29 97,48.8425118,2.3260661
+node/2478201252,Osaka sushi,restaurant,japanese,japanese,37 Rue Montmartre,,https://newosaka.weebly.com/,+33 1 45 08 15 50,48.8653441,2.34474
+node/2494113876,Papillon,restaurant,japanese,japanese,,12:00-21:00; Mo-Fr 14:30-19:00 closed,https://www.papillonjapanstreet.com,+33 1 43 31 66 50,48.8400466,2.3498724
+node/2500448775,Wasabi,restaurant,japanese,japanese,,,,,48.8431037,2.2954369
+node/2500908004,Okito Wok,restaurant,japanese,japanese,,"We-Mo 12:00-14:30,19:00-22:30",https://convention.okito.fr/,+33 1 45 31 07 33,48.8369927,2.2986193
+node/2504748078,Toyotomi,restaurant,japanese,japanese,,"Mo-Su 11:30-15:00,18:30-23:00",,,48.8312329,2.3411148
+node/2517201873,Dream Sushi,restaurant,japanese,japanese,,"Mo-Sa 12:00-15:00,18:30-23:00",,,48.8548359,2.3856354
+node/2517526665,Inagiku,restaurant,japanese,japanese,14 Rue de Pontoise,"We-Su 12:00-14:00,19:00-24:00; Mo-Tu 19:00-24:00",https://www.restaurant-inagiku.fr/,+33 1 43 54 70 07,48.8498221,2.351852
+node/2530845107,Fukushima,restaurant,japanese,japanese,,,,,48.8535544,2.2900587
+node/2534816972,L'Atelier des Nouilles,restaurant,japanese,japanese,,"Mo-Sa 11:30-15:00,18:00-23:30",,,48.8534841,2.3391817
+node/2545226433,Le Concert de Cuisine,restaurant,japanese,japanese,,"Th-Fr 12:00-14:00,19:30-22:00; Mo 19:30-22:00; Sa 19:30-22:00",http://www.leconcertdecuisine.com/,+33 1 40 58 10 15,48.8531605,2.2878209
+node/2563068457,Kyo,restaurant,japanese,japanese,,,,+33 9 54219136,48.8477463,2.2896869
+node/2575207505,Wakaze,restaurant,japanese,japanese,,Tu-Sa 19:00-23:00,https://www.wakaze-sake.com/fr/pages/restaurant_wakazeparis,,48.851794,2.3444527
+node/2575207519,Pan Asie,restaurant,japanese,japanese,,,,,48.8524175,2.3449001
+node/2626551375,Toyotaka,restaurant,japanese,japanese,,,,+33145560763,48.8598677,2.3086797
+node/2633809337,Matchan,restaurant,japanese,japanese,,"Mo-Sa 12:00-14:00,19:00-22:30; We off; Su 19:00-22:30",,+33 1 45 77 03 50,48.8484825,2.289389
+node/2639492541,Toyama,restaurant,japanese,japanese,,,,,48.8422631,2.3244311
+node/2641086235,Sushi Kekkoo,restaurant,japanese,japanese,,,,+33 1 44 40 04 17,48.8803653,2.2993106
+node/2650871422,Sekitan,restaurant,japanese,japanese,14 Quai de la Loire,,https://www.sekitan.fr,,48.8837279,2.3717518
+node/2681387395,Kimura,restaurant,japanese,japanese,Rue Pernety,"Tu-Fr 12:30-14:00, Tu-Su 18:00-22:00",,+33 1 45 42 33 15,48.8337258,2.3186526
+node/2690913850,Go Sushi,restaurant,japanese,japanese,,,,,48.8726851,2.3024789
+node/2705375935,Otakuni,restaurant,japanese,japanese,6 Rue Bobillot,"Mo-Sa 12:00-15:00,19:00-22:30",https://www.otakuni.net/,,48.8303294,2.3543356
+node/2708938306,Shinjuku Sushi,restaurant,japanese,japanese,,,,,48.8539037,2.3621825
+node/2723180731,Sushi Zen,restaurant,japanese,japanese,,"Mo-Sa 11:30-14:30,18:30-22:30; Su 18:30-22:30",https://www.sushizen.fr,+33 1 45 80 03 39,48.8295989,2.3477981
+node/2732201189,Okito,restaurant,japanese,japanese,,"Mo-Su 12:00-15:00, Mo-Su 19:00-23:00",,+33 1 45 72 28 51,48.8805532,2.2934972
+node/2732201190,Toyamah,restaurant,japanese,japanese,,,,,48.8800771,2.2940804
+node/2757797384,Kaiyō,restaurant,japanese,japanese,,,,,48.8282407,2.3580632
+node/2760254114,Sushi Chérie,restaurant,japanese,japanese,,"Mo-Su 11:45-14:45,18:45-22:45",,,48.8304963,2.3537726
+node/2764400366,Fujiyama,restaurant,japanese,japanese,,,,,48.880999,2.285706
+node/2775842958,Bozen Voltaire,restaurant,japanese,japanese,,"Mo-Th 11:30-14:30,19:00-22:30; Fr 11:30-14:30; Sa 19:00-22:30; Su 11:30-15:30,19:00-22:30",,+33 1 84 25 26 36,48.8527486,2.3889981
+node/2781096380,Yoshi sushi,restaurant,japanese,japanese,103 Rue de Prony,,,,48.884543,2.298664
+node/2788471685,Sushiko,restaurant,japanese,japanese,,"Tu-Su 11:30-15:00,18:30-23:00",,,48.8429464,2.349559
+node/2788961852,Tokyo,restaurant,japanese,japanese,,"19:00-23:00, Mo-Sa 12:00-14:30",https://www.tokyo14.fr/,+33 1 45 42 89 13,48.8267542,2.3240551
+node/2793340880,Yokosuka,restaurant,japanese,japanese,,,,,48.877475,2.291856
+node/2793447085,Yoyo,restaurant,japanese,japanese,,,,,48.881371,2.289486
+node/2810582163,Nihonkaku,restaurant,japanese,japanese,,,,,48.8408366,2.3037928
+node/2830135680,Matsuri Marbeuf,restaurant,japanese,japanese,,Mo-Sa 12:00-15:00; Mo-Sa 19:00-23:00,https://www.matsuri.fr/,+33145623014,48.8687825,2.3043355
+node/2836191101,Nagano,restaurant,japanese,japanese,,,,,48.888933,2.30547
+node/2843403452,Yume House,restaurant,japanese,japanese,7 Place Jean-Michel Basquiat,"Mo-Su 12:00-15:00, 19:00-23:00",https://www.yumehouse.fr/,+33 1 58 89 07 63,48.8310938,2.3750078
+node/2848334102,Fuuki,restaurant,japanese,japanese,113 Rue du Chevaleret,,https://fuuki.fr/,+33 9 56 75 02 53,48.8312852,2.3735705
+node/2853363501,Hokkaido Sushi,restaurant,japanese,japanese,,,,,48.879211,2.290748
+node/2853835933,Paradis de Sushi,restaurant,japanese,japanese,77 Quai de la Seine,"Mo-Su 12:00-14:30,18:30-22:30",https://www.paradisdesushi.com,+33 9 84 55 55 88,48.8886086,2.3780545
+node/2855433293,Dream Sushi,restaurant,japanese,japanese,,"Mo- Sa 11:45-14:30,18:45-22:30",,+33 1 47 27 88 45,48.8618088,2.2825036
+node/2862599929,Sakura Ramen,restaurant,japanese,japanese,109 Avenue du Maine,,,+33 1 42 18 15 65,48.8362137,2.3237529
+node/2879817501,Koshi,restaurant,japanese,japanese,,"11:00-15:00,18:00-22:30",,,48.8603776,2.34347
+node/2888070831,Take Took,restaurant,japanese,japanese,2 Rue du Tunnel,,,,48.8789083,2.3856186
+node/2907989649,Saporo,restaurant,japanese,japanese,,,,,48.8567692,2.3945981
+node/2908271570,Itadakizen,restaurant,japanese,japanese,12 Rue Pradier,"Tu-Sa 12:00-15:00,18:00-22:00",,,48.8752934,2.3817467
+node/2912780873,Kaori,restaurant,japanese,japanese,57 Cour Saint-Émilion,11:30-23:00,,,48.8337569,2.3871813
+node/2914625161,Sakura,restaurant,japanese,japanese,,,,,48.8546611,2.3726793
+node/2915907935,Côté Sushi,restaurant,japanese,japanese,,,,,48.874355,2.3178931
+node/2917495135,Tokugawa,restaurant,japanese,japanese,,"Tu-Su 11:45-14:45,18:30-23:00",,,48.8446639,2.3222223
+node/2935106309,Umai Ramen,restaurant,japanese,japanese,,,,,48.8473348,2.3028088
+node/2939808104,Samourai,restaurant,japanese,japanese,,,,,48.8209363,2.3710302
+node/2940215871,Koetsu,restaurant,japanese,japanese,,,,,48.8671652,2.3360497
+node/2949332505,Soleil Levant,restaurant,japanese,japanese,,Mo-Sa 11:30-15:00; Su 18:30-22:30,,,48.8803677,2.3029519
+node/2954931823,Yi Sushi,restaurant,japanese,japanese,,,,,48.8592799,2.2849225
+node/2963214600,Sushi Ba'r,restaurant,japanese,japanese,,,,,48.8755276,2.3906886
+node/2995458634,Nomikaï,restaurant,fusion;french;japanese,fusion,14 Rue Crozatier,,https://www.nomikaiparis.com/,+33 6 18 94 28 64,48.8460357,2.382516
+node/2996091936,Kazoku,restaurant,japanese;chinese;a_volonté,japanese,,,,,48.8260427,2.3318419
+node/2996094229,Yaki,restaurant,japanese,japanese,22 Rue de la Gaîté,"18:30-23:15, Mo-Sa 11:30-15:00",,,48.8394846,2.3232763
+node/2996095905,Taissei,restaurant,japanese,japanese,,,,,48.8408855,2.3244042
+node/2996097316,Sushi Kyomy,restaurant,japanese;sushi,japanese,,"18:30-22:45, Mo-Fr 12:00-15:00",https://www.sushikyomy.com,+33 1 42 79 87 55,48.830815,2.3306891
+node/3001176143,Petit Naka,restaurant,japanese,japanese,,"Mo-Th 12:00-14:30,19:00-21:30; Fr 12:00-14:30,19:00-22:00; Sa 12:00-15:00,19:00-22:00; Su off",,+33 1 42 08 43 22,48.8754888,2.3889719
+node/3012884110,Ippin ramen,restaurant,japanese,japanese,,,,,48.8327829,2.3201628
+node/3025744998,Ichiban,restaurant,japanese,japanese,30 Rue Didot,"Mo-Tu, Th-Fr 12:00-15:00, 18:30-22:30; We, Sa-Su 18:30-22:30",https://www.sushiichiban.fr/,+33 1 45 42 51 79,48.8320807,2.3201993
+node/3066550124,Iza by Kura,restaurant,japanese,japanese,,"Tu-Sa 11:30-14:30,19:00-23:00",,+33 1 40 72 82 86,48.856029,2.2801363
+node/3084715702,Seto,restaurant,japanese,japanese,,,,,48.8439086,2.2933248
+node/3111840469,Takara,restaurant,japanese,japanese,,Mo-Su 19:00-22:00;Tu-Fr 12:00-14:00,,,48.864967,2.3359225
+node/3129494419,Donburi Ramen,restaurant,japanese,japanese,3 Place Léon Blum,,,,48.8576889,2.3794196
+node/3134973150,Tabemono,restaurant,japanese,japanese,7 Rue Villiot,"Mo-Th 12:00-14:30,18:30-22:00; Fr 12:00-14:10,18:30-22:00; Sa-Su off",https://tabemono12.fr,+33 1 40 02 00 71,48.8413733,2.3746037
+node/3154007353,Yooki,restaurant,japanese,japanese,,Mo-Sa 11:00-14:30;Su 18:00-22:30,https://www.yookisushi.com/,+33 1 49 24 00 24,48.8721199,2.3255281
+node/3170259985,Wako,restaurant,japanese,japanese,2 Rue Mademoiselle,,,,48.843471,2.2940372
+node/3174475624,Nagoya Vouillé,restaurant,japanese,japanese,,"18:30-22:30, Mo-Sa 11:30-14:30",https://www.nagoyavouille.fr,+33 1 45 31 35 28,48.8341852,2.3066416
+node/3177451584,Aida,restaurant,japanese,japanese,1 Rue Pierre Leroux,,,,48.8501791,2.3187017
+node/3181194649,Manga Ramen,restaurant,japanese,japanese,75 Rue de la Roquette,"Mo-Su 11:30-15:00,18:30-23:00",,,48.8566379,2.3772166
+node/3181710641,Kintaro,restaurant,japanese,japanese,,Mo-Su 11:30-22:15,,+33 1 47 42 13 14,48.8689558,2.334892
+node/3181869791,Sushi Paradise,restaurant,japanese,japanese,,"Mo-Fr 12:00-14:30,18:30-22:30; Su 18:30-22:30",,,48.8321392,2.3033632
+node/3183199161,Miss Jap´,restaurant,japanese,japanese,,,,,48.882145,2.294446
+node/3195352328,Kai,restaurant,japanese,japanese,,,,,48.8620751,2.3672532
+node/3199966946,Kuboda,restaurant,japanese,japanese,,"Mo-Sa 12:00-15:00,19:00-23:00",,,48.8440908,2.3080836
+node/3204890222,Haikara Deep Fried,restaurant,asian;japanese,asian,,"Tu-Sa 12:00-14:30,19:00-22:30",https://www.haikarafood.com/,,48.8617676,2.3731078
+node/3207283940,Savane & Mousson,restaurant,african;asian;japanese;maghreb;sushi;vietnamese,african,47 Boulevard Richard-Lenoir,"Mo-Th 12:00-14:30,19:00-23:00; Fr-Sa 12:00-14:30,19:00-00:00; Su 12:00-14:30,19:00-22:30",https://www.savane-mousson.fr/notre-restaurant-paris-11/,+33 1 79 73 70 10,48.8587754,2.3712093
+node/3209449515,Gyoza Bar,restaurant,japanese,japanese,,"Mo-Sa 12:00-14:30,18:30-23:00",,+33 9 74 64 10 13,48.8711957,2.3416817
+node/3212670037,Kagayaki,restaurant,japanese,japanese,,"Mo-Sa 12:00-14:30,19:00-22:30",,+331 48 87 61 88,48.8586082,2.3675198
+node/3214288897,Ebis,restaurant,japanese,japanese,,"Mo-Sa 12:00-14:15,19:00-22:15",,+33 1 42 61 05 90,48.8653963,2.3321572
+node/3257207873,Petit Naka,restaurant,japanese,japanese,,"Mo-Sa 11:30-22:00; Su 11:30-15:00,18:00-22:00",,,48.8760082,2.3919367
+node/3276242838,Jakidai,restaurant,japanese,japanese,,,,,48.8553551,2.3738092
+node/3284955998,Hoki Sushi,restaurant,japanese,japanese,,,,+33 1 46 51 72 99,48.8376362,2.2580513
+node/3287411633,Neige d'Été,restaurant,japanese;french,japanese,12 Rue de l'Amiral Roussin,"Mo-Sa 12:30-13:30,19:30-21:00",https://www.neigedete.fr/,+33 1 42 73 66 66,48.8454117,2.2990085
+node/3295643174,Toyama,restaurant,japanese,japanese,,,,,48.8560375,2.3944062
+node/3306560466,Ao Yama,restaurant,japanese,japanese,,,,,48.8574146,2.3546702
+node/3306562264,Ryaki,restaurant,japanese,japanese,,,,,48.857452,2.3545767
+node/3306562265,Kiccho,restaurant,japanese,japanese,,,,,48.8571638,2.3548714
+node/3308067789,Tokyo,restaurant,japanese,japanese,,"Mo-Fr 12:00-15:00,18:00-22:30; Sa,Su 18:00-22:30",,+33 1 45 67 27 27,48.8389373,2.3091572
+node/3342466899,Sushi Room,restaurant,japanese,japanese,,,,+33158308279,48.8609723,2.3678841
+node/3351975926,Sushi Bar Montparnasse,restaurant,japanese,japanese,,"11:00-14:30,18:00-23:00",,,48.8430265,2.3213483
+node/3351975952,Tonkatsu-Tombo,restaurant,japanese,japanese,,"12:00-14:30,19:00-22:00; Su,PH closed",,+33 1 42 22 61 83,48.8433344,2.3217293
+node/3361195556,MAO 餃子館,restaurant,japanese,japanese,,,,,48.8622722,2.3631851
+node/3378051704,Okomusu,restaurant,japanese,japanese,11 Rue Charlot,"Mo-Su 12:00-14:30, 19:00-22:00",https://www.okomusu.fr,+331 57 40 97 27,48.8614615,2.3608142
+node/3386659375,O Bento,restaurant,japanese,japanese,,,,,48.871953,2.3477732
+node/3394657190,Jap & Zap,restaurant,japanese,japanese,,,,+33143666666,48.8630067,2.3884535
+node/3397114839,Le Pont de Tokyo,restaurant,japanese,japanese,,,,,48.877329,2.2928113
+node/3407048399,Fuji Tomy,restaurant,japanese,japanese,,,,+33148870735,48.8680156,2.3607185
+node/3421390898,Sushirama,restaurant,japanese;sushi,japanese,,"Mo-Fr 12:00-15:00,18:30-23:00; Sa-Su 18:30-23:00",,+33 1 48 03 56 48,48.8732867,2.3578983
+node/3430529393,Sushi Wasabi,restaurant,japanese,japanese,93 Boulevard de Sébastopol,,,,48.8655236,2.3518622
+node/3438053658,Matsuyama,restaurant,japanese,japanese,72 Rue la Fayette,"Mo-Fr 11:30-15:00, 18:30-00:30; Su 18:00-00:30",,+33 1 47 70 45 67,48.8759307,2.3445995
+node/3438310761,Ichiban Sushi,restaurant,japanese,japanese,,"Mo-Fr 11:30-14:30, Mo-Su 18:30-22:30",,+33 1 43 87 10 71,48.883736,2.3212646
+node/3450957164,Yatai Ramen,restaurant,japanese;ramen,japanese,,"11:30-14:30,18:30-22:30",https://www.yatairamen.fr/yatai-ramen-montparnasse,+33 1 42 79 01 11,48.8403012,2.3242105
+node/3461214100,Yatai Ramen,restaurant,japanese,japanese,22 Rue de la Roquette,"Mo-Fr 12:00-14:30,18:30-22:30; Sa 12:00-23:00; Su 12:00-22:30",https://www.yatairamen.fr/yatai-ramen-bastille,+33 1 42 54 42 05,48.8539575,2.3711053
+node/3461732793,Yuzumi,restaurant,japanese,japanese,,,,,48.8738866,2.319392
+node/3461732893,Minami Umi,restaurant,japanese,japanese,,"Mo-Sa 11:45-15:00,17:30-22:00; Su 17:30-22:00; PH closed",,,48.8737427,2.3200575
+node/3475257295,Sushi One,restaurant,japanese,japanese,,Mo-Su 19:30-23:00,,,48.8583433,2.345741
+node/3476340993,Sumo,restaurant,japanese;chinese,japanese,7 Rue du Sommerard,"18:30-23:00, Mo-Sa 11:00-15:00",http://www.sumoparis.fr,+33 1 46 33 58 46;+33 1 72 38 57 69;+33 6 58 24 41 11,48.8497753,2.3469544
+node/3482536548,Sushi Tokyo,restaurant,japanese,japanese,,"Mo-Sa 11:30-15:00, Mo-Su 18:00-23:00",,,48.8455984,2.2883019
+node/3501719742,Mussubï,restaurant,japanese,japanese,,Mo-Fr 12:00-14:30,,+33 1 42 46 31 02,48.8774311,2.3513901
+node/3600929002,Okinawa,restaurant,japanese,japanese,,"Tu-Su 12:00-15:00, Mo-Su 18:30-23:00",,+33 142628970,48.889665,2.342448
+node/3616128292,Yamato,restaurant,japanese,japanese,,,,,48.8833822,2.3256632
+node/3617859643,Nouvelle Amitié,restaurant,japanese,japanese,,"Su-Fr 11:30-15:00,18:30-22:00",,+33143405802,48.8403135,2.3994333
+node/3621492693,Asahi,restaurant,japanese,japanese,,"We-Mo 11:30-15:00,18:30-23:00",,,48.873219,2.3820942
+node/3657971149,Yasoya,restaurant,japanese,japanese,,"Mo-Su 12:00-14:00, 18:00-22:00",https://www.instagram.com/yasoyaparis/,,48.8596795,2.3507536
+node/3688065155,Ata,restaurant,japanese,japanese,,,,+33987415467,48.8691197,2.3578735
+node/3699554988,Sushi Fleur,restaurant,japanese,japanese,,,,,48.8452868,2.3790952
+node/3700828910,Sakura,restaurant,japanese,japanese,,"18:30-22:15, Mo-Sa 11:30-14:30",,,48.8675989,2.343992
+node/3700828911,M'sushi,restaurant,japanese,japanese,108 Rue Montmartre,"19:00-22:30, Mo-Fr 12:00-14:30",http://www.m-sushi.fr,+33 1 40 26 47 75,48.8675084,2.3440305
+node/3709150654,Sushi Koo,restaurant,japanese,japanese,,"Mo-Sa 11:00-15:15,18:00-22:30",,,48.8343314,2.367857
+node/3711104253,Hokkaido8,restaurant,japanese,japanese,36 Rue Louise Weiss,,,,48.8347669,2.3695324
+node/3711131240,Tekkaba,restaurant,japanese,japanese,Boulevard Vincent Auriol,,,,48.8347111,2.3680593
+node/3740346543,Traiteur Convention,restaurant,japanese,japanese,,,,+33 1 45 75 09 20,48.8426549,2.2848175
+node/3740346545,Yamagoya,restaurant,japanese,japanese,,,,+33 1 53 95 00 12,48.8425369,2.2850575
+node/3780948957,Bambou &,restaurant,japanese,japanese,,,,,48.8738162,2.3065277
+node/3812691157,Naoko,restaurant,japanese,japanese,,"Mo-Sa 12:00-14:30,18:00-23:00; Su 18:00-23:00",https://www.naokobiot.fr,+33 1 40 08 08 73,48.8842475,2.3261013
+node/3812691158,New Susama,restaurant,japanese,japanese,,"Mo-Fr,Su 12:00-14:30,18:00-23:00; Sa 18:00-23:00",https://newsusama.fr,+33 1 40 08 05 80,48.8844969,2.3258681
+node/3880874810,Nina Sushi,restaurant,japanese,japanese,,,,,48.8451259,2.3208317
+node/3916696565,Yaki Shop,restaurant,japanese,japanese,15 Rue du Roule,Mo-Sa 11:45-23:30,,+33 1 45 08 12 95,48.8607088,2.3436325
+node/3916696568,Gawa,restaurant,japanese;tibetan,japanese,21 Rue du Roule,12:00-22:30; Sa-Su 12:00-23:00,https://restogawa.com,,48.8610181,2.3438007
+node/3920295906,Benkay,restaurant,japanese,japanese,,,,+33 1 40 58 21 26,48.8495232,2.2827594
+node/3920619858,Sushi Yaki,restaurant,japanese,japanese,,,,,48.8664412,2.360936
+node/3955986236,La Table d'Aki,restaurant,japanese,japanese,,,,,48.8510843,2.3194279
+node/3961750081,Y-Izakaya,restaurant,japanese,japanese,,"Mo-Sa 12:00-14:30,19:30-23:00",https://y-izakaya.com,+33 9 82 32 05 89,48.8853834,2.3255491
+node/3961978459,Canal Sushi,restaurant,japanese,japanese,,Mo-Sa 18:00-22:30; Su 11:30-22:30,https://www.canalsushiooka.fr/,,48.8779288,2.3654673
+node/3980676682,Chiyoda,restaurant,japanese,japanese,,"Mo-Sa 11:30-15:00,18:30-23:00; Su 18:30-23:00",,,48.8615785,2.3421005
+node/3980826532,Nodaiwa,restaurant,japanese,japanese,,"Mo-Sa 12:00-14:30, 19:00-22:00",,+33142860342,48.8643879,2.3332473
+node/3985131508,Sushi 2007,restaurant,japanese,japanese,,,,,48.8752042,2.3045252
+node/4016860789,Bistrot Tokyo,restaurant,japanese,japanese,,,,+33 1 40 34 81 39,48.8743295,2.3584233
+node/4051799347,Sushi Ichi,restaurant,japanese,japanese,1 Rue du Moulinet,"Mo 18:30-23:00; 
+Tu-Sa 11:45-15:00, 18:30-23:00; Su 18:30-23:00",https://sushiichi.fr/,,48.8272649,2.3564923
+node/4109405290,Kodawari Ramen (Yokochō),restaurant,japanese;ramen,japanese,29 Rue Mazarine,Mo-Su 11:45-23:00,https://kodawari-ramen.com,+33 1 43 29 37 67,48.8546284,2.3381142
+node/4123836389,Yoki,restaurant,japanese,japanese,18 Rue du Maine,,https://yoki75014.fr,,48.8406881,2.3224472
+node/4125470312,Yoki,restaurant,japanese,japanese,,"18:00-23:00, Mo-Sa 10:30-14:30",https://yokisushi.com,+33 1 48 78 09 95,48.877117,2.3446736
+node/4128558038,Ayako Teppanyaki,restaurant,japanese,japanese,67 Rue de l'Ouest,"Mo-Sa 12:00-14:30,19:00-22:30",https://www.ayakoteppanyaki.fr/,+33 1 43 21 63 44,48.8357433,2.3187866
+node/4128589362,Awabi,restaurant,japanese,japanese,,"Mo-Sa 11:45-15:00,18:45-22:30; Su 18:45-22:30",,,48.8365665,2.3205359
+node/4129788795,Mizumi,restaurant,japanese,japanese,,"Mo-Su 18:45-22:45, Mo-Fr 11:45-14:45",https://www.mizumi-sushi.com/,,48.845814,2.2778682
+node/4137979289,Aji Kyo,restaurant,japanese;sushi,japanese,,"Mo-Su 12:00-14:45,18:30-22:45",,,48.8352559,2.3037387
+node/4153944489,Ippin Rāmen,restaurant,japanese,japanese,,Mo-Sa 12:00-22:30,,+33 1 48 28 00 51,48.8337069,2.3044565
+node/4153944693,Matsuya,restaurant,japanese,japanese,,,,,48.8513574,2.3474061
+node/4153965289,Sushi Gare,restaurant,japanese,japanese,,"Mo-Fr 11:00-15:00, Mo-Su 18:00-22:30",,+33 1 42 50 60 60,48.8292431,2.3017564
+node/4187963973,Planet Sushi,restaurant,japanese,japanese,,,,,48.8843344,2.2973671
+node/4207592630,Sumibi Kaz,restaurant,japanese,japanese,11 Rue de Montyon,"Tu-Sa 12:00-14:30, 19:00-23:00",https://www.sumibi-kaz.com,+33 1 45 80 26 98,48.8730386,2.3441219
+node/4207596442,Kiku,restaurant,japanese,japanese,,,,,48.8731729,2.343787
+node/4225805897,Japorama,restaurant,japanese,japanese,,,,+33 1 56 24 38 04,48.8502528,2.3397112
+node/4268778573,Kokoya,restaurant,japanese,japanese,,Mo-Sa 00:00-24:00,,,48.8832979,2.3234274
+node/4291615044,Dakawa,restaurant,bento;korean;japanese,bento,128 Rue de Charenton,Mo-Fr 12:00-14:00,,,48.8460358,2.3793657
+node/4314444482,Sukiyaki,restaurant,japanese,japanese,,,,+33 1 45 84 82 86,48.8269114,2.3805971
+node/4326102942,Tsukizi,restaurant,japanese,japanese,,"Tu-Sa 12:00-14:00,19:00-21:00",https://www.tsukizi.fr,+33 1 43 54 65 19,48.8531634,2.3339911
+node/4326139339,Sous les Cerisiers,restaurant,japanese,japanese,,"We-Sa 19:00-22:00, Th-Su 12:00-14:30",https://www.souslescerisiers.com,+33 1 42 77 46 24,48.8438775,2.3281802
+node/4326240394,Gomaya,restaurant,japanese,japanese,,"Mo-Sa 12:00-15:00,19:00-23:00",,,48.851435,2.34455
+node/4398721398,Kanaco,restaurant,japanese,japanese,,"18:00-22:00, Mo-Fr 11:45-15:30",,,48.8252236,2.3721809
+node/4407078008,Lili,restaurant,chinese;japanese,chinese,,Mo-Sa 10:30-22:00,,,48.8257975,2.3740606
+node/4409890491,Yamato,restaurant,japanese,japanese,,"Mo-Sa 11:00-15:00, Mo-Fr,Su 18:00-23:00",,+33 1 43 20 16 34,48.8406066,2.3332596
+node/4412152990,Abri Soba,restaurant,japanese;noodle,japanese,10 Rue Saulnier,"Tu-Sa 12:00-14:00, 19:00-22:30",,,48.8750272,2.3444884
+node/4437978291,Ayama,restaurant,japanese,japanese,,"Tu-Su 11:30-14:40,18:30-22:30",,,48.8365453,2.4045234
+node/4438459259,Rice & Fish,restaurant,sushi;japanese,sushi,16 Rue Greneta,"Mo-Tu 12:00-14:30; We-Fr 12:00-14:30,19:00-22:15; Sa 12:30-14:30,19:00-22:15; Su off",,+33 1 42 36 63 72; +33 9 71 50 06 41,48.865272,2.3513045
+node/4447481638,Kokoro,restaurant,japanese,japanese,,"12:00-14:00, 19:30-22:30",,,48.846231,2.352434
+node/4472518489,Kamakiri Hakata  Udon,restaurant,japanese,japanese,12 Rue de Port Mahon,,,+33 1 42 66 14 30,48.8697557,2.3340887
+node/4484496601,Shikoku,restaurant,japanese,japanese,,,,,48.8731456,2.3259083
+node/4543576316,Kibo no Ki,restaurant,japanese;ramen,japanese,,,,,48.8709175,2.3263077
+node/4588804628,Matsuri,restaurant,japanese,japanese,,"Mo-Su 12:00-15:00,19:00-23:00",https://matsuri.fr,+33 1 80 27 04 42,48.8554299,2.3249135
+node/4593396261,New Yoko,restaurant,japanese,japanese,104 Boulevard Poniatowski,"Th-Tu 11:30-14:30, Mo-Su 18:30-22:30",,,48.8349353,2.4063688
+node/4620581289,Ghido Ramen Paris,restaurant,japanese,japanese,77 Rue du Faubourg Saint-Martin,"Tu-Fr 12:00-14:30, 19:00-22:30; Sa-Su 12:00-15:00, 19:00-22:30",,+33 1 42 06 38 51,48.8724564,2.3574174
+node/4624033090,Ippudo Louvre,restaurant,japanese,japanese,74 Rue Jean-Jacques Rousseau,"Mo-Th 12:00-15:00, 18:00-22:00; Fr 12:00-15:00, 18:00-23:00; Sa 12:00-23:00; Su 12:00-23:30",,+33 1 42 86 09 85,48.8645516,2.3446787
+node/4624214411,Nagoya,restaurant,japanese,japanese,58 Boulevard du Montparnasse,,,,48.8442435,2.3221036
+node/4744830551,Onigami,restaurant,japanese,japanese,,Mo-Fr 12:00-15:00,,,48.8766576,2.351426
+node/4788392222,Yooki,restaurant,japanese,japanese,,"Mo-Sa 11:40-14:45, Mo-Su 18:40-22:45",http://www.yookisushi05.fr/,,48.8391693,2.3400065
+node/4823836362,Hokkaido,restaurant,japanese,japanese,,"Mo-Su 11:30-14:30,18:00-22:30",https://www.hokkaidoparis.com/,+33 1 40 35 08 53,48.878278,2.3557891
+node/4839931721,Yamadaya,restaurant,japanese,japanese,,"Mo-Su 11:30-14:30,18:30-23:00",,,48.8794659,2.3491496
+node/4855693222,MiZushi,restaurant,japanese,japanese,,,,,48.8770883,2.3373185
+node/4859813179,Gyoza Bar,restaurant,japanese,japanese,24 Rue Saint-Lazare,,,,48.8767922,2.3369415
+node/4867711731,Le Bar à sushi Izumi,restaurant,sushi;japanese,sushi,55 Boulevard des Batignolles,"Tu-Sa 12:00-14:00,19:30-22:00",https://lebarasushi.com/,+33 1 45 22 43 55,48.8814468,2.3183175
+node/4867961422,Daikichi Sushi,restaurant,japanese,japanese,,"Mo-Sa 11:30-14:30, Mo-Su 18:30-22:30",,+33145269515,48.8829984,2.3470138
+node/4897051868,Ikken,restaurant,japanese,japanese,18 Rue de la Chaise,"Mo-Sa 11:30-14:30,18:30-22:15",,+33 1 83 06 12 38,48.8530621,2.3270216
+node/4903324722,Nobinobi,restaurant,japanese,japanese,,,,,48.897809,2.3748703
+node/4903782063,Mama No Bento,restaurant,japanese,japanese,32 Rue Poissonnière,"Mo-Fr 11:30-20:00, Sa 11:30-15:00; PH off",,+33 9 87 73 41 61,48.8698474,2.3479331
+node/4908762379,IDO,restaurant,chinese;japanese,chinese,,,,+33 1 45 66 95 62,48.8396591,2.3056474
+node/4935628438,Kunitoraya - Restaurant,restaurant,japanese,japanese,5 Rue Villedo,Mo-Sa 19:30-20:00,,+33 1 47 03 07 74,48.8661805,2.3362674
+node/4936000057,Asia Food,restaurant,japanese,japanese,,"12:00-15:00,19:00-22:30",,+33 1 43 35 34 32,48.8346465,2.323814
+node/4937400030,Mei Ko,restaurant,japanese,japanese,,"18:00-23:00, Mo-Sa 11:30-14:30",https://www.bettermeiko.com,+33 1 40 26 15 78,48.864038,2.3415356
+node/4950713552,Yamato Grill,restaurant,japanese,japanese,54 Rue Jean-Jacques Rousseau,,,,48.8638091,2.3432464
+node/4964280621,Yoshi World,restaurant,japanese,japanese,,,,,48.8721948,2.3630046
+node/4966112782,Moshi Mo,restaurant,japanese,japanese,,Mo-Sa 11:00-23:00,,,48.8475517,2.3713418
+node/4968226339,Sushi Sun II,restaurant,japanese,japanese,,,,,48.8682947,2.4008547
+node/5001825213,Shin Izakaya,restaurant,japanese,japanese,,"Tu-Sa 19:00-23:30, We-Sa 12:00-14:30",https://www.shin-izakaya.fr,+33 1 86 04 39 28,48.8529557,2.3339355
+node/5003432656,Akabeko,restaurant,japanese;french,japanese,40 Rue de l’Université,"Tu-Sa 12:00-13:45,19:00-21:45",https://akabekorestaurant.com,+33 1 42 61 26 64,48.8576098,2.3284619
+node/5016723122,Kintaro,restaurant,japanese,japanese,,"19:00-22:45, Mo-Sa 12:00-14:45",https://www.kintaro15.fr,+33 1 44 19 88 88,48.8366426,2.296064
+node/5025901622,Sakura,restaurant,japanese,japanese,,,,,48.859591,2.386849
+node/5026230539,Oishi,restaurant,japanese,japanese,122 Avenue Parmentier,"Mo-Sa 11:30-15:00,18:30-23:00; Su 18:30-23:00",,+33 1 43 57 15 96,48.8678565,2.3728477
+node/5061070768,Lacigne,restaurant,japanese,japanese,124 Avenue Parmentier,"Mo-Sa 12:00-15:00,19:00-22:00",,,48.8679185,2.3728025
+node/5076884175,Tokko,restaurant,japanese,japanese,133 Avenue Parmentier,"Mo-Sa 12:00-14:50, 19:00-22:50; Su 19:00-22:45",,+33 1 40 21 75 24,48.8696269,2.3711043
+node/5093982523,Hokkaido,restaurant,japanese,japanese,,"Mo-Sa 11:30-14:30,18:30-22:30",,,48.8357481,2.3467061
+node/5105671145,Gourmandise Duhesme,restaurant,chinese;japanese,chinese,65 Rue Duhesme,Mo-Su 11:00-23:00,,,48.8933306,2.3424736
+node/5129121007,Yokorama,restaurant,japanese,japanese,,,,,48.848149,2.340661
+node/5129121010,Sushiyaki,restaurant,japanese,japanese,,,,,48.8484822,2.3405294
+node/5129398546,Umi,restaurant,japanese,japanese,,,,,48.8861314,2.312156
+node/5132850848,Sola,restaurant,french;japanese,french,,"Tu-Sa 12:00-14:00, 19:00-22:00",https://www.restaurant-sola.com/,,48.8515784,2.3483405
+node/5146867450,The Kitchen,restaurant,japanese,japanese,44 Rue de Ponthieu,,https://thekitchenparis.com/,+33 6 98 44 34 07,48.8715278,2.3071869
+node/5155105469,Le Comptoir Japonais,restaurant,japanese,japanese,,,,,48.8640568,2.3721729
+node/5171664754,Sanyo Sushi,restaurant,japanese;sushi,japanese,270 Rue du Faubourg Saint-Antoine,"Tu-Su 11:45-14:45,18:45-22:45",,+33 1 53 33 03 76,48.8486544,2.392891
+node/5180365677,Yokosuna,restaurant,japanese,japanese,4 Rue Léopold-Bellan,"Mo-Sa 11:00-15:00,18:00-23:00; Su 18:00-23:00",,,48.8664701,2.3468563
+node/5200094222,Sushi Crimée,restaurant,japanese,japanese,193 Rue de Crimée,,,,48.8910928,2.3760943
+node/5209260098,Neko Ramen,restaurant,japanese,japanese,6 Rue de la Grange Batelière,Mo-Su 12:00-22:30,https://www.nekoramen.fr,,48.8731313,2.3423234
+node/5224671129,Izu,restaurant,japanese,japanese,,"12:00-14:45,19:00-23:00",,,48.833722,2.3549098
+node/5228002921,Akiyoshi,restaurant,japanese,japanese,,,https://chakaiseki-akiyoshi.fr,,48.8469705,2.298941
+node/5245856668,Yoshi,restaurant,japanese,japanese,,"Mo-Fr 12:00-13:00,17:00-23:00",,,48.8534291,2.3878103
+node/5317035321,Breathe Montorgueil,restaurant,japanese;sushi,japanese,3 Rue Mandar,"Mo-Sa 12:00-14:30,18:30-22:00; Su 11:30-14:30,18:30-22:00",https://www.breathe-restaurant.com/,+33 1 89 33 52 13,48.8655457,2.3463447
+node/5331627838,Chichisan,restaurant,japanese,japanese,,,,,48.8726335,2.3274575
+node/5340855449,Washingtonia,restaurant,japanese,japanese,,,,,48.8736998,2.3176718
+node/5367840406,Été Edo,restaurant,japanese,japanese,,"Mo 18:00-23:00; Tu-Sa 11:00-15:00,18:00-23:00; Su 17:00-23:00",https://www.eteedo.fr/,,48.8378589,2.3078522
+node/5381388506,Bean,restaurant,japanese,japanese,,Mo-Sa 11:00-22:00,,+33 1 40 20 00 98,48.8676107,2.3329917
+node/5396813215,Tomiki,restaurant,japanese,japanese,,"Mo-Sa 12:00-14:30, Mo-Su 19:00-23:00",,+33 1 46 22 78 86,48.8844707,2.3149369
+node/5398207521,Iné,restaurant,japanese,japanese,,Mo-Fr 12:00-14:30,,+33 6 70 93 22 39,48.8719792,2.3504903
+node/5429028021,Minori Sushi,restaurant,japanese;sushi,japanese,,,,,48.8563452,2.3573111
+node/5452180621,Shinjuku,restaurant,japanese,japanese,,"Mo-Su 11:45-14:40,18:45-22:41",,,48.831318,2.3415669
+node/5472781922,Happy Sushi,restaurant,japanese,japanese,19 Rue Le Marois,"Mo-Fr 11:00-14:30,18:00-22:30",,+33 9 83 96 24 79; +33 6 18 86 66 22,48.8388878,2.2616333
+node/5514870087,Yamanashi,restaurant,japanese,japanese,,,,,48.8690215,2.3600144
+node/5518213298,Sakura,restaurant,japanese;sushi,japanese,1 Rue du Borrégo,"Mo-Sa 12:00-14:30, 19:00-23:00; Su 19:00-23:00",http://sakuralifan.fr/,+33 1 46 36 08 07,48.8724988,2.398086
+node/5584052869,Teppanyaki Sushi,restaurant,japanese,japanese,,,,+33 1 46 22 88 85,48.8847352,2.3118711
+node/5599022934,Saveurs Zen,restaurant,japanese,japanese,,Mo-Fr 11:30-15:00,,,48.8684918,2.34155
+node/5615274823,Okinawa Sun,restaurant,japanese,japanese,,"Mo-Sa 11:30-14:30,18:00-22:30",https://www.sushi15.fr/,+33 6 51 45 34 00,48.84192,2.2999665
+node/5679969921,Koko,restaurant,japanese,japanese,14 Quai de la Loire,Tu-Su 12:00-23:00,http://koko-bistro.com,+33 1 40 34 15 95,48.8838277,2.3719513
+node/5695218831,Hanafousa,restaurant,japanese,japanese,,,,,48.8536098,2.3355261
+node/5715271118,Ito Sushi,restaurant,japanese,japanese,2 Rue Adolphe Mille,"Mo-Sa 11:45-14:30,18:00-22:30; Su 18:00-22:30",https://itoshushi.fr,+33 1 42 02 69 05; +33 6 51 61 50 93,48.8881741,2.3891755
+node/5773892010,Okawari,restaurant,japanese;bento,japanese,,"Mo-Sa 18:30-22:00, Tu,Sa 11:30-14:00",,,48.8422656,2.3107638
+node/5802043753,kirin,restaurant,japanese,japanese,,,,,48.8890068,2.3164557
+node/5802234132,Eunoé,restaurant,french;japanese,french,6 Rue Rochebrune,"Tu-We 12:00-14:30,19:00-22:30; Th-Sa 12:00-14:30,19:00-23:00; Su 12:00-16:00",http://www.eunoe-restaurant.com/,+33 7 67 96 86 36,48.8608257,2.3789798
+node/5895991086,Osaka,restaurant,japanese,japanese,1 Rue Jouvenet,,,+33 1 45 25 60 29,48.8411963,2.265449
+node/5930370100,Kisoro,restaurant,japanese,japanese,,,,,48.8757207,2.3227733
+node/5957726485,Ta Sushi,restaurant,japanese;sushi,japanese,7 Rue Marie Stuart,,,,48.8649686,2.3479084
+node/5980951946,Hotaru,restaurant,japanese,japanese,18 Rue Rodier,"Tu-Sa 12:30-14:30,19:00-22:00",,+33 1 48 78 33 74,48.8782074,2.3427222
+node/5982967079,Shinjuku Sushi,restaurant,japanese,japanese,16 Rue Lacharrière,"Mo-Sa 11:30-14:30,18:30-22:30; Su 18:30-22:30",,+33 1 48 06 23 75,48.8617488,2.3777791
+node/6015226358,Iki,restaurant,japanese,japanese,,,,+33 1 43 31 43 89,48.8424996,2.3633217
+node/6043682335,Sanjo,restaurant,japanese;ramen,japanese,,"Mo-Sa 12:00-14:30, 18:30-22:15",,,48.8663469,2.3331574
+node/6044324520,Line Sushi,restaurant,sushi;japanese,sushi,,,,+33 1 45 23 18 29,48.8740953,2.3431805
+node/6068367525,Ichi Ramen,restaurant,japanese,japanese,52 Rue d'Aboukir,,,+33 9 77 85 65 73,48.8673114,2.3457578
+node/6073030894,Kura,restaurant,japanese,japanese,56 Rue de Boulainvilliers,"Tu-Sa 12:00-14:00, 19:30-22:00; Su 12:30-14:30",https://www.restaurantkura.com/,+33 1 45 20 18 32,48.8575105,2.2749571
+node/6073862889,Jioko,restaurant,japanese,japanese,9 Rue de l'Isly,,,+33 1 42 93 35 13,48.8747208,2.3256018
+node/6095586789,Oketa,restaurant,japanese,japanese,24 Avenue de Flandre,"Mo-Sa 12:00-15:00,19:00-23:00; Su 19:00-23:00",,,48.8854758,2.3708354
+node/6111286385,Ai Hsu,restaurant,japanese;asian;taiwan,japanese,16 Rue Saint-Sébastien,"Mo-Sa 12:00-15:00,19:00-22:00",,+33 9 53 92 51 31,48.8609731,2.3688535
+node/6187785863,Akira,restaurant,japanese,japanese,,,,,48.8813717,2.2917188
+node/6189982885,Koï,restaurant,japanese,japanese,34 Rue Chevert,"Mo-Sa 11:30-14:45,18:00-22:45; Su 18:00-22:45",,+33 1 45 55 71 48,48.8545591,2.3075491
+node/6221012934,Sushi Club,restaurant,japanese,japanese,,,,,48.8541182,2.3719557
+node/6280619788,Idea Sushi,restaurant,japanese,japanese,,"18:10-23:00, Mo-Sa 11:00-15:00",,,48.886455,2.3930101
+node/6287698548,Madama,restaurant,japanese,japanese,,,,+33143354808,48.8427324,2.3243127
+node/6301532285,New Hawaïenne,restaurant,japanese,japanese,15 Rue Louis Bonnet,"Mo-Su 12:00-15:00, Tu-Su 18:00-22:30",,,48.8710308,2.3765493
+node/6356568793,Jinchan Yokocho,restaurant,japanese,japanese,,"Mo-Fr 12:00-14:30, 19:00-22:30; Sa-Su 12:00-15:00, 19:00-22:30",,,48.8693477,2.3687792
+node/6390592717,Sushi Gan,restaurant,japanese,japanese,41 Rue des Petits Champs,,,,48.8668671,2.3360852
+node/6438640685,Taki,restaurant,japanese,japanese,,"Mo-Sa 12:00-14:15,19:00-22:15",,+33 1 45 79 42 28,48.8509615,2.2916907
+node/6465602385,Akitaya,restaurant,japanese,japanese,10 Rue Francœur,"Mo-Sa 12:00-15:00, 18:45-23:00; Su 18:45-23:00",,+33 1 42 51 53 41,48.8902195,2.3423201
+node/6466730524,Nagoya,restaurant,japanese,japanese,,"Mo-Fr 11:30-14:30,18:30-22:30; Sa-Su 18:30-22:30",,+33 1 45 49 23 38,48.8453071,2.3205703
+node/6475763187,Sushi Villa,restaurant,japanese,japanese,216 Rue du Faubourg Saint-Antoine,"Mo-Fr 12:00-14:30,19:00-22:30; Sa,Su 19:00-22:30",,+33 1 43 48 66 05,48.8496366,2.3868176
+node/6499671599,Missyou Poke,restaurant,japanese,japanese,2 Place Maurice de Fontenay,,,+33 1 43 45 48 26,48.8451822,2.3885901
+node/6544798453,Soleil de Kyoto,restaurant,japanese,japanese,,,,,48.8939991,2.3133576
+node/6569819035,Udon Kisin,restaurant,japanese;udon,japanese,,"Mo-Sa 11:45-14:30,19:00-22:30",http://udon-kisin.fr/,+33171267728,48.8702907,2.3105554
+node/6577220042,Okame,restaurant,japanese,japanese,,,,,48.8774118,2.2988807
+node/6580022688,Iki Ramen,restaurant,japanese,japanese,45 Rue de la Gaîté,,,,48.8387501,2.3229362
+node/6593289506,Mido,restaurant,japanese,japanese,53 Rue de Bourgogne,,,,48.8563247,2.3171846
+node/6637201646,Wanobi,restaurant,japanese,japanese,,,,,48.8567055,2.3965914
+node/6641610085,Chez Miki,restaurant,japanese,japanese,,"Mo 12:00-14:30; Tu-Sa 12:00-14:30, 19:00-22:30; Su 19:00-22:30",,+33 1 42 96 04 88,48.8682861,2.3368525
+node/6776083685,Kuma,restaurant,japanese,japanese,8 Rue Cadet,,,,48.8744989,2.3427494
+node/6831188990,Hokkaido III,restaurant,japanese,japanese,,,,,48.8821696,2.3140774
+node/6886905788,Tanori,restaurant,japanese,japanese,,Mo-Su 12:00-22:00,https://linktr.ee/tanori.paris,+33 9 79 73 99 76,48.8555029,2.3741218
+node/6910317912,Moshi1,restaurant,japanese,japanese,29 Avenue de Versailles,"Mo-Sa 11:30-14:45,18:30-22:30; Su 18:30-22:30",https://www.moshi1.fr/,+33 1 45 24 53 94,48.849628,2.2762612
+node/6927258227,Chez HL,restaurant,japanese,japanese,,,,,48.8759285,2.3276196
+node/6944911576,Sushi Zhang,restaurant,japanese,japanese,,,,,48.8761249,2.327559
+node/6952503886,Jinyao,restaurant,japanese,japanese,123 Rue de Montreuil,"Mo-Su 19:00-23:00, Mo-Sa 11:30-15:00",,,48.8511597,2.3969218
+node/6964519392,Le Petit Harajuku,restaurant,ramen;japanese,ramen,129 Rue Oberkampf,"Mo-Sa 12:00-14:30,18:30-23:00; Su 12:00-15:00",https://lepetitharajuku.com/,+33143551363,48.8663367,2.3797921
+node/6976414673,Hoki,restaurant,japanese,japanese,,,,,48.8903632,2.3125053
+node/6992420850,Momoka,restaurant,japanese,japanese,24 Rue Jean-Baptiste Pigalle,Tu-Th 12:00-22:00; Fr 12:00-22:30; Sa 12:30-22:30,https://www.momoka.paris/,+33670403468,48.8791801,2.3334979
+node/7004752103,Naruto Ramen,restaurant,ramen;noodle;japanese,ramen,,"Su-Th 12:00-22:30, Fr-Sa 12:00-23:00",https://naruto-ramen.fr/fr,+33 1 71 60 45 82,48.8754081,2.340611
+node/7023180192,Gumma,restaurant,japanese,japanese,,,,+33 1 44 85 78 10,48.8921703,2.3171763
+node/7025717970,O Sushi,restaurant,japanese,japanese,187-189 Avenue Jean Jaurès,"Mo-Su 11:30-14:30,18:00-22:45",https://osushi19.fr,+33 1 42 00 77 48,48.8882035,2.389496
+node/7041737153,Kodawari Ramen (Tsukiji),restaurant,japanese;ramen,japanese,12 Rue de Richelieu,Mo-Su 11:45-23:00,https://www.kodawari-ramen.com,+33 1 42 61 34 60,48.8643846,2.3362784
+node/7056470548,Shinzzo,restaurant,chinese;japanese,chinese,225 Boulevard Voltaire,"Su-Th 11:00-15:00, 18:30-23:00; Fr 11:00-15:00; Sa (shabbat+00:45)-23:00",,+33 1 43 70 66 66,48.8515264,2.3909744
+node/7057853109,Hokkaido,restaurant,japanese,japanese,,"Mo-Fr 11:30-15:00,18:30-22:30; Sa,Su 18:30-22:30",,+33 1 42 58 05 11,48.8928394,2.3429129
+node/7069215094,Yoshida,restaurant,japanese,japanese,165 Avenue Jean Jaurès,"Mo-Sa 11:30-14:30,18:30-23:00; Su 18:30-23:00",,+33 1 42 39 42 59,48.8874629,2.387404
+node/7123936886,Dream Sushi,restaurant,japanese,japanese,,"12:00-15:00,19:00-23:00",http://www.dreamsushi14.fr,+33 1 45 41 57 43,48.8250608,2.3201313
+node/7126437487,Nagoya,restaurant,japanese,japanese,,,,,48.8766338,2.295672
+node/7193057521,Gintoki,restaurant,japanese,japanese,112 Avenue Parmentier,"Mo-Su 11:30-14:30,18:30-22:30",http://gintoki.fr/,+33 1 43 57 85 45,48.8673606,2.3731973
+node/7227689604,OKITO Le Peletier,restaurant,japanese,japanese,55 Rue du Faubourg Montmartre,"Mo-Sa 12:00-15:00,18:30-23:00; Su 18:30-23:00",https://lepeletier.okito.fr,+33140160923,48.8753639,2.3406528
+node/7285082585,Sushi Passy,restaurant,japanese,japanese,8 Rue Gavarni,"Mo-Sa 12:00-14:30, 19:00-22:30",,+33145258828,48.8585296,2.2824349
+node/7335080726,Sushi Marché,restaurant,japanese,japanese,20 Rue Mirabeau,Tu-Sa 12:00-23:00,http://sushimarche.fr,+33 1 42 88 11 49,48.8467271,2.2710348
+node/7449792490,Smart Bowls,restaurant,french;italian;japanese;american;international;seafood,french,,Mo-Su 08:00-22:00,https://www.smartbowls.fr,+33 6 77 71 46 22,48.8875025,2.3118487
+node/7466054686,Ishin Sushi,restaurant,japanese;sushi,japanese,,,,,48.8348475,2.3480491
+node/7468166248,Sakanaya,restaurant,japanese,japanese,,,https://www.sakanaya20.fr/,,48.8721705,2.391395
+node/7514785271,Mori Café,restaurant,japanese,japanese,2 Rue des Taillandiers,"Mo-Th 12:00-15:00; Fr-Sa 12:00-15:00, 18:00-21:00",https://www.moricafeparis.com/,+33 1 48 06 19 72,48.8534612,2.3757629
+node/7638385037,Naoko,restaurant,japanese,japanese,77 Léon Frot,,https://naoko11.fr,+33 1 44 64 96 85,48.8573437,2.3847341
+node/7683284816,Oniwa,restaurant,japanese,japanese,,,,,48.856496,2.306684
+node/7703821263,Tomi,restaurant,japanese,japanese,186 Rue Legendre,,,,48.8918371,2.3262245
+node/7799077042,Kei,restaurant,japanese;french,japanese,,,,,48.8643561,2.342123
+node/7876135193,Tokyo Yaki,restaurant,japanese,japanese,,,https://www.tokyoyaki20.fr/,,48.8661612,2.3972987
+node/7881868245,Takuya Sushi,restaurant,sushi;japanese,sushi,,,,+33 1 42 63 58 10,48.8892241,2.3189655
+node/7881868252,Onigiriya,restaurant,japanese,japanese,,,,,48.8895961,2.3193634
+node/7948782814,Sushi Gobelins,restaurant,japanese,japanese,,"Mo-Sa 11:30-15:00, Mo-Fr 18:00-23:00",,,48.8371657,2.3523413
+node/7973345006,Fujirama,restaurant,japanese,japanese,,,,+33145448824,48.8432557,2.3200932
+node/7974573456,Koba,restaurant,japanese,japanese,,,,,48.8694389,2.3345571
+node/8005907665,Gili-Gili,restaurant,japanese,japanese,48 Rue Notre-Dame-de-Lorette,,https://www.gili-gili.fr/,+33 1 44 63 89 09,48.879628,2.3362429
+node/8235215013,Don Yoku,restaurant,japanese,japanese,,"Tu-Su 12:00-15:00,19:00-23:00",,,48.8287922,2.3246801
+node/8246094450,やすべえ,restaurant,japanese,japanese,,"Tu-Sa 12:00-14:30,19:00-21:45",,,48.8659274,2.3351935
+node/8311165165,Cocoon,restaurant,japanese,japanese,97 Rue des Moines,Mo-Fr 09:30-19:00; Sa 10:30-19:00,,+33 9 51 22 98 16,48.8925938,2.3225789
+node/8334280607,Sushi Emany,restaurant,japanese;ramen;sushi,japanese,,"Mo-Sa 11:30-14:30, Mo-Su 18:30-22:30",,,48.8889856,2.3223377
+node/8334294517,Sushi Xin Fa,restaurant,japanese;sushi,japanese,,"Mo-Su 11:30-14:30,18:30-22:30; PH closed",,,48.8887834,2.3200774
+node/8402427195,Kisoro,restaurant,japanese,japanese,,,,+33 1 42 02 74 69,48.8768909,2.3711375
+node/8462426250,Zuzuttomo Ramen,restaurant,japanese;ramen,japanese,10 Rue Poissonnière,,https://zuzuttomo.fr/,,48.8689407,2.3478337
+node/8493921519,Kintaro,restaurant,japanese,japanese,106 Boulevard Marguerite de Rochechouart,,,,48.8824737,2.3410408
+node/8494571685,eat Sushi,restaurant,japanese;sushi,japanese,,"Mo-Fr 18:30-02:00; Sa 11:30-14:30,18:30-02:00; Su 11:30-02:00",,,48.884656,2.3197968
+node/8614950856,Sushi Yoshida,restaurant,sushi;japanese,sushi,,"Tu-Su 11:00-15:00,18:00-23:00",https://www.sushiyoshida.fr,+33 1 45 43 56 95,48.829431,2.3174961
+node/8639025834,Takesan Donabe Ramen,restaurant,japanese,japanese,20 Rue de la Michodière,"Tu-Fr 12:00-15:00,18:30-22:30; Sa-Su 12:00-22:30",https://www.takesanramen.fr/,+33 1 40 54 08 21,48.8705027,2.3349179
+node/8738970020,Haikara,restaurant,japanese,japanese,,,https://www.haikarafood.com/,,48.8664094,2.3700136
+node/8794963386,Printemps -,restaurant,japanese,japanese,,,,,48.8913526,2.3191687
+node/8825556809,Akasaka,restaurant,japanese,japanese,,"Tu-Sa 12:00-14:00,19:00-22:00",https://www.akasaka.fr/,+33 1 42 88 77 86,48.8584767,2.2805319
+node/8827956517,Sushi Fresh,restaurant,japanese;sushi,japanese,,"11:00-15:00,17:30-22:30",https://sushifreshparis.fr,+33 9 83 60 42 28,48.8428523,2.3381084
+node/8889320865,Ai's Bento,restaurant,japanese,japanese,71 Rue des Gravilliers,"Mo-Sa 12:00-15:00, 19:00-22:00",https://www.aisbento.fr,+33 9 87 09 08 02,48.8645474,2.3540653
+node/8910417755,Yen,restaurant,japanese,japanese,,"Mo-Sa 12:00-14:00,19:30-22:30",https://www.yen-paris.fr/,+33 1 45 44 11 18,48.8545059,2.332759
+node/8998379584,Jinchan Shokudo,restaurant,japanese,japanese,154 Rue du Faubourg Saint-Antoine,"Mo-Fr 12:00-14:30,19:00-22:30; Sa,Su 12:00-15:00,19:00-22:30",https://www.jinchanclickandcollect.fr/,+33 1 43 47 25 50,48.8503179,2.3806265
+node/9063588477,Aki Café,restaurant,japanese,japanese,75 Rue Sainte-Anne,Mo-Fr 11:00-20:30; Sa 10:00-20:30,https://akiparis.fr/pages/contactez-nous,,48.8687275,2.3365482
+node/9146817448,Ogata,restaurant,japanese,japanese,16 Rue Debelleyme,We-Su 11:00-23:00; Mo-Tu 11:00-20:00,https://ogata.com,+33180977680,48.8610348,2.3634955
+node/9146864043,Hon Ki,restaurant,japanese,japanese,,,,,48.8519867,2.3484797
+node/9172382987,Nagoya Sushi,restaurant,japanese,japanese,50 Cours de Vincennes,"Mo-Sa 11:00-15:00,18:00-23:00; Su 18:00-23:00",http://sushi-nagoya.fr/,,48.8473197,2.4034987
+node/9178798917,Muku,restaurant,japanese,japanese,8 Rue Suger,"Mo,Su off; Tu-Sa 19:00-23:00",https://www.muku-paris.fr/,+33 1 42 01 77 85,48.8530353,2.3422008
+node/9191757172,Koï,restaurant,japanese,japanese,,"Mo-Sa 12:00-15:00,19:00-23:00",,,48.8361369,2.3239309
+node/9196305171,Bento&Go!,restaurant,japanese,japanese,,"Mo-Fr 12:00-14:30,18:00-21:30; Sa 12:00-14:30; Su off",,+33 7 78 56 84 74,48.861721,2.3423545
+node/9216339342,Tokaido,restaurant,japanese,japanese,,,,,48.8996983,2.321655
+node/9273093570,Fresh Cube,restaurant,japanese;sushi;bubble_tea,japanese,,,,,48.8355282,2.3748638
+node/9297717418,Yamiyami,restaurant,japanese,japanese,,"Mo-Su 12:00-15:00, 18:00-23:00",,+33 1 40 09 86 14,48.8645774,2.3564317
+node/9360664619,Yoru,restaurant,japanese,japanese,62 Rue de la Roquette,,,,48.855211,2.3742662
+node/9412260150,Nakagawa,restaurant,japanese,japanese,142 Rue Oberkampf,"Tu-Sa 12:00-14:30,19:30-22:30",,+33143552211,48.8663998,2.3808553
+node/9505688595,Aux bonheurs,restaurant,asian;japanese;chinese,asian,7 Avenue Ledru-Rollin,,,+33 9 84 34 18 78,48.84636,2.3683283
+node/9540547217,Fujikayi,restaurant,japanese,japanese,,,,,48.8542724,2.371185
+node/9540570117,Umani,restaurant,japanese,japanese,,,,,48.8545428,2.3718237
+node/9556283220,Sushi Buffet,restaurant,japanese,japanese,,,,,48.8533519,2.3735143
+node/9620705611,La plume,restaurant,japanese;french,japanese,43 Rue Étienne Marcel,,https://laplumeparis.com/,+33 1 80 40 77 40,48.8648155,2.3445171
+node/9658521370,Kintaro Café,restaurant,japanese,japanese,15 Rue Gaillon,Mo-Su 10:00-20:00,,+33 1 40 07 02 80,48.8687813,2.3341923
+node/9670905935,1129 iiniku,restaurant,japanese,japanese,,,,,48.8614079,2.341203
+node/9755920523,Sashimi Bar,restaurant,japanese,japanese,,"Mo-Fr 11:45-14:45,19:00-22:30; Sa-Su 19:00-22:30",https://sashimibar.fr/,,48.8459459,2.3433221
+node/9758470710,Sōma Sando,restaurant,japanese;sandwich,japanese,,Mo-Su 09:00-21:00,http://restaurants-soma.fr/,,48.8485827,2.3319602
+node/9774261830,Royal Fuji,restaurant,japanese,japanese,,,,,48.8994406,2.3713873
+node/9779075120,Biu Biu,restaurant,japanese,japanese,34 Rue Sainte-Anne,"Tu-Fr 12:00-15:00,18:00-22:00, Sa-Su 12:00-22:00",,,48.8666572,2.3358118
+node/9828930468,Sakura,restaurant,japanese,japanese,,"Mo-Su 11:30-14:30,18:30-23:00; Sa 18:30-23:00",https://www.sakura15.fr,+33 1 45 57 50 25,48.8377063,2.2822908
+node/9836555646,Himeji-Jo,restaurant,japanese,japanese,,,,+33 1 45 78 10 42,48.8448622,2.2793566
+node/9845425597,Kyo Montparnasse,restaurant,japanese;sushi,japanese,,,,,48.8409416,2.3244761
+node/9859233495,Okazaki,restaurant,japanese;poke,japanese,,"Mo-Sa 11:30-15:00,18:00-23:30",https://www.okazaki.fr,+33 1 44 61 71 50,48.8444269,2.354991
+node/9868201874,Yakitori,restaurant,japanese,japanese,,"Tu-Su 12:00-15:00,19:00-23:00",,,48.8416539,2.325087
+node/9869273475,Tosakko ramen,restaurant,japanese,japanese,55 Boulevard de Sébastopol,,,,48.8623563,2.3500962
+node/9887754013,Karé,restaurant,japanese,japanese,,"Mo-Sa 12:00-14:45,19:00-22:30",,+33 9 78 80 70 20,48.8557453,2.3400768
+node/9890694417,Ono,restaurant,japanese,japanese,,"Mo-Sa 12:00-15:00,18:45-23:45",https://www.onosushi.fr,+33 1 45 31 72 72,48.835329,2.3021868
+node/9917430882,Ilô,restaurant,japanese,japanese,,"Tu-Sa 12:30-14:00, 19:30-22:30",,,48.8527766,2.3662855
+node/9920144786,Kawamoto,restaurant,japanese,japanese,43 Rue de la Roquette,,https://restaurant-kawamoto.com/,+33 1 47 00 34 36,48.85545,2.3740024
+node/9956947274,Poke Sushi and Co,restaurant,japanese,japanese,,"Mo,Tu,We,Th,Sa 11:30-14:00,18:30-22:30; Fr,Su 18:30-22:30",,,48.845037,2.2710547
+node/10004140328,Nagano,restaurant,japanese,japanese,,"18:00-23:00, Mo-Sa 11:30-15:00",,,48.8543305,2.3382262
+node/10004140331,Manpuku,restaurant,japanese;noodle,japanese,,"We-Mo 11:45-15:00,18:30-22:30",,,48.8531079,2.3377898
+node/10014255683,Ilô,restaurant,japanese,japanese,6 Rue Castex,,https://ilo-restaurant.eatbu.com/?lang=fr,+33 1 44 54 06 61,48.8527565,2.3662448
+node/10047610744,Kanpai,restaurant,japanese;sushi,japanese,,"Tu-Su 12:00-14:45,19:00-22:45",,,48.8428649,2.3300254
+node/10083679400,Atsushi Tanaka,restaurant,japanese,japanese,,"Tu-Sa 12:30-13:30,19:30-21:30",http://www.atsushitanaka.com,,48.8496793,2.3544901
+node/10125185431,Sushirama,restaurant,japanese,japanese,,,,,48.8481723,2.3484017
+node/10147809817,Isshin Ramen,restaurant,japanese;ramen,japanese,168 Rue Montmartre,"Mo-Fr 12:00-14:30, 19:00-23:00; Sa 12:00-23:00",,,48.8706032,2.3429464
+node/10153088252,Yoshinori,restaurant,french;japanese,french,,"Tu,Th-Sa 12:30-13:30; Tu-Sa 20:00-21:00",https://www.yoshinori-paris.com,,48.8529975,2.3377554
+node/10155692043,Ichiban,restaurant,japanese,japanese,28 Rue Lacordaire,"Mo-Sa 11:30-14:30,18:30-22:30; Su 18:30-22:30",http://ichiban75015.fr/,+33 1 40 58 19 28,48.8429083,2.2832261
+node/10178083086,Fuwa Fuwa,restaurant,pancake;japanese,pancake,,12:00-20:00,https://www.fuwafuwapancakes.fr,,48.8656074,2.3338407
+node/10204472071,Matsuri Passy,restaurant,japanese,japanese,2 Rue de Passy,,https://www.matsuri.fr/,+33970 84 5115,48.8585227,2.2840467
+node/10220756517,Matsuda,restaurant,japanese,japanese,,,,,48.8654876,2.3322185
+node/10220756519,Jin,restaurant,japanese,japanese,,"We-Sa 12:00-14:00,18:00-20:00 ""on appointment""",https://www.jin-paris.com,+33 142616071,48.8653406,2.3318567
+node/10269169487,Mozart Sushi,restaurant,japanese,japanese,62 Rue de l'Assomption,"Mo-Fr 11:30-15:00,18:30-22:30; Sa-Su 18:30-22:30",https://mozartsushi.business.site,+33 1 45 25 95 92,48.8548513,2.2690596
+node/10296880409,Kim,restaurant,japanese,japanese,,,,,48.8677318,2.3324052
+node/10314816009,Ikuzo,restaurant,japanese,japanese,110 Rue des Dames,"Mo-Sa 11:30-15:00, 18:30-23:00; Sa 18:30-23:00",,+33 1 42 93 50 07,48.8825221,2.3163425
+node/10620314394,Poketea Factory,restaurant,japanese,japanese,326 Rue Saint-Martin,,,,48.8683999,2.3554616
+node/10620314402,Fuugaya,restaurant,japanese,japanese,330 Rue Saint-Martin,,,,48.868685,2.3556028
+node/10660907862,Yatai Ramen,restaurant,noodle;ramen;japanese,noodle,17 Rue de Châteaudun,,,,48.8758331,2.3391516
+node/10675564249,Ko’Tea,restaurant,japanese,japanese,74 Rue d'Aboukir,,,+33 9 51 75 06 06,48.8676536,2.3468785
+node/10687587203,Kushikatsu Bon,restaurant,japanese,japanese,,,,,48.8654624,2.3691215
+node/10788221806,Yummy,restaurant,japanese,japanese,10 Rue Chanez,"Mo-Sa 11:30-14:30, 18:30-22:30; Su 18:30-22:30",https://restoyummy.com/,+33 1 46 51 20 84,48.8471212,2.2596506
+node/10875522645,L'izakaya Dassai,restaurant,japanese,japanese,53-57 Rue de Grenelle,"Tu-Sa 12:00-14:30,19:00-22:30, Sa 14:30-15:00",https://www.lizakaya-alleno.com/,+33 1 84 74 21 21,48.8542766,2.3250844
+node/10890546705,Ika,restaurant,curry;japanese,curry,,Mo-Sa 12:15-18:00,,+33 6 67 35 49 53,48.8769404,2.3531369
+node/10901367222,Canal Sushi,restaurant,japanese,japanese,,,,,48.8779408,2.3652926
+node/10901399763,Sushi Buffet,restaurant,japanese,japanese,,,,,48.8782078,2.3646283
+node/10926206458,Orient Extrême,restaurant,japanese,japanese,,"Tu-Sa 12:00-14:30,19:30-23:00",https://www.orient-extreme.com/st-germain.html,,48.8532385,2.3321824
+node/10976994043,Akasen La Ligne Rouge,restaurant,japanese,japanese,37 Rue Poussin,"Mo-Su 12:00-15:00, 19:00-22:30",https://akasenlalignerouge.fr/,+33 1 46 51 49 39,48.8483869,2.2611707
+node/10984929413,Jugoya,restaurant,japanese,japanese,,,,+33 1 45 79 03 80,48.844078,2.2922227
+node/11012708054,Petit Naka,restaurant,japanese,japanese,,,,,48.865784,2.3982275
+node/11018709821,BOBO - Anjou,restaurant,japanese,japanese,29 Rue D’anjou,"Mo-Fr 12:00-15:00, 18:30-21:30; Sa 18:30-21:30; Su off",https://75008.bobosnack.com,+33 9 77 56 92 95,48.8714818,2.3216875
+node/11085563235,yaki ginza,restaurant,japanese,japanese,,,,,48.876921,2.3137002
+node/11085574306,natumi,restaurant,japanese,japanese,,,,,48.8773655,2.315006
+node/11085574310,BOBO,restaurant,japanese,japanese,,,,,48.8774528,2.3149843
+node/11146236085,Osaki sushi,restaurant,japanese,japanese,,,,,48.8846199,2.3097673
+node/11147866940,Sugoï Ramen,restaurant,japanese,japanese,,"Mo-Sa 12:00-14:30, 18:30-22:30",https://sugoiramen.fr,+33 9 73 89 25 63,48.8510243,2.3899057
+node/11197442250,Totto,restaurant,japanese,japanese,,"Tu-Fr 12:00-14:00,19:30-22:30; Sa 12:30-14:00,19:30-22:30",https://tottorestaurant.com/,+33 9 83 36 48 68,48.8497559,2.3772047
+node/11215417503,Chez Petit Hugo,restaurant,asian;japanese,asian,102 bis Avenue du Général Michel Bizot,"Mo-Su 11:50-14:45,18:45-22:30",https://chezpetithugo.com/,+33 1 43 43 93 12,48.8383287,2.4041371
+node/11228022019,Oko Sushi,restaurant,japanese,japanese,,,,+33158578933,48.8871199,2.31246
+node/11230588626,Les Trois Royaumes,restaurant,japanese,japanese,,,,,48.8719157,2.3508806
+node/11273654411,Fleurs de Cerisier,restaurant,japanese,japanese,319 Rue du Faubourg Saint-Antoine,"Mo-Fr 12:00-14:30,19:00-22:45; Sa-Su 19:00-22:45",,+33 1 44 93 57 10,48.8488661,2.3937873
+node/11289914855,Sagan,restaurant,japanese,japanese,,,,,48.850338,2.3390988
+node/11364619353,Otaku,restaurant,japanese,japanese,,,,,48.8462937,2.4001454
+node/11364713570,New Yakitori,restaurant,japanese;sushi,japanese,106 Rue Damrémont,"Mo-Sa 11:00-14:30, 18:00-22:30; Su 18:00-22:30",https://newyakitori.fr/,+33 7 68 30 68 78;+33 1 42 54 29 99,48.8938373,2.3366508
+node/11366732770,Pink Fizz,restaurant,japanese,japanese,46 Boulevard de Clichy,,,+33 1 40 25 03 58,48.8830966,2.3357025
+node/11405026983,Matsuri Boétie,restaurant,japanese,japanese,,,,,48.871193,2.3070261
+node/11434890029,Shiki Sushi,restaurant,japanese,japanese,,,,,48.8745541,2.3320122
+node/11514276289,Kitchen,restaurant,japanese;bistro;tapas;fine_dining,japanese,32 Rue Tiquetonne,"Mo 12:00-14:30; Tu-Th 12:00-15:00,19:00-23:00; Fr-Sa 19:00-22:00; Su off",https://www.kitchen-izakaya.com/,+33 9 70 66 18 57,48.8647837,2.3480814
+node/11565179203,Sakata,restaurant,japanese,japanese,,,,,48.8817667,2.3177589
+node/11572499914,Time To Sushi,restaurant,japanese,japanese,230 Rue Saint-Denis,,,,48.868747,2.3522238
+node/11577223669,Erh - Ryuichi Utsumi,restaurant,fine_dining;japanese,fine_dining,11 Rue Tiquetonne,"Fr-Sa 12:00-13:00, 19:00-20:30; Tu, Th 19:00-20:30; We 19:30-20:30",https://www.restaurant-erh.com/,+33 1 45 08 49 37,48.8644463,2.3491488
+node/11579671948,Michi Ramen,restaurant,japanese;ramen,japanese,,,,,48.8592052,2.3494698
+node/11594765378,La maison du mochi,restaurant,japanese,japanese,,,,,48.8840198,2.3141958
+node/11601806370,Kokashita,restaurant,japanese,japanese,64;62 Passage des Panoramas,"Tu-Fr 12:00-14:30,19:00-22:00;Sa-Su 18:00-22:00",https://kokashita.fr,+33 1 40 26 67 35,48.8713924,2.3417604
+node/11619176547,Samourïce,restaurant,japanese,japanese,,,,,48.8804812,2.3596508
+node/11694743558,Sushi Ni,restaurant,japanese,japanese,,,,,48.8699088,2.3463464
+node/11710870362,Bentouya,restaurant,japanese,japanese,12 Rue des Prêcheurs,,,,48.8620425,2.3487229
+node/11782536372,Petit Naka,restaurant,japanese,japanese,4 Rue Merlin,"Tu-Su 11:30-23:00; Mo 11:30-15:00, 17:30-23:00",https://petitnaka.fr/fr,,48.8595751,2.3861534
+node/11835613819,Tampopo,restaurant,japanese,japanese,66 Rue Lauriston,,,,48.8688645,2.2894468
+node/11917661193,Ikkyu,restaurant,japanese,japanese,,,,,48.8860188,2.3100639
+node/11937604632,Sanuki,restaurant,japanese,japanese,,,,,48.8534109,2.3383618
+node/11981144555,Gaijin Ramen - The Restaurant,restaurant,japanese,japanese,40 Rue Jean-Baptiste Pigalle,Mo-Sa 12:00-14:30; Mo-We 19:00-22:30; Th 19:00-23:00; Fr-Sa 18:45-23:00; Su 18:45-22:30,https://gaijinramenlab.com/,,48.8799318,2.3344749
+node/12040600581,Tokyo Yaki,restaurant,japanese,japanese,,,,,48.8476369,2.3872615
+node/12050733069,Yabaï sando,restaurant,japanese,japanese,6 Bis Rue de Lyon,Mo-Su 11:30-22:00,https://yabaisando.com/,+33 1 42 01 30 82,48.8471447,2.3720434
+node/12066825397,Yaki Kobe,restaurant,japanese,japanese,,,,,48.8705197,2.3264997
+node/12147503540,Golden Sushi,restaurant,japanese;vietnamese,japanese,265 Rue du Faubourg Saint-Antoine,,https://goldensushi.fr/,,48.8497685,2.3876627
+node/12162009201,Machiya Bento & Pâtisserie,restaurant,japanese,japanese,30 Rue de Miromesnil,Mo-Sa 12:00-20:30; Su 11:00-18:00,,+33140549470,48.873396,2.3160431
+node/12197393117,Gili-Gili,restaurant,japanese,japanese,,,,,48.8762264,2.3275233
+node/12219355601,Matsu,restaurant,japanese,japanese,47 Rue Belgrand,,https://matsu20.fr/,,48.8646232,2.4082266
+node/12279235382,Bōkan,restaurant,japanese,japanese,,,,,48.8709668,2.341316
+node/12438929323,Sushi D'or,restaurant,japanese,japanese,,,,,48.8911726,2.3345349
+node/12556087032,Akita,restaurant,japanese,japanese,40 Rue des Petits Champs,"Mo-Sa 11:00-14:30,18:00-23:00",https://www.akitaparis.fr/,+33 1 42 96 01 99,48.8672681,2.3350781
+node/12581955271,Yatai Ramen,restaurant,japanese,japanese,,,,,48.8673771,2.3351496
+node/12606435657,Nanaumi,restaurant,japanese,japanese,,,,,48.8696545,2.3300733
+node/12633706971,Muto Donburi,restaurant,japanese,japanese,,,,,48.881554,2.3317272
+node/12647799476,Select.AA,restaurant,japanese,japanese,,,,,48.8755616,2.3491636
+node/12657465501,Mama Curry,restaurant,curry;japanese,curry,13 Rue Rameau,Mo-Su 11:45-15:00,,,48.8679164,2.3365493
+node/12698137501,Coloré,restaurant,japanese,japanese,20 Rue du Ruisseau,,,,48.8924114,2.3401074
+node/12794587419,Kyokoi,restaurant,japanese,japanese,37 Rue de Miromesnil,Mo-Sa 11:00-22:30,https://kyokoi.fr/,0953605829,48.8736365,2.3158277
+node/12800915601,O'ahu,restaurant,asian;japanese,asian,1 Rue Léon Frot,Mo-Fr 11:30-22:30; Sa-Su 18:00-22:30,https://oahuresto.fr/,+33171735150,48.8533189,2.3881653
+node/12921024713,Nikko,restaurant,japanese;sushi,japanese,,,,,48.8697452,2.3346741
+node/12941346310,Keyaki,restaurant,japanese,japanese,,"Tu-Su 11:30-15:00,18:30-23:00",https://keyaki-paris.com,,48.8666523,2.335622
+node/12946615548,Fuugaya Cantine,restaurant,japanese,japanese,51 Boulevard Saint-Martin,,,,48.8686966,2.3561985
+node/12949289356,Konoha Ramen,restaurant,japanese,japanese,4 Rue du Mail,,,,48.8663267,2.3415443
+node/13074176101,Kifune,restaurant,japanese,japanese,44 Rue Saint-Ferdinand,,,,48.8770362,2.2862149
+node/13089039346,Nouille 16,restaurant,japanese,japanese,,,,+33 9 50 45 92 21,48.8767912,2.3542792
+node/13190717066,Yamaya,restaurant,japanese,japanese,,,https://www.yamaya.fr,+33 9 81 43 09 53,48.8518209,2.3174053
+node/13231828832,Okaya Sushi,restaurant,japanese,japanese,39 Rue Jean de la Fontaine,"Mo-Su 11:00-14:30,18:00-22:30",https://okayasushi.fr,+33  1 42 24 55 41,48.8503698,2.2706702
+node/13261276386,Nikayo,restaurant,japanese,japanese,,,,,48.8396641,2.4038668
+node/13387377102,Nobisan,restaurant,japanese,japanese,58 Rue de Turenne,"Mo-Fr 12:30-15:30, 19:00-22:30; Sa-Su 12:30-16:00, 19:00-22:30",https://nobisan-temaki.com/,,48.8588706,2.3646262
+node/13570802521,Tenten Udon,restaurant,japanese,japanese,,,https://kintarogroup.com/tenten-udon/,,48.8674519,2.3361712
+node/13572754601,Menya Ramen,restaurant,japanese;ramen,japanese,25 Rue Montgallet,"Mo-Sa 12:00-14:30, 19:00-22:00",,+33 9 56 80 24 74,48.8437789,2.3881773
+node/13695516976,116 Pages,restaurant,japanese,japanese,2 Rue Auguste Vacquerie,"Tu-Fr 12:00-14:30, 19:00-21:30; Sa 19:00-21:30",https://www.restaurant-116.fr/,+33 1 47 20 10 45,48.870979,2.2963424
+node/13706975031,Yakitori Maki,restaurant,japanese,japanese,,,,,48.8817734,2.3668795
+node/13720474405,Sakura,restaurant,japanese,japanese,,,,,48.8798225,2.3026484

@@ -1,0 +1,27 @@
+# Données brutes trop volumineuses pour GitHub (126 Mo)
+GRAPHE ET OPEN DATA/data/raw/
+
+# Dépendances Node.js
+GRAPHE ET OPEN DATA/node_modules/
+node_modules/
+
+# Paramètres privés Claude Code
+GRAPHE ET OPEN DATA/.claude/
+
+# Fichiers de debug/vérification temporaires
+GRAPHE ET OPEN DATA/exports/check_slide_*.jpg
+GRAPHE ET OPEN DATA/exports/slide*_check.jpg
+GRAPHE ET OPEN DATA/exports/debug_map_script.js
+GRAPHE ET OPEN DATA/exports/_debug_map_script.js
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers temporaires
+*.tmp
+*.log
+__pycache__/
+*.pyc
+.env

@@ -1,0 +1,322 @@
+id,name,category,subcategory,address,postcode,opening_hours,website,phone,wheelchair,visit_minutes,score,latitude,longitude
+relation/284089,Hôtel de ville,tourist_site,attraction,Place de l’Hotel de Ville,75004,Mo-Sa 10:00-19:00,https://www.paris.fr/,+33 1 42 76 40 40,limited,60,9,48.8564265,2.352527
+relation/536982,Palais de Justice de Paris,tourist_site,attraction,,,,,,,30,9,48.8556537,2.344607
+relation/550881,Maison de Nicolas Flamel,tourist_site,attraction,51 Rue de Montmorency,75003,,,,,60,9,48.8635254,2.3531338
+relation/571765,Square Louis-XIII,tourist_site,attraction,,,,,,,60,9,48.8556164,2.3655435
+relation/1060803,Palais de l'Élysée,tourist_site,attraction,,,,https://www.elysee.fr/,,,60,9,48.8703766,2.3166056
+relation/1060822,Hôtel de la Marine,tourist_site,attraction,Place de la Concorde,75008,,https://www.hotel-de-la-marine.paris/,,,60,9,48.8669318,2.323065
+relation/1463538,Hôtel des Invalides,tourist_site,attraction,129 Rue de Grenelle,75007,,https://www.invalides.org/,+33 810 11 33 99,no,60,9,48.8559525,2.3125541
+relation/3066029,Rotonde de Chartres,tourist_site,attraction,,,,,,,60,9,48.8802562,2.3090854
+relation/3075632,La Samaritaine,tourist_site,attraction,9 Rue de la Monnaie,,Mo-Su 10:00-20:00,https://www.dfs.com/,+33 1 88 88 60 00,,60,9,48.8592672,2.3424349
+relation/3170072,Porte Saint-Denis,tourist_site,attraction,Boulevard Saint-Denis,,,,,,60,9,48.8697934,2.3526868
+relation/3262297,Palais du Louvre,tourist_site,attraction,,75001,,https://www.louvre.fr/,+33 1 40205050,yes,30,9,48.8614768,2.3351677
+relation/3300400,Palais Royal,tourist_site,attraction,,,,,,,45,9,48.8635185,2.3369196
+relation/3344870,Sainte-Chapelle,tourist_site,attraction,8 Boulevard du Palais,75001,Jan-Mar 09:00-17:00; Apr-Sep 09:00-19:00; Oct-Dec 09:00-17:00,http://sainte-chapelle.monuments-nationaux.fr/,+33153406080,yes,60,9,48.8553966,2.3450136
+relation/3371164,Hôtel de Soubise,tourist_site,attraction,,,,,,,60,9,48.8603506,2.3576038
+relation/4050160,Parc Montsouris,tourist_site,attraction,,,"Sep PH,Mo-Su 07:00-20:30; Oct 01-Oct Su[-1] PH,Mo-Su 07:00-19:30; Oct Su[-1]-Oct 31,Nov-Feb PH,Mo-Su 07:00-17:45; Mar 01-Mar Su[-1] PH,Mo-Su 07:00-19:00; Mar Su[-1]-Apr 30 PH,Mo-Su 07:00-20:30; May-Jun PH,Mo-Su 07:00-20:30; Jul-Aug PH,Mo-Su 07:00-24:00",https://www.paris.fr/lieux/parc-montsouris-1810,,yes,60,9,48.8222357,2.3380114
+way/4208595,Champ de Mars,tourist_site,attraction,,,24/7,,,yes,60,9,48.856163,2.2978311
+way/4221369,Jardin des Plantes,tourist_site,attraction,,,Mar 01-Mar 30 08:00-18:30; Mar 31-Sep 30 07:30-20:00; Oct 01-Oct 26 08:00-18:30; Oct 27-Feb 28 08:00-17:30,https://www.jardindesplantesdeparis.fr/fr,+33 1 40 79 56 01;+33 1 40 79 54 79,limited,60,9,48.8440393,2.3596915
+way/4263203,Jardin du Palais Royal,tourist_site,attraction,,,Mo-Su 08:00-22:30,,,yes,60,9,48.8650062,2.3378176
+way/4433289,Université Paris 1 Panthéon-Sorbonne - Centre Sorbonne,tourist_site,attraction,17 Rue de la Sorbonne,75005,,https://www.pantheonsorbonne.fr/,,,60,9,48.8486365,2.3436087
+way/5013364,Tour Eiffel,tourist_site,attraction,5 Avenue Anatole France,75007,"09:30-23:45; Jun 21-Sep 2: 09:00-00:45; Jul 14,Jul 15 off",https://www.toureiffel.paris/,,no,90,9,48.8582603,2.2945008
+relation/6826569,Palais de Chaillot,tourist_site,attraction,,,,,,,60,9,48.8618668,2.288865
+relation/9396191,Mémorial des Martyrs de la Déportation,tourist_site,attraction,Allee des Justes de France,,"Oct - Mar, Mar-Dim 10:00-17:00; Avr - Sep, Mar-Dim 10:00-19:00",,,no,60,9,48.8517365,2.3524734
+relation/10142349,Jardins des Champs-Élysées,tourist_site,attraction,,,,,,,60,9,48.8661752,2.3132237
+way/13859706,Cimetière du Père-Lachaise,tourist_site,attraction,8 Boulevard de Ménilmontant,75020,Mo-Fr 08:00-17:30; Sa 08:30-17:30; Su 09:00-17:30,https://www.paris.fr/equipements/cimetiere-du-pere-lachaise-4080,,,60,9,48.8611438,2.3941849
+way/16406633,Tour Montparnasse,tourist_site,attraction,,,Mo-Su 09:30-23:30,,,yes,60,9,48.8421127,2.3219796
+way/16407465,Panthéon,tourist_site,attraction,Place du Panthéon,75005,"Mo-Su 10:00-18:00; Apr 1-Sep 30: Mo-Su 10:00-18:30; Jan 1,May 1,Dec 25: off",https://www.paris-pantheon.fr/,,limited,75,9,48.8461887,2.3460724
+way/16923782,Jardin Atlantique,tourist_site,attraction,,,"Oct 01-Oct Su[-1] 08:00-19:30; Oct Su[-1]-Feb 29 08:00-17:45; Mar 01-Mar Su[-1] 08:00-19:00; Mar Su[-1]-Apr 30,Sep 08:00-20:30; May 1-Aug 31 08:00-21:30; Sa,Su,PH 08:00-09:00 closed",,,,60,9,48.8398756,2.3189805
+way/20326709,Tour Saint-Jacques,tourist_site,attraction,,,May 15-Nov 15: We-Su 10:00-18:00,https://www.toursaintjacques.fr/,,no,60,9,48.8579983,2.3489178
+way/23762981,Basilique du Sacré-Cœur,tourist_site,attraction,,,06:00-22:30,https://www.sacre-coeur-montmartre.com/,,limited,45,9,48.8867961,2.3430272
+way/26584053,Collège des Bernardins,tourist_site,attraction,20 Rue de Poissy,75005,Mo-sa 10:00-18:00; Su 14:00-18:00,https://www.collegedesbernardins.fr/,+33 1 53 10 74 44,,60,9,48.8488289,2.3520343
+way/42332649,Ancienne faisanderie,tourist_site,attraction,,,,,,,60,9,48.8452279,2.3593855
+way/42332651,Reptiles,tourist_site,attraction,,,,,,,60,9,48.8457353,2.3592527
+way/42722202,Église Saint-Roch,tourist_site,attraction,,,,http://www.saintrochparis.cef.fr/,,no,60,9,48.8653817,2.3326659
+way/43020667,Hôtel Lebrun,tourist_site,attraction,,,,,,,60,9,48.8468374,2.3526504
+way/53574149,Pont Neuf,tourist_site,attraction,,,,,,yes,20,9,48.8565248,2.3408132
+way/53574164,Pont Neuf,tourist_site,attraction,,,,,,no,20,9,48.8578047,2.3419414
+way/53582123,Pont au Change,tourist_site,attraction,,,,,,yes,60,9,48.8567097,2.3468433
+way/54053052,Salle Richelieu,tourist_site,attraction,Place Colette,75001,,https://www.comedie-francaise.fr/,+33 1 44 58 15 15,yes,60,9,48.8635374,2.336193
+way/54097804,Fontaine Molière,tourist_site,attraction,,,,,,,60,9,48.8654941,2.336613
+way/54175774,Place Vendôme,tourist_site,attraction,,,,,,yes,20,9,48.8674726,2.3294385
+way/54180046,Église de la Madeleine,tourist_site,attraction,Place de la Madeleine,,,,,yes,60,9,48.870028,2.3244655
+way/54667456,Opéra Garnier,tourist_site,attraction,,,10:00-17:00,https://www.operadeparis.fr,+33 892 89 90 90,yes,60,9,48.8720294,2.3317281
+way/55292128,Hôtel de Lauzun,tourist_site,attraction,,,,,,,60,9,48.851565,2.3589627
+way/55341527,Presbytère,tourist_site,attraction,,,,,,,60,9,48.8463617,2.3488355
+way/55503397,Centre Georges Pompidou,tourist_site,attraction,19 Rue Beaubourg,75004,closed,https://www.centrepompidou.fr,+33144781233,yes,60,9,48.8605235,2.3524395
+way/55751636,Centre Wallonie-Bruxelles,tourist_site,attraction,,,"Mo-We,Fr-Sa 11:00-19:00; Th 14:00-21:00; Su,PH off",https://www.cwb.fr/,+33 1 53 01 96 96,yes,60,9,48.8609964,2.3511217
+way/62819281,Baby Zoo,tourist_site,attraction,,,,,,,60,9,48.8330462,2.4137137
+way/63711049,Immeuble Henri Sauvage,tourist_site,attraction,26 Rue Vavin,75006,,,,,60,9,48.8436578,2.3298104
+way/63971487,Rotonde de la Villette,tourist_site,attraction,,,,,,,60,9,48.8834633,2.3695457
+way/64955027,Cathédrale Saint-Louis des Invalides,tourist_site,attraction,,,,,,,60,9,48.855637,2.3125832
+way/69226411,Paris Story,tourist_site,attraction,,,,https://www.paris-story.com,+33 1 42 66 62 06,,60,9,48.8723873,2.3305146
+way/70147402,Anciennes maisons de vignerons,tourist_site,attraction,,,,,,,60,9,48.8611097,2.405355
+way/72937686,Obélisque de Louxor,tourist_site,attraction,,,,,,yes,60,9,48.8654765,2.3211306
+way/77780351,Maison de Tristan Tzara,tourist_site,attraction,15 Avenue Junot,75018,,,,,60,9,48.8880392,2.3356771
+way/77780940,Moulin de la Galette,tourist_site,attraction,,,,,,,60,9,48.8876533,2.336297
+way/77784652,Vigne du Clos Montmartre,tourist_site,attraction,,,,,,,60,9,48.8882459,2.3402042
+way/78020880,Piscine des Amiraux,tourist_site,attraction,6 Rue Hermann-Lachapelle,75018,,https://www.paris.fr/equipements/piscine-des-amiraux-2944,,,60,9,48.8943494,2.3510361
+way/78535563,Les Docks - Cité de la Mode et du Design,tourist_site,attraction,34 Quai d'Austerlitz,,,,,,60,9,48.8408136,2.3699923
+way/79084394,Maison Planeix,tourist_site,attraction,,,,,,no,60,9,48.8233199,2.3737873
+way/79084623,Cité-refuge de l'Armée du Salut,tourist_site,attraction,12 Rue Cantagrel,75013,,,,,60,9,48.8268194,2.3769443
+way/79641991,Jardin Japonais,tourist_site,attraction,,,,,,,60,9,48.8664457,2.2941266
+way/83059104,Canots du lac,tourist_site,attraction,,,,,,,60,9,48.8780099,2.2633681
+way/83976054,Grande Volière,tourist_site,attraction,,,,,,,60,9,48.8447239,2.3589567
+way/83976101,Dodo manège,tourist_site,attraction,,,,,,no,60,9,48.8430786,2.3617006
+way/84262071,Hôtel Mezzara,tourist_site,attraction,60 Rue Jean de La Fontaine,75016,,,,,60,9,48.8506693,2.2707591
+way/86260473,Jardin des serres d’Auteuil,tourist_site,attraction,3 Avenue de la Porte d'Auteuil,75016;75116,Mo-Fr 08:00-20:00; Sa-Su 09:00-20:00,https://www.paris.fr/equipements/jardin-des-serres-d-auteuil-1780,,,60,9,48.8467064,2.252623
+way/87443668,Laboratoire d'aérodynamisme de Gustave Eiffel,tourist_site,attraction,67 Rue Boileau,75016,,https://www.aerodynamiqueeiffel.fr,+33 1 42 88 47 40,,60,9,48.8423031,2.2630722
+way/106312008,École Militaire,tourist_site,attraction,,,,,,,60,9,48.8518517,2.3048526
+way/112452790,Église du Dôme,tourist_site,attraction,2 Place Vauban,,,https://www.musee-armee.fr/votre-visite/les-espaces-du-musee/dome-des-invalides-tombeau-de-napoleon-ier.html,,,60,9,48.8550463,2.3125387
+way/118759777,Place d’Aligre,tourist_site,attraction,,,Tu-Su 08:00-13:30,,,,60,9,48.8488473,2.3783714
+way/125420674,Grande cascade,tourist_site,attraction,,,,,,,60,9,48.8796564,2.3837284
+way/128206209,Jardin du Luxembourg,tourist_site,attraction,,,"""check website http://www.senat.fr/visite/jardin/horaires.html""; Mar Su[-1]-Sep 30 07:30-19:15+ open ""check closing time on website http://www.senat.fr/visite/jardin/horaires.html""; (sunset-00:10)-(sunrise-00:50) closed; 21:30-07:30 closed",https://www.senat.fr/visite/jardin/,+33 1 42 34 23 62,yes,60,9,48.8467137,2.3363649
+way/148481812,Jardin Catherine Labouré,tourist_site,attraction,,,,,,,60,9,48.8510562,2.320532
+way/148485612,École nationale supérieure des beaux-arts,tourist_site,attraction,14 Rue Bonaparte,75006,,https://beauxartsparis.fr/fr/,,,60,9,48.8571292,2.3338015
+way/163689495,Carrousel de Montmartre,tourist_site,attraction,Place Saint-Pierre,75018,,,,no,60,9,48.8846882,2.3432257
+way/175448742,Assemblée nationale,tourist_site,attraction,,,,https://www.assemblee-nationale.fr/,,no,60,9,48.8617532,2.317959
+way/182821008,Bateaux-Mouches,tourist_site,attraction,,,,https://www.bateaux-mouches.fr/,+33 1 42 25 96 10,yes,60,9,48.863978,2.3058261
+node/191031796,Point zéro des Routes de France,tourist_site,attraction,,,,,,yes,60,9,48.8534015,2.3487885
+way/201611261,Cathédrale Notre-Dame de Paris,tourist_site,attraction,6 Parvis Notre-Dame - Place Jean-Paul II,75004,"Mo,Tu,We,Fr 07:50-19:00; Th 07:50-22:00; Sa,Su 08:15-19:30",https://www.notredamedeparis.fr/,+33 1 42 34 56 10,limited,60,9,48.8529371,2.3498701
+way/226413508,Arc de Triomphe,tourist_site,attraction,,,"Apr 2-Jan 31: Mo-Su 10:00-22:30; Apr 1,Sep 30: Mo-Su 10:00-23:00; Oct 1,Dec 31: Mo-Su 10:00-22:30; Jan 1,May 1,May 8,Jul 14,Nov 11,Dec 25: off",https://www.paris-arc-de-triomphe.fr/,,no,60,9,48.8737782,2.2950354
+way/227483542,Arc de Triomphe du Carrousel,tourist_site,attraction,,,,,,yes,60,9,48.8617276,2.3329082
+way/239873024,Le Carrousel de la Tour Eiffel,tourist_site,attraction,,,,,,,60,9,48.8589211,2.2926215
+way/246993053,Rue du Mont Cenis,tourist_site,attraction,,,,,,,60,9,48.8878142,2.3416721
+way/251136641,Grands Dépôts,tourist_site,attraction,,,,,,,60,9,48.8605849,2.3585931
+node/299730585,Vedettes de Paris,tourist_site,attraction,,,,,,no,60,9,48.8588633,2.2918544
+way/307906882,Moulin de la Galette,tourist_site,attraction,,,,,,,60,9,48.8874,2.3371053
+way/308145258,Pavillon Eiffel,tourist_site,attraction,,,,,,,60,9,48.8584222,2.2947295
+way/308145259,Pavillon Ferrié,tourist_site,attraction,,,,,,,60,9,48.8581023,2.2942531
+node/326372977,Robinier du square René Viviani,tourist_site,attraction,,,,,,,60,9,48.8521855,2.3472903
+way/339016618,Tombe du Soldat inconnu,tourist_site,attraction,,,,,,no,60,9,48.8737505,2.295133
+way/375076234,Pyramide du Louvre,tourist_site,attraction,,,,,,yes,60,9,48.8610132,2.3358545
+way/395864518,Baby Zoo,tourist_site,attraction,,,,,,,60,9,48.8328507,2.4141182
+way/406229046,Cavae des Arènes de Lutèce,tourist_site,attraction,,,,,,yes,60,9,48.8450776,2.352912
+node/411633545,Place du Carrousel,tourist_site,attraction,,,,,,yes,60,9,48.861633,2.3340447
+way/432819047,Place de la Concorde,tourist_site,attraction,,,,,,,20,9,48.8654898,2.321186
+way/437812893,Grande Mosquée de Paris,tourist_site,attraction,2 bis Place du Puits de l'Ermite,75005,Sa-Th 09:00-18:00,https://www.mosqueedeparis.net/,+33 1 45 35 97 33,limited,60,9,48.8420708,2.3551205
+way/450130138,Place de la République,tourist_site,attraction,,,,http://www.placedelarepublique.paris.fr/,,yes,60,9,48.8675412,2.3639876
+way/515068430,Méridienne de l'Observatoire de Paris,tourist_site,attraction,,,,http://vo.imcce.fr/meridienne/,,,60,9,48.8365027,2.336524
+node/530585154,Fontaine Cuvier,tourist_site,attraction,,,,,,,60,9,48.8439963,2.3550311
+way/568554914,Passerelle Jim-Morrison,tourist_site,attraction,,,,,,yes,60,9,48.8492111,2.3671376
+way/568915825,Ferme urbaine pédagogique,tourist_site,attraction,,,,,,,60,9,48.8178673,2.3562649
+way/627785923,La Poivrière,tourist_site,attraction,,,,,,,60,9,48.8661636,2.3521522
+node/681283199,Le Petit Bouillon Pharamond,tourist_site,attraction,24 Rue de la Grande Truanderie,75001,Mo-Su 12:00-24:00,https://www.petitbouillonpharamond.com/,+33 1 40 28 45 18,limited,60,9,48.8630052,2.3485011
+node/782601793,Fontaine Médicis,tourist_site,attraction,,,,https://www.senat.fr/visite/jardin/fontaine_medicis/le_senat_restaure_la_fontaine_medicis.html,,yes,60,9,48.8480587,2.3392944
+way/897673775,Rue du Mont Cenis,tourist_site,attraction,,,,,,,60,9,48.8880195,2.341756
+way/897673776,Rue du Mont Cenis,tourist_site,attraction,,,,,,,60,9,48.8879862,2.3417424
+way/897673777,Rue du Mont Cenis,tourist_site,attraction,,,,,,,60,9,48.8879517,2.3417283
+way/897673778,Rue du Mont Cenis,tourist_site,attraction,,,,,,,60,9,48.8879175,2.3417144
+way/897673779,Rue du Mont Cenis,tourist_site,attraction,,,,,,,60,9,48.887884,2.3417006
+way/897673780,Rue du Mont Cenis,tourist_site,attraction,,,,,,,60,9,48.8878496,2.3416866
+way/936891354,Ancienne Crèmerie,tourist_site,attraction,,,,,,,60,9,48.8456584,2.3425418
+node/968153548,Brasserie Bofinger,tourist_site,attraction,,,"Mo-Sa 12:00-15:00, 18:30-00:00; Su 12:00-15:00, 18:30-23:00",https://www.bofingerparis.com/,+33 1 42 72 87 82,yes,60,9,48.8539095,2.3680433
+node/977193507,Renard des Steppes,tourist_site,attraction,,,,,,,60,9,48.8453955,2.3614522
+node/977193689,Takin,tourist_site,attraction,,,,,,,60,9,48.8449433,2.3611035
+node/977193735,Markhor,tourist_site,attraction,,,,,,,60,9,48.8455992,2.3601919
+node/977193908,Cheval de Przewalski,tourist_site,attraction,,,,,,,60,9,48.8455987,2.3610025
+node/977193930,Tapir malais,tourist_site,attraction,,,,,,,60,9,48.8460274,2.36141
+node/977193947,Chèvres des montagnes rocheuses,tourist_site,attraction,,,,,,,60,9,48.845395,2.3600837
+node/977193965,Flamant des Caraïbes,tourist_site,attraction,,,,,,,60,9,48.8451325,2.3585787
+node/977194054,Vigognes,tourist_site,attraction,,,,,,,60,9,48.8448648,2.3615333
+node/977194140,Casoars à casque,tourist_site,attraction,,,,,,,60,9,48.8461195,2.360275
+node/977194246,Oryx d'Arabie,tourist_site,attraction,,,,,,,60,9,48.8449788,2.3620536
+node/977194357,Gaur,tourist_site,attraction,,,,,,,60,9,48.8444306,2.35884
+node/977194454,Pademelons,tourist_site,attraction,,,,,,,60,9,48.8450246,2.3589585
+node/977194483,Sanglier de Visayas,tourist_site,attraction,,,,,,,60,9,48.8448968,2.3592364
+node/977194543,Chèvres du Sénégal,tourist_site,attraction,,,,,,,60,9,48.8445478,2.3594168
+node/977194662,Wallaby de Bennett,tourist_site,attraction,,,,,,,60,9,48.844406,2.3578617
+node/977194828,Gaur,tourist_site,attraction,,,,,,,60,9,48.8446941,2.3581762
+node/977194847,Goral,tourist_site,attraction,,,,,,,60,9,48.8451002,2.3603422
+node/977194883,Gaur,tourist_site,attraction,,,,,,,60,9,48.8443675,2.3593861
+node/977195099,Potamochère roux,tourist_site,attraction,,,,,,,60,9,48.8446411,2.3605583
+node/977195237,Ara,tourist_site,attraction,,,,,,,60,9,48.8457133,2.3599754
+node/1000763331,Trompe-œil Bach,tourist_site,attraction,,,,,,,60,9,48.8307373,2.366252
+way/1071482635,Limonaire Frères,tourist_site,attraction,,,,,,no,60,9,48.8364644,2.3819198
+way/1087988490,Labyrinthe,tourist_site,attraction,,,,,,no,60,9,48.8353618,2.3817702
+way/1094525772,L'Astrolabe,tourist_site,attraction,,,,,,,60,9,48.8785283,2.2653786
+way/1094525773,Les As du Volant,tourist_site,attraction,,,,,,,60,9,48.8785422,2.2649061
+way/1094525775,Les Speed rockets,tourist_site,attraction,,,,,,,60,9,48.8783575,2.2657497
+node/1107052608,Himalaya,tourist_site,attraction,,,,,,,60,9,48.844063,2.3591577
+node/1107052618,Serre de Nouvelle-Calédonie,tourist_site,attraction,,,,,,,60,9,48.8431338,2.3572563
+node/1107052799,Cévennes,tourist_site,attraction,,,,,,,60,9,48.8439327,2.3586581
+node/1107052804,Maroc,tourist_site,attraction,,,,,,,60,9,48.8441742,2.3588085
+node/1107052847,Corse,tourist_site,attraction,,,,,,,60,9,48.8441587,2.3590142
+node/1107052875,Forêts tropicales humides,tourist_site,attraction,,,,,,no,60,9,48.8433054,2.3580196
+node/1107052881,Rapaces diurnes,tourist_site,attraction,,,,,,,60,9,48.8458624,2.3599834
+node/1107052993,Espagne,tourist_site,attraction,,,,,,,60,9,48.8441758,2.3585181
+node/1107053051,Balkans,tourist_site,attraction,,,,,,,60,9,48.8440565,2.3582832
+node/1107053257,Provence,tourist_site,attraction,,,,,,,60,9,48.8441366,2.3586465
+node/1107053281,Préalpes,tourist_site,attraction,,,,,,limited,60,9,48.8439166,2.3585197
+node/1107053404,USA,tourist_site,attraction,,,,,,,60,9,48.8440008,2.3589658
+node/1107053526,Zone arides des déserts,tourist_site,attraction,,,,,,,60,9,48.8431839,2.3575411
+node/1107053532,Alpes,tourist_site,attraction,,,,,,,60,9,48.8439389,2.358275
+node/1107053598,Histoire des Plantes,tourist_site,attraction,,,,,,,60,9,48.8429803,2.3568019
+node/1107053909,Caucase,tourist_site,attraction,,,,,,,60,9,48.8441665,2.359246
+node/1107053911,La Galerie des Enfants,tourist_site,attraction,,,We 10:00-18:00; Sa-Su 10:00-18:00; SH Mo 10:00-18:00; SH We-Su 10:00-18:00; May 01: off,http://www.galeriedesenfants.com/,,,60,9,48.8425172,2.3561671
+node/1107054023,Japon - Chine,tourist_site,attraction,,,,,,,60,9,48.8440975,2.3594894
+node/1107054668,Tourbière,tourist_site,attraction,,,,,,limited,60,9,48.8438012,2.3582264
+way/1121066634,Maison dite « de Jacques Cœur »,tourist_site,attraction,,,,,,,60,9,48.8589632,2.3560145
+way/1123456865,Maison à l'enseigne du Faucheur,tourist_site,attraction,,,,,,,60,9,48.8558553,2.3568266
+way/1123456866,Maison à l'enseigne du Mouton,tourist_site,attraction,,,,,,,60,9,48.8558431,2.3568914
+node/1125739784,Rapaces nocturnes,tourist_site,attraction,,,,,,,60,9,48.8445919,2.3612089
+node/1125740200,Panda roux,tourist_site,attraction,,,,,,,60,9,48.8441801,2.3598139
+node/1125740585,Binturong,tourist_site,attraction,,,,,,,60,9,48.8442979,2.3601736
+way/1242464921,Batman Escape,tourist_site,attraction,,,,,+33 1 82 28 92 68,,60,9,48.8966537,2.3889026
+way/1242464922,Shuffled,tourist_site,attraction,,,,,+33 1 40 16 51 72,,60,9,48.8964051,2.3885577
+way/1242464924,Quiz Room,tourist_site,attraction,,,Mo 12:00-21:00; Tu-Sa 12:00-23:30; Su 14:00-20:30,,,yes,60,9,48.8960863,2.3889322
+node/1242504311,Cabinet de curiosités,tourist_site,attraction,12 Passage Verdeau,,,,,,60,9,48.8733087,2.3423149
+way/1288442711,Les Grandes Serres du Jardin des Plantes,tourist_site,attraction,,,We-Mo 10:00-17:00; Tu off; May 01: off,https://www.jardindesplantesdeparis.fr/fr/grandes-serres-du-jardin-des-plantes,,,60,9,48.84301,2.3567734
+way/1327050187,Manège du parc Georges Brassens,tourist_site,attraction,,,,,,,60,9,48.831753,2.3012472
+way/1491287810,Le Petit Train,tourist_site,attraction,,,,,,,60,9,48.822255,2.3378558
+node/1656250107,Tours de Notre-Dame,tourist_site,attraction,,,Jan-Mar Mo-Su 10:00-17:30; Apr-Jun Mo-Su 10:00-18:30; Jul-Aug Mo-Th 10:00-18:30; Fr-Sa 10:00-23:00; Su 10:00-18:30; Sep-Oct Mo-Su 10:00-18:30; Nov-Dec Mo-Su 10:00-17:30; Jan 01 off; May 01 off; Dec 25 off,,+33 1 53 40 60 80,no,60,9,48.8533658,2.3493036
+node/1986745614,Cabaret Le Lido,tourist_site,attraction,,,,https://www.lido.fr,+33 1 40 76 56 10,yes,60,9,48.8724266,2.3008705
+node/2088851929,Chais et Entrepôts de Bercy,tourist_site,attraction,,,,,,limited,60,9,48.8327851,2.3883176
+node/2146848454,Cité Florale,tourist_site,attraction,,,,,,,60,9,48.822703,2.3448195
+node/2183872370,Tour de l'Horloge,tourist_site,attraction,,,,https://www.sortiraparis.com/en/what-to-visit-in-paris/history-heritage/articles/290363-did-you-know-this-is-the-oldest-clock-in-paris-and-its-fascinating-history,,,60,9,48.856193,2.3462327
+node/2386545714,Carrières souterraines des Capucins,tourist_site,attraction,,75014,,https://www.seadacc.com/,,,60,9,48.8371564,2.3395284
+node/2446495467,Maison de Madame Violet Trefusis,tourist_site,attraction,,,,,,,60,9,48.850924,2.328973
+node/2448402214,Canauxrama,tourist_site,attraction,,,,https://www.canauxrama.com/,,no,60,9,48.8508544,2.3681264
+node/2845192366,Babouin de Guinée,tourist_site,attraction,,,,,,,60,9,48.8332416,2.4198595
+node/2845192370,Capucin,tourist_site,attraction,,,,,,,60,9,48.8327665,2.4172099
+node/2845192371,Capybara,tourist_site,attraction,,,,,,,60,9,48.8335185,2.4176311
+node/2845192372,Chien des buissons,tourist_site,attraction,,,,,,,60,9,48.8335694,2.4181101
+node/2845192373,Girafe,tourist_site,attraction,,,,,,,60,9,48.8323403,2.4194524
+node/2845192374,Glouton,tourist_site,attraction,,,,,,,60,9,48.8339227,2.4183487
+node/2845192375,Grand Koudou,tourist_site,attraction,,,,,,,60,9,48.8328776,2.4184285
+node/2845192376,Guanaco,tourist_site,attraction,,,,,,,60,9,48.8317882,2.4168664
+node/2845192377,Jaguar,tourist_site,attraction,,,,,,,60,9,48.8334011,2.4180359
+node/2845192380,Lion d'Afrique,tourist_site,attraction,,,,,,,60,9,48.8310766,2.41959
+node/2845192381,Loup ibérique,tourist_site,attraction,,,,,,,60,9,48.8341311,2.4190277
+node/2845192382,Lynx d'Europe,tourist_site,attraction,,,,,,,60,9,48.8338315,2.4180006
+node/2845192383,Mara,tourist_site,attraction,,,,,,,60,9,48.8322148,2.416247
+node/2845192384,Marabout d'Afrique,tourist_site,attraction,,,,,,,60,9,48.8327121,2.4179368
+node/2845192386,Propithèque couronné,tourist_site,attraction,,,,,,,60,9,48.8328041,2.4159236
+node/2845192387,Poudou,tourist_site,attraction,,,,,,,60,9,48.8310245,2.4177516
+node/2845192388,Singe laineux,tourist_site,attraction,,,,,,,60,9,48.8329881,2.4174663
+node/2845192389,Tapir terrestre,tourist_site,attraction,,,,,,,60,9,48.8333984,2.417529
+node/2845192390,Vautour fauve,tourist_site,attraction,,,,,,,60,9,48.8343102,2.419898
+node/2845192391,Zèbre de Grévy,tourist_site,attraction,,,,,,,60,9,48.8316935,2.4183734
+node/2846035531,Autruche,tourist_site,attraction,,,,,,,60,9,48.8325853,2.4182148
+node/2846149302,Addax,tourist_site,attraction,,,,,,,60,9,48.8321129,2.4185267
+node/2846149304,Grand Calao terrestre,tourist_site,attraction,,,,,,,60,9,48.8313143,2.4186572
+node/2846149305,Grue couronnée,tourist_site,attraction,,,,,,,60,9,48.8326179,2.4184909
+node/2846149306,Manchot de Humboldt,tourist_site,attraction,,,,,,,60,9,48.8317571,2.4175394
+node/2846149307,Vigogne,tourist_site,attraction,,,,,,,60,9,48.8326251,2.415763
+node/2846149308,Otarie à crinière,tourist_site,attraction,,,,,,,60,9,48.8320654,2.4172845
+node/2846149310,Puma,tourist_site,attraction,,,,,,,60,9,48.831296,2.4179519
+node/2846149311,Rhinocéros blanc,tourist_site,attraction,,,,,,,60,9,48.8315124,2.4188586
+node/2846511622,Aigrette garzette,tourist_site,attraction,,,,,,,60,9,48.833723,2.418647
+node/2846511623,Ara hyacinthe,tourist_site,attraction,,,,,,,60,9,48.8333367,2.4172979
+node/2846511624,Avocette élégante,tourist_site,attraction,,,,,,,60,9,48.833656,2.41868
+node/2846511625,Calao trompette,tourist_site,attraction,,,,,,,60,9,48.8336347,2.4185416
+node/2846511627,Chevalier gambette,tourist_site,attraction,,,,,,,60,9,48.8335914,2.4187338
+node/2846511628,Cigogne d'Abdim,tourist_site,attraction,,,,,,,60,9,48.8337427,2.4188073
+node/2846511629,Dendrocygne fauve,tourist_site,attraction,,,,,,,60,9,48.833559,2.4186222
+node/2846511630,Echasse blanche,tourist_site,attraction,,,,,,,60,9,48.8335487,2.4188435
+node/2846511631,Flamant rose,tourist_site,attraction,,,,,,,60,9,48.8335036,2.4187406
+node/2846511633,Fossa,tourist_site,attraction,,,,,,,60,9,48.833464,2.415708
+node/2846511634,Lémuriens,tourist_site,attraction,,,,,,,60,9,48.8331122,2.4160451
+node/2846511635,Héron garde-bœuf,tourist_site,attraction,,,,,,,60,9,48.8336902,2.4187471
+node/2846511636,Ibis chauve,tourist_site,attraction,,,,,,,60,9,48.8337317,2.4187481
+node/2846511637,Ibis falcinelle,tourist_site,attraction,,,,,,,60,9,48.8337548,2.4187199
+node/2846511643,Milan royal,tourist_site,attraction,,,,,,,60,9,48.8340761,2.4198391
+node/2846511644,Ombrette,tourist_site,attraction,,,,,,,60,9,48.8336728,2.418609
+node/2846511645,Pigeon de Guinée,tourist_site,attraction,,,,,,,60,9,48.833626,2.4188171
+node/2846511646,Roussette paillée africaine,tourist_site,attraction,,,,,,,60,9,48.83363,2.4167909
+node/2846511647,Sarcelle hottentote,tourist_site,attraction,,,,,,,60,9,48.8335077,2.4186125
+node/2846511648,Souchet d'Europe,tourist_site,attraction,,,,,,,60,9,48.8335388,2.4186801
+node/2846511649,Spatule d'Afrique,tourist_site,attraction,,,,,,,60,9,48.833693,2.418539
+node/2846511650,Tantale ibis,tourist_site,attraction,,,,,,,60,9,48.8336694,2.4188689
+node/2846511651,Tortue rayonnée,tourist_site,attraction,,,,,,,60,9,48.8327045,2.4163472
+node/2846511652,Touraco violet,tourist_site,attraction,,,,,,,60,9,48.8335913,2.4185543
+node/2846511653,Vanneau armé,tourist_site,attraction,,,,,,,60,9,48.8336099,2.4188822
+node/2846511654,Vautour moine,tourist_site,attraction,,,,,,,60,9,48.8342155,2.4199097
+node/2846511655,Vautour percnoptère,tourist_site,attraction,,,,,,,60,9,48.8341778,2.4198114
+node/2846511656,Vivarium européen,tourist_site,attraction,,,,,,,60,9,48.8338149,2.4198954
+node/2871805621,Grille du Coq,tourist_site,attraction,,,,,,yes,60,9,48.8684576,2.3152392
+node/3134285383,Bureau de Gustave Eiffel,tourist_site,attraction,,,,,,yes,60,9,48.8582685,2.2945812
+node/3611517346,Cour de l'Etoile d'Or,tourist_site,attraction,,,,,,,60,9,48.8522054,2.3749353
+node/4376593595,Fontaine du Fellah,tourist_site,attraction,,,,,,yes,60,9,48.84879,2.3210687
+node/4471577804,Rue des Eaux,tourist_site,attraction,Rue des Eaux,,,,,,60,9,48.8575654,2.28408
+node/4533627787,Champs Élysées,tourist_site,attraction,,,,https://en.parisinfo.com/transport/73130/Avenue-des-Champs-Elysees,,,60,9,48.8707573,2.3053312
+node/4705551552,Anoa,tourist_site,attraction,,,,,,,60,9,48.845316,2.3624736
+node/4705551553,Tortue géante des Seychelles,tourist_site,attraction,,,,,,,60,9,48.8445932,2.3596855
+node/4705551570,Porcs-épics,tourist_site,attraction,,,,,,,60,9,48.8454834,2.3595762
+node/4705551571,Outardes Houbara,tourist_site,attraction,,,,,,,60,9,48.8463094,2.3605176
+node/4705551572,Bharal,tourist_site,attraction,,,,,,,60,9,48.8456281,2.3605739
+node/4705551573,Chat de Pallas,tourist_site,attraction,,,,,,,60,9,48.8447297,2.3618426
+node/4705551574,Martre à gorge jaune,tourist_site,attraction,,,,,,,60,9,48.8447668,2.362017
+node/4705551575,Arkal,tourist_site,attraction,,,,,,,60,9,48.8443683,2.3597438
+node/4705551578,Nilgaut,tourist_site,attraction,,,,,,,60,9,48.8449237,2.3606068
+node/4705551579,Nandou,tourist_site,attraction,,,,,,,60,9,48.8447013,2.3610306
+node/4755897334,Versalles,tourist_site,attraction,,,,,,,60,9,48.8324071,2.2880076
+node/4816418121,Sortie des Catacombes,tourist_site,attraction,21 bis Avenue René Coty,75014,Tu-Su 10:00-20:30,,,,60,9,48.8295257,2.3345327
+node/4844461628,Montparnasse,tourist_site,attraction,,,,,,,60,9,48.8424217,2.3286868
+node/5192389258,"Plaque commémorant la première frappe du canon allemand « Pariser Kanonen », le 23 mars 1918",tourist_site,attraction,,,,,,,60,9,48.8847546,2.3708845
+node/5221190419,Barthélémy,tourist_site,attraction,,,"Tu-Th 08:30-13:30,15:30-19:15; Fr-Sa 08:30-19:00",,,,60,9,48.8544952,2.3255993
+node/5426450579,Gnomon astronomique,tourist_site,attraction,,,,,,,60,9,48.8512608,2.3349582
+node/5504190026,Pont du Carroussel,tourist_site,attraction,Pont du Carrousel,,,,,,60,9,48.8592971,2.3328879
+node/5504204621,Pont Morland,tourist_site,attraction,Pont Morland,,,,,,60,9,48.8471128,2.3659914
+node/5504243422,Angle des rues des Saules et Francœur,tourist_site,attraction,Rue des Saules,,,,,,60,9,48.8908314,2.3405192
+node/5504405621,Rue des Rosiers,tourist_site,attraction,Rue des Rosiers,,,,,,60,9,48.8577892,2.3581374
+node/5504419522,Square de Montsouris,tourist_site,attraction,Square de Montsouris,,,,,,60,9,48.8236132,2.3336268
+node/5504419523,Rue Lamarck,tourist_site,attraction,Rue Lamarck,,,,,,60,9,48.8888739,2.3438778
+node/5504421021,Rue de l'Abreuvoir,tourist_site,attraction,Rue de l'Abreuvoir,,,,,,60,9,48.8882109,2.3389711
+node/5510786921,Gare Abandonnée - Ateliers d’Avron,tourist_site,attraction,,,,,,,60,9,48.8535156,2.4076479
+node/5615809866,La Petite Alsace,tourist_site,attraction,,,,,,,60,9,48.8278467,2.3463423
+node/6053950795,Marché aux Timbres,tourist_site,attraction,,,,,,,60,9,48.8687721,2.3144686
+node/6139635385,old Toulouse-Lautrec's studio,tourist_site,attraction,,,,,,,60,9,48.887505,2.3332331
+node/6139648385,Theo and Jo (Van Gogh bro),tourist_site,attraction,,,,,,,60,9,48.8802266,2.3337623
+node/6193948586,Appartement de Ernest Hemingway,tourist_site,attraction,74 Rue du Cardinal Lemoine,,,,,,60,9,48.8448459,2.3495962
+node/6193953285,Résidence Rollin,tourist_site,attraction,14 Rue Rollin,75005,,,,no,60,9,48.8448083,2.350314
+node/6239517889,Rue Mouffetard,tourist_site,attraction,,,,,,limited,60,9,48.8398068,2.3498169
+node/6260601885,One Hour,tourist_site,attraction,24 Rue Émile Lepeu,75011,,https://www.one-hour.fr/,+33 972545043,,60,9,48.8558602,2.3883293
+node/6318502554,Le paradis des enfants,tourist_site,attraction,,,,,,no,60,9,48.8323777,2.3253244
+node/6447395923,PILI RATP,tourist_site,attraction,,,,,,yes,60,9,48.8617098,2.3148081
+node/6687746775,Maillot,tourist_site,attraction,,,,,,,60,9,48.8773674,2.2775542
+node/6688088379,Sablons,tourist_site,attraction,,,,,,,60,9,48.878026,2.2687544
+node/7064900146,History Group Store,tourist_site,attraction,,,,,,,60,9,48.8579648,2.2993451
+node/8960507017,Rivoli 59,tourist_site,attraction,,,,,,limited,60,9,48.8592267,2.3456573
+node/9386410836,Magic mirror,tourist_site,attraction,,,,,,no,60,9,48.8327962,2.3881581
+node/10745189106,Jacques Offenbach,tourist_site,attraction,,,,,,,60,9,48.8894063,2.3290814
+node/10844713782,Pendule de Foucault,tourist_site,attraction,,,,,,yes,60,9,48.8461929,2.3461361
+node/10844713783,Pendule de Foucault,tourist_site,attraction,,,,,,,60,9,48.8659656,2.3550493
+node/11077424018,Rex Studio,tourist_site,attraction,5 Boulevard Poissonnière,75002,,https://www.legrandrex.com/rexstudios,,no,60,9,48.8705976,2.3472734
+node/11102867807,Maison Traditionnelle Japonaise,tourist_site,attraction,,,,,,,60,9,48.8664875,2.2940497
+node/11586646324,Tombeau de Napoleon Ier,tourist_site,attraction,,,,,,,60,9,48.855027,2.3125378
+node/11684342542,Voiture RATP,tourist_site,attraction,,,,,,,60,9,48.8428105,2.3720181
+node/11733634750,Ancienne Légation de Lituanie  (1925-40),tourist_site,attraction,,,,,,,60,9,48.8827946,2.3111548
+node/11734681980,Suricate,tourist_site,attraction,,,,,,,60,9,48.8333918,2.4191471
+node/11734681981,Pécari,tourist_site,attraction,,,,,,,60,9,48.833814,2.4174714
+node/11734681983,Ouistiti,tourist_site,attraction,,,,,,,60,9,48.8331903,2.4170601
+node/11734681984,Nandou de Darwin,tourist_site,attraction,,,,,,,60,9,48.832124,2.4167573
+node/11734681985,Gazelle de Mhorr,tourist_site,attraction,,,,,,,60,9,48.8327389,2.4183429
+node/11734681986,Hippotrague,tourist_site,attraction,,,,,,,60,9,48.8316359,2.4195937
+node/11734681987,Aquarium,tourist_site,attraction,,,,,,,60,9,48.8333192,2.4165249
+node/11734681988,Caméléon,tourist_site,attraction,,,,,,,60,9,48.8334197,2.4165534
+node/11734681989,Lamantin,tourist_site,attraction,,,,,,,60,9,48.833401,2.4169031
+node/11734681990,Serpents,tourist_site,attraction,,,,,,,60,9,48.8336079,2.4172073
+node/11734681992,Fourmi,tourist_site,attraction,,,,,,,60,9,48.8336574,2.4169327
+node/11734703759,Lémuriens,tourist_site,attraction,,,,,,,60,9,48.8332408,2.4158162
+node/11951514275,Repère de crue 1910,tourist_site,attraction,,,,,,,60,9,48.8429972,2.2794193
+node/11975430068,Église Saint Antoine,tourist_site,attraction,,,,,,,60,9,48.8486784,2.3742707
+node/12529997517,Mémorial du bombardement de Paris du 20 janvier 1918 et de la libération de Paris le 15 août 1944,tourist_site,attraction,,,,,,,60,9,48.8455769,2.3396519
+node/12565341501,Le Donjon - Escape The Room,tourist_site,attraction,Place de la République,75011,Mo-Su 09:30-00:30,https://ledonjon.fr/,+33 1 87 65 33 66,,60,9,48.8674366,2.3641835
+node/12717907542,Alley Concept Street,tourist_site,attraction,,75018,,,,,60,9,48.8857206,2.3385525
+node/13093313338,"Plaque commémorative du bombardement de Paris par l'avions allemands, le 30 janvier 1918",tourist_site,attraction,,,,,,,60,9,48.8456575,2.3401335
+node/13093906614,Plaque commémorant le bombardement du allemand «  canons parisiens » le 12 avril 1918,tourist_site,attraction,,,,,,,60,9,48.8555965,2.3599315
+node/13255571238,Oryx d'ArabiÉmeu,tourist_site,attraction,,,,,,,60,9,48.845196,2.3619188
+node/13255598991,Certopithèque de l'Hoest,tourist_site,attraction,,,,,,,60,9,48.8451526,2.3611224
+node/13255598992,Mangabey couronné,tourist_site,attraction,,,,,,,60,9,48.845225,2.3611956
+node/13255598993,Mangabey couronné,tourist_site,attraction,,,,,,,60,9,48.8452637,2.3608992
+node/13255598994,Mangabey noir,tourist_site,attraction,,,,,,,60,9,48.8453205,2.360942
+node/13255598996,Panthère de Chine du Nord,tourist_site,attraction,,,,,,,60,9,48.8458278,2.3608576
+node/13255598997,Orang-outan de Bornéo,tourist_site,attraction,,,,,,,60,9,48.8451744,2.3609946
+node/13282724866,Amazone à joues vertes,tourist_site,attraction,,,,,,,60,9,48.845857,2.3602594
+node/13300634601,Jurassic Island,tourist_site,attraction,,,,,,,60,9,48.8781433,2.2655118
+node/13453761643,Hall d'honneur,tourist_site,attraction,,,,,,,60,9,48.8430301,2.3356999
+node/13530053211,Parcours Biodiversité,tourist_site,attraction,,,,,,,60,9,48.830918,2.4182107
+node/13732380297,Square d'Orléans,tourist_site,attraction,,,,,,,60,9,48.8774825,2.3360508
+node/13734056162,Flood Marking,tourist_site,attraction,,,,,,,60,9,48.8583785,2.3023689
+node/13734060875,Flood Marking,tourist_site,attraction,,,,,,,60,9,48.859033,2.3235518

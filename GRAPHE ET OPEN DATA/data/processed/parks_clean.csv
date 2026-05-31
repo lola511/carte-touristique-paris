@@ -1,0 +1,1051 @@
+id,name,category,subcategory,address,opening_hours,website,phone,wheelchair,visit_minutes,score,latitude,longitude
+way/288035068,Aire des Cyprès,park,garden,,,,,,60,8,48.8787895,2.2397854
+way/647181807,Allée des Cygnes,park,park,,24/7,https://www.paris.fr/equipements/allee-des-cygnes-2875,,,60,7,48.8527761,2.2835698
+way/23123660,Ancien hôpital La Rochefoucauld,park,garden,,,,,,60,8,48.8318593,2.332121
+way/91280888,Arboretum de Paris,park,park,,Oct 28-Feb 28 Mo-Su 09:30-17:00,,,,60,7,48.8217424,2.4564884
+relation/6175646,Archipel des Berges de la Seine - Niki-de-Saint-Phale,park,garden,,Sep 16-Feb 28: Mo-Su 10:00-17:00; Mar 1-May15: Mo-Su 10:00-20:00; May 16-Aug 15: 10:00-21:00; Aug 16-Sep 15: 10:00-20:00,http://equipement.paris.fr/jardins-de-l-archipel-des-berges-de-seine-niki-de-saint-phalle-16811,,yes,60,8,48.8631115,2.3046616
+way/207633429,Bambouseraie,park,park,,,,,,60,7,48.8792742,2.2398908
+relation/5995373,Base de loisirs de la Corniche des Forts,park,park,,,,,,60,7,48.8880251,2.4316949
+way/438374937,Berges de la Seine,park,park,,,,,,60,7,48.8940779,2.2615939
+way/357402153,Bois Dormoy,park,park,,,,,,60,7,48.8874452,2.3588658
+relation/16731685,Bois de Boulogne,park,park,,,,,,180,7,48.8641777,2.2521892
+way/954861500,Bois de Charonne,park,park,Cours de Vincennes,Mo-Fr 08:00-20:30; Sa-Su 09:00-20:30,,,,60,7,48.8501193,2.4091442
+relation/18047835,Bois de Vincennes,park,park,,,,,,180,7,48.8315046,2.4347158
+way/547449327,Bords de Marne,park,park,,,,,,60,7,48.8156975,2.4380476
+relation/1060469,Carré Marigny,park,garden,,,,,,60,8,48.8688968,2.3128011
+relation/10141846,Carré de l'Élysée,park,garden,,,,,,60,8,48.8677045,2.3161609
+relation/10141845,Carré du Rond-Point,park,garden,,,,,,60,8,48.8678342,2.3112492
+way/4208595,Champ de Mars,park,park,,24/7,,,yes,60,7,48.856163,2.2978311
+way/559569216,Champ de Poires,park,park,,,,,,60,7,48.8700097,2.4567938
+way/466176883,Cité Universitaire - Parc Est,park,park,,,,,,60,7,48.8189033,2.3386904
+way/466176263,Cité Universitaire - Parc Ouest,park,park,,,,,,60,7,48.8202912,2.3316345
+node/1409053898,Collection de plantes de Chine,park,garden,,,,,,45,8,48.8460975,2.2520299
+way/460236816,Colombarium,park,garden,,,,,,60,8,48.8741533,2.4327271
+way/479550070,Coulée verte,park,park,,,,,,60,7,48.8403625,2.4051868
+relation/3985957,Coulée verte René-Dumont,park,garden,,May 1-Aug: 31 07:00-21:30; Sep 1-Sep 30: 07:00-20:30; Oct 1-Oct 31: Mo-Fr 08:19:30; Sa-Di 09:00-19:30,https://www.paris.fr/lieux/coulee-verte-rene-dumont-1772,,,75,8,48.8433189,2.3887661
+relation/2646085,Coulée verte du sud parisien,park,park,,,,,,60,7,48.785491,2.2943545
+way/95092958,Cour Pasteur,park,park,,,,,,60,7,48.8412766,2.3446263
+way/553131965,Cour Robin,park,garden,,,,,,60,8,48.8372737,2.3346628
+way/95195271,Cour aux Ernest,park,park,,,,,,60,7,48.8418993,2.3448331
+way/1021149911,Cour de l'Île Louviers,park,garden,,,,,,60,8,48.8498582,2.3630525
+way/1315920536,EDO,park,garden,,,,,,60,8,48.8699611,2.4292859
+way/1211567899,EJM Garden,park,garden,,,,,,60,8,48.8470811,2.291113
+way/1154065789,Espace Coluche,park,park,,,,,,60,7,48.89971,2.3151209
+way/427176757,Espace Verts du Douanier Rousseau,park,park,,,,,,60,7,48.8249362,2.3015906
+way/32216174,Espace canin,park,park,,,,,,60,7,48.8336544,2.3343859
+way/314437192,Espace extérieurs cité Louis Bertrand,park,park,,,,,,60,7,48.8160792,2.3788975
+way/119637302,Espace Édouard Vaillant,park,park,22,,http://www.st-ouen-tourisme.com/fr/decouvertes/fiche/472-espace-edouard-vaillant.html,,,60,7,48.9019162,2.3332963
+way/16924247,Esplanade Gaston Monnerville,park,park,,,,,,60,7,48.843396,2.3369753
+way/258962402,Ferme urbaine de Malakoff,park,park,49-51 Boulevard Gabriel Péri,,,,,60,7,48.8195982,2.2994207
+way/683095531,Forêt linéaire,park,park,,,https://www.paris.fr/equipements/foret-lineaire-sud-17595,,,60,7,48.8999505,2.3785223
+way/547059083,Forêt linéaire Nord,park,park,,"Oct 01-Oct Su[-1] 09:00-19:30; Oct Su[-1]-Feb 29 09:00-17:45; Mar 01-Mar Su[-1] 09:00-19:00; Mar Su[-1]-Apr 30,Sep 09:00-20:30; May 01-Aug 31 09:00-21:30; Mo-Fr 09:00-09:30 closed, PH 09:00-09:30 open",https://www.paris.fr/equipements/foret-lineaire-nord-19516,,,60,7,48.9008618,2.3786064
+way/724394082,Ilot 3O,park,park,11 Rue Marcel Sallenave,,,,,60,7,48.8149131,2.406445
+way/278043499,Iris,park,garden,,,,,,60,8,48.8372366,2.4429648
+way/814716340,Jardin 21,park,garden,,We-Sa 12:00-02:00;Su 12:00-22:00,https://www.jardin21.fr/,,,60,8,48.8962196,2.3953865
+way/502857889,Jardin Aimé Césaire,park,park,,,,,,60,7,48.8842293,2.4063945
+way/113610866,Jardin Albert Kahn,park,park,10 Rue du Port,,https://albert-kahn.hauts-de-seine.fr/les-collections/presentation/jardin/lart-des-jardins-a-boulogne,+33155192800,yes,60,7,48.8423243,2.2274748
+way/680895435,Jardin Albert-Schweitzer,park,park,,,,,,60,7,48.8538779,2.3578979
+relation/11989941,Jardin Alexandra David-Néel,park,park,,,,,,60,7,48.8454726,2.4228422
+way/308868298,Jardin Alice-Guy Blaché,park,garden,,,,,,60,8,48.851695,2.4217342
+way/491779311,Jardin Alice-Saunier-Seïté,park,garden,,,,,,60,8,48.8558034,2.3359362
+way/28911106,Jardin Alpin,park,garden,,,,,,60,8,48.8440097,2.3587768
+way/112705281,Jardin Amadou Hampâté Bâ,park,park,,24/7,https://www.paris.fr/equipements/square-amadou-hampate-ba-2492,,,60,7,48.8775562,2.368215
+way/31153158,Jardin Anaïs Nin,park,park,,,,,,60,7,48.8993002,2.3707214
+way/185760173,Jardin André-Ulmann,park,park,,,,,yes,60,7,48.8895026,2.2986088
+way/218842377,Jardin Anna-Marly,park,park,,,http://equipement.paris.fr/jardin-anna-marly-16422,,,60,7,48.8250675,2.3031369
+way/345749297,Jardin Anne Frank,park,garden,,,https://mairiepariscentre.paris.fr/equipements/jardin-anne-frank-2737,,,60,8,48.8616523,2.3549081
+way/448035630,Jardin Antoinette,park,garden,,,https://web.archive.org/web/20240402140822/https://www.puteaux.fr/Ma-ville/Actualites/Le-Jardin-Antoinette-inaugure,,,60,8,48.8798189,2.2352653
+relation/15970959,Jardin Arnaud Beltrame,park,park,,Oct-Mar 09:00-17:00; Apr-Sep 09:00-19:00,,,,60,7,48.8573706,2.3667898
+way/16923782,Jardin Atlantique,park,park,,"Oct 01-Oct Su[-1] 08:00-19:30; Oct Su[-1]-Feb 29 08:00-17:45; Mar 01-Mar Su[-1] 08:00-19:00; Mar Su[-1]-Apr 30,Sep 08:00-20:30; May 1-Aug 31 08:00-21:30; Sa,Su,PH 08:00-09:00 closed",,,,60,7,48.8398756,2.3189805
+way/66729022,Jardin Auguste Scheurer-Kestner,park,garden,,,,,,60,8,48.854645,2.3367004
+way/14349803,Jardin Bargue-Platon,park,park,,,,,,60,7,48.8374487,2.3105347
+way/62092170,Jardin Baudricourt,park,park,,,,,,60,7,48.8230915,2.3643093
+way/547024389,Jardin Bellini,park,park,,We-Su 11:00-17:00,,,,60,7,48.8256119,2.2305264
+way/989739069,Jardin Berthe Weill,park,park,,,https://www.paris.fr/equipements/jardin-berthe-weill-19372,,,60,7,48.8594838,2.3622843
+way/24325918,Jardin Berthe-Morisot,park,park,,Mo-Fr 08:00-17:00; Sa-Su 09:00-17:00,,,,60,7,48.8260662,2.3751067
+way/141048432,Jardin Biopark,park,park,,,,,,60,7,48.8277592,2.3828761
+way/138699429,Jardin Botanique,park,garden,,08:00-19:00,,,,60,8,48.8176301,2.2543561
+way/29275665,Jardin Brassaï,park,park,,,,,,60,7,48.8286995,2.3495963
+way/14455132,Jardin Caroline Aigle,park,park,,,,,,60,7,48.8408477,2.2793259
+way/473958174,Jardin Carré,park,park,,,,,,60,7,48.8472768,2.3495691
+way/23973895,Jardin Casque-d’Or,park,park,,,https://www.paris.fr/lieux/jardin-casque-d-or-2713,,,60,7,48.8542134,2.4012585
+way/148481812,Jardin Catherine Labouré,park,garden,,,,,,60,8,48.8510562,2.320532
+relation/10142348,Jardin Charles Aznavour,park,garden,,,,,,60,8,48.8659591,2.3177005
+way/334993212,Jardin Charles-Trenet,park,park,,,https://www.paris.fr/lieux/jardin-charles-trenet-18077,,,60,7,48.8218248,2.348488
+way/78146247,Jardin Charlotte Valandrey,park,park,,,,,,60,7,48.8471031,2.3769063
+way/73545020,Jardin Choisy Caillaux,park,park,,,,,,60,7,48.8226415,2.3622254
+way/474032039,Jardin Christiane Desroches Noblecourt,park,park,,,,,,60,7,48.8530423,2.2705255
+way/23114950,Jardin Chérifa,park,park,,,,,,60,7,48.8317737,2.3132125
+way/27618948,Jardin Claire Motte,park,park,,,,,,60,7,48.8917722,2.3046556
+way/598852802,Jardin Clara-Zetkin,park,park,,,,,,60,7,48.8214442,2.3758945
+way/776795708,Jardin Claude Debussy,park,park,,,,,,60,7,48.8670018,2.2708633
+way/366142994,Jardin Clemenceau,park,garden,,,,,,60,8,48.8667652,2.3149495
+way/967077447,Jardin Curial,park,park,,,,,,60,7,48.8958112,2.3765268
+way/29064338,Jardin Cyprian-Norwid,park,park,,,http://equipement.paris.fr/jardin-cyprian-norwid-2859,,,60,7,48.8282741,2.3772735
+way/483022131,Jardin Cœur de Ville,park,park,,,,,,60,7,48.8487068,2.4393847
+way/118651574,Jardin Damia,park,park,,,,,,60,7,48.854895,2.3945985
+way/73248005,Jardin Divers,park,garden,,,,,,60,8,48.8857039,2.403008
+way/308868069,Jardin Django Reinhardt,park,park,,,,,,60,7,48.85132,2.4213144
+way/220549278,Jardin Dominique Chavoix,park,park,,,,,,60,7,48.8784281,2.2298088
+way/1100805212,Jardin Du Grand-Pavois,park,park,,,,,,60,7,48.8372042,2.2819825
+way/403041850,Jardin Ecole,park,park,,,,,,60,7,48.8582729,2.4597856
+way/264593957,Jardin Emmi Pikler,park,park,,,,,,60,7,48.8716353,2.3952381
+way/542011324,Jardin Enchanté,park,garden,,,,,,60,8,48.8765219,2.395255
+way/182761369,Jardin Eugénie Djendi,park,park,,,,,,60,7,48.8382704,2.2769284
+way/1277621134,Jardin Farman,park,park,,,,,,60,7,48.833324,2.2366489
+way/475589178,Jardin Federica Montseny,park,park,,,,,,60,7,48.8361615,2.3598906
+way/30904451,Jardin Françoise Héritier,park,park,,,,,,60,7,48.8339274,2.3196835
+way/270368321,Jardin Frida Kahlo,park,park,,,,,,60,7,48.8722619,2.4129546
+way/148890991,Jardin Frédéric Dard,park,garden,,,,,,60,8,48.887492,2.3383098
+way/29386804,Jardin Gabriële Buffet,park,park,,,,,,60,7,48.8707702,2.3832889
+way/996329997,Jardin Gallieni,park,park,,,,,,60,7,48.835952,2.2297401
+way/96572508,Jardin Guilbaud,park,park,,,,,,60,7,48.8412077,2.2511332
+way/600611810,Jardin Hans et Sophie Scholl,park,park,,,,,,60,7,48.9000696,2.320645
+way/1351513084,Jardin Helen Keller,park,park,Rue de Sèvres,,,,,60,7,48.8468409,2.3158314
+way/23115927,Jardin Henri et Achille Duchène,park,park,,,,,,60,7,48.8321861,2.3101269
+way/25092574,Jardin Henri-Sauvage,park,park,,,,,,60,7,48.894058,2.352202
+way/278572868,Jardin Hérold,park,park,,,,,,60,7,48.882621,2.3950114
+way/41917771,Jardin Ilan-Halimi,park,park,,,,,,60,7,48.8360513,2.401527
+way/985142450,Jardin Insolite,park,garden,,,,,,60,8,48.8360007,2.446758
+way/56066145,Jardin Jacqueline Ferrand,park,park,11 Rue Pierre et Marie Curie,,,,,60,7,48.8442027,2.3443205
+way/299806714,Jardin Jacques Audiberti,park,park,,,,,,60,7,48.8849877,2.2846632
+way/29023035,Jardin James Joyce,park,park,,,,,,60,7,48.8360425,2.3736293
+way/81207977,Jardin Jan Doornik,park,garden,,,,,,60,8,48.8675928,2.2732035
+way/257564771,Jardin Jane Vialle,park,park,,"Oct 01-Oct Su[-1] 08:00-18:30; Oct Su[-1]-Feb 29 08:00-17:00; Mar 01-Mar Su[-1] 08:00-18:00; Mar Su[-1]-Apr 30,Sep 08:00-19:30; May 1-Aug 31 08:00-20:30; Sa,Su,PH 08:00-09:00 closed",,,,60,7,48.8951778,2.3536558
+way/79641991,Jardin Japonais,park,garden,,,,,,60,8,48.8664457,2.2941266
+way/243557584,Jardin Jean-Michel Rosenfeld,park,park,,,,,,60,7,48.8699315,2.3936038
+way/23245275,Jardin Joan Miró,park,park,,,,,,60,7,48.8202299,2.360582
+relation/8250457,Jardin José-Aboulker,park,garden,,,http://equipement.paris.fr/jardin-jose-aboulker-18937,,,60,8,48.8375788,2.3601984
+way/627607894,Jardin Jules Noël,park,park,,,,,,60,7,48.8242855,2.3147458
+way/832936860,Jardin Laure Albin Guillot,park,park,,,,,,60,7,48.8174797,2.3578934
+way/350599788,Jardin Lazare-Rachline,park,park,,,,,,60,7,48.8579842,2.3620019
+way/185624483,Jardin Lebour-Arago,park,garden,,,,,,60,8,48.8542272,2.4273691
+way/40650819,Jardin Lesseps,park,park,,,,,,60,7,48.8591648,2.4000813
+way/1096360123,Jardin Lily Laskine,park,park,,,,,,60,7,48.8870481,2.2885384
+way/13611905,Jardin Lionel Assouad,park,park,,,,,,60,7,48.8279358,2.3228193
+way/115804143,Jardin Louis Majorelle,park,park,,,,,,60,7,48.8521162,2.3812457
+way/601688775,Jardin Louise Talbot et Augustin Avrial,park,park,,,https://www.paris.fr/equipements/jardin-breguet-19383,,,60,7,48.8583425,2.375166
+way/199023600,Jardin Luc-Hoffmann,park,park,12 Rue du Maroc,,http://equipement.paris.fr/jardin-luc-hoffmann-ex-flandre-tanger-maroc-2649,,,60,7,48.8867839,2.37057
+way/299806715,Jardin Lucien Fontanarosa,park,park,,,,,,60,7,48.8834466,2.2827939
+way/366942718,Jardin Léon Zyguel,park,park,,,,,,60,7,48.8744297,2.3953666
+way/394930550,Jardin Marcel Joseph-François,park,park,,,,,,60,7,48.881282,2.4222704
+way/507595174,Jardin Marcelle et Maurice Minkowski,park,park,,,,,,60,7,48.8475518,2.4678347
+way/871937498,Jardin Marguerite Huré,park,park,,,https://www.paris.fr/equipements/jardin-marguerite-hure-19573,,,60,7,48.8463317,2.413267
+relation/9772691,Jardin Marianne,park,garden,,,,,,60,8,48.8484372,2.3958432
+way/735133918,Jardin Marie Curie,park,park,,Mo-Fr 08:00-19:00,,,,60,7,48.844094,2.3446816
+way/289189169,Jardin Marie Poussepin,park,park,,,,,,60,7,48.8399096,2.2916834
+way/1509506639,Jardin Marie-Muller,park,park,5 Rue Paul Houette,,https://www.meudon.fr/actualite/ouverture-du-jardin-marie-muller/,,,60,7,48.8184623,2.2277069
+way/23203001,Jardin Marie-Thérèse Auffray,park,park,Avenue de la Sibelle,,https://www.paris.fr/equipements/jardin-marie-therese-auffray-ex-jardin-de-la-zac-alesia-montsouris-2867,,,60,7,48.8263766,2.3378778
+way/993045874,Jardin Marielle Franco,park,park,,,,,,60,7,48.8790585,2.3591071
+way/240931585,Jardin Mario Soares,park,park,,,,,,60,7,48.8734518,2.396321
+way/818166677,Jardin Martha Desrumaux,park,park,,,,,,60,7,48.8482359,2.385373
+relation/1751646,Jardin Mary Cassatt,park,garden,,,,,,60,8,48.8454402,2.4017478
+way/23114966,Jardin Maudy Piot-Jacomet,park,park,,,,,,60,7,48.8310285,2.3142185
+way/81208044,Jardin Maurice Barlier,park,park,,,,,,60,7,48.8689108,2.2741672
+way/23123595,Jardin Maurice Noguès,park,park,,,,,,60,7,48.8252894,2.3049173
+way/15459294,Jardin May Picqueray,park,park,,,,,,60,7,48.863404,2.3715086
+way/295380114,Jardin Michelet,park,garden,,,,,,60,8,48.8257904,2.3431593
+way/680335218,Jardin Monica Vitti,park,park,,"Mo-Fr 08:00-19:50; Sa,Su 09:00-19:50",,,,60,7,48.85383,2.3587057
+way/166054978,Jardin Monique Wittig,park,park,,,,,,60,7,48.828303,2.3054034
+way/490966720,Jardin Mélinée Manouchian,park,park,,,,,,60,7,48.8481892,2.4138794
+way/159103475,Jardin Nelson Mandela,park,park,,24/7,http://equipement.paris.fr/jardin-nelson-mandela-ex-des-halles-1765,,,60,7,48.8626235,2.344487
+relation/19596868,Jardin Nicole Maestracci,park,park,,24/7,,,,60,7,48.8608675,2.4103305
+way/958322551,Jardin Nusch Éluard,park,park,,,,,,60,7,48.8925863,2.3593458
+way/481566185,Jardin Octave-Mirbeau,park,park,,,,,,60,7,48.8378417,2.2554935
+way/608972570,Jardin Olympiades,park,park,,,,,,60,7,48.8245278,2.365546
+way/705263270,Jardin Pablo Picasso,park,park,,,,,,60,7,48.8151137,2.3191249
+way/733741189,Jardin Paix et Fraternité,park,garden,,,,,,60,8,48.8467802,2.4166555
+way/1229104313,Jardin Partagé,park,garden,,,,,,60,8,48.8714607,2.4175772
+way/23115026,Jardin Paturle,park,park,,,http://equipement.paris.fr/square-paturle-2596,,,60,7,48.828794,2.3067783
+way/157953364,Jardin Paul Nizan,park,park,,,,,,60,7,48.822618,2.357489
+way/395001988,Jardin Paul-Didier,park,park,12 Rue du Colonel Manhes,,,,,60,7,48.895282,2.3201034
+way/947080328,Jardin Paule Minck,park,park,,,,,,60,7,48.87177,2.4062028
+way/1197094335,Jardin Pauline-García-Viardot,park,garden,,,,,,60,8,48.8815401,2.3325358
+way/429685061,Jardin Pierre-Joseph Redouté,park,park,,,,,,60,7,48.8549688,2.3882442
+way/188374132,Jardin Pierre-Seghers,park,park,,,,,,60,7,48.8698168,2.3982236
+way/763951271,Jardin Point du Jour,park,park,,,,,,60,7,48.8309704,2.2505604
+way/874951893,Jardin Public Amiral Fournier,park,park,,,,,,60,7,48.8849204,2.2704046
+way/113622860,Jardin Public Beffroy,park,park,,,,,,60,7,48.8872254,2.2602066
+way/872272597,Jardin Public Beloeuil,park,park,,,,,,60,7,48.8871175,2.2724932
+node/11224619782,Jardin Public Dian Fossey,park,garden,,,,,,45,8,48.8187744,2.3761278
+way/130035825,Jardin Public Jacques Prévert,park,park,,,,,,60,7,48.8955505,2.2698044
+way/551417504,Jardin Public Jean Mermoz,park,park,,,,,,60,7,48.8850718,2.2699053
+way/343141435,Jardin Public Jeanne d'Arc,park,park,,,,,,60,7,48.8839816,2.2721617
+way/674228120,Jardin Pédagogique,park,garden,,,,,,60,8,48.8987075,2.2757116
+way/30091005,Jardin Rachmaninov,park,park,,,,,,60,7,48.8953201,2.3642267
+way/163131785,Jardin René Binet,park,park,,,,,,60,7,48.8997243,2.338398
+way/473946131,Jardin Roger Priou-Valjean,park,garden,,,,,,60,8,48.8539481,2.3594571
+way/1446765679,Jardin Régine Deforges,park,park,,24/7,https://www.paris.fr/lieux/jardin-regine-deforges-20614,,,60,7,48.8344836,2.3866249
+node/11872447297,Jardin Saint-Serge,park,garden,,,http://jardin-saintserge.fr/,,,45,8,48.8831601,2.3836111
+way/535985024,Jardin Saïda,park,park,,,,,,60,7,48.8314434,2.2949089
+way/61320151,Jardin Serge Gainsbourg,park,park,,,,,yes,60,7,48.8786669,2.4080907
+way/452451717,Jardin Shakespeare,park,garden,,,,,,60,8,48.8643929,2.2520827
+way/129881942,Jardin Solange Faladé,park,park,,,,,,60,7,48.8462933,2.4046646
+way/188210581,Jardin Solitude,park,garden,,,,,,60,8,48.8830274,2.3101737
+relation/15676372,Jardin Tereska Torrès-Levin,park,park,,,,,,60,7,48.875809,2.3053312
+way/23644147,Jardin Tino Rossi - Musée de la Sculpture en Plein Air,park,park,,"Mo-Su,PH 00:00-24:00",https://www.paris.fr/equipements/jardin-tino-rossi-1786,,yes,60,7,48.8474186,2.3607371
+way/439387631,Jardin Toscan,park,park,,,,,limited,60,7,48.8207442,2.313009
+way/26580004,Jardin Toussaint Louverture,park,park,,,https://www.paris.fr/equipements/square-toussaint-louverture-ex-square-des-amandiers-2700,,,60,7,48.8658741,2.3882745
+way/336409585,Jardin Truillot,park,park,82 Boulevard Voltaire,24/7,,,,60,7,48.8605283,2.3739392
+way/628299663,Jardin Villa Leblanc,park,park,,,,,,60,7,48.8169599,2.3217709
+way/16405088,Jardin Villemin - Mahsa Jîna Amini,park,park,,,,,,60,7,48.8751484,2.3618265
+way/1115078024,Jardin Vivienne,park,park,,,,,,60,7,48.8670856,2.3387305
+way/314441206,Jardin Westermeyer,park,park,,,,,,60,7,48.8180259,2.3923956
+way/35329502,Jardin Yacine-Kateb,park,park,,,,,,60,7,48.8346679,2.3562018
+node/252789263,Jardin Yitzhak Rabin,park,garden,,,,,,45,8,48.834022,2.3834762
+way/442069218,Jardin Yılmaz-Güney,park,park,,,,,,60,7,48.8710737,2.350494
+way/758981028,Jardin argent,park,garden,,,,,,60,8,48.8414636,2.2761577
+way/142260567,Jardin aux Papillons,park,park,,Jan-Feb 08:00-18:00; Mar-Apr 08:00-19:00; May-Aug 08:00-20:00; Sep-Oct 08:00-20:00; Nov-Dec 08:00-18:00,,,,60,7,48.9005079,2.2674821
+way/758981032,Jardin bleu,park,garden,,,,,,60,8,48.8419299,2.2749578
+way/1132401833,Jardin clos,park,garden,,,,,,60,8,48.8255181,2.2551944
+relation/18304567,Jardin collectif « Le retour de la terre »,park,garden,,,,,,60,8,48.8417093,2.2682569
+way/14646518,Jardin d'Alleray,park,park,Rue d'Alleray,sunrise-sunset,,,,60,7,48.8360274,2.3050768
+way/24303504,Jardin d'Alleray-Procession,park,park,,,,,,60,7,48.8367295,2.3083829
+way/375228469,Jardin d'Eden,park,park,,,,,,60,7,48.8858989,2.2308421
+relation/12742213,Jardin d'Immeubles de la Porte de Vincennes,park,park,,,,,,60,7,48.8495752,2.4138825
+way/993514293,Jardin d'Isoré,park,park,,,,,,60,7,48.8288967,2.3330535
+way/108487692,Jardin d'agronomie tropicale René-Dumont,park,garden,,"PH,Mo-Su 09:30-19:00",https://www.paris.fr/equipements/jardin-d-agronomie-tropicale-rene-dumont-1813,,,60,8,48.8340236,2.4671753
+way/149737323,Jardin d'enfants de la rue du Simplon,park,park,,,,,,60,7,48.8940576,2.3497473
+way/685820780,Jardin d'immeubles Albert-Bartholomé,park,park,,,,,,60,7,48.8278833,2.2973852
+way/278930076,Jardin d'immeubles Marseillaise / Grenade,park,park,,,,,,60,7,48.8880623,2.3986436
+way/83976107,Jardin d'iris et de plantes vivaces,park,garden,,,,,,60,8,48.8428684,2.3615922
+way/870435311,Jardin de Jules,park,garden,,,,,,60,8,48.8841171,2.4104684
+way/67026872,Jardin de Kyiv,park,garden,,,,,,60,8,48.8655017,2.3147068
+way/176234170,Jardin de Perlimpinpin,park,garden,,,,,,60,8,48.8913156,2.3151682
+way/307725359,Jardin de Plantes,park,garden,,,,,,60,8,48.8654449,2.3943569
+way/384441090,Jardin de Pressensé,park,park,,,,,,60,7,48.8761594,2.237291
+way/358417047,Jardin de Reuilly - Paul-Pernin,park,park,,,https://www.paris.fr/equipements/jardin-de-reuilly-paul-pernin-2573,,,60,7,48.8421926,2.3874556
+node/1107065565,Jardin de Roches et de Pivoines,park,garden,,,,,,45,8,48.8447366,2.3635126
+way/86105121,Jardin de Séoul,park,garden,,,,,,60,8,48.8783486,2.2628487
+way/344727547,Jardin de Vitaly,park,park,,24/7,,,,60,7,48.85714,2.4016754
+way/23097586,Jardin de l'Abbé Lemire,park,park,,,,,,60,7,48.8352136,2.3143613
+way/115022781,Jardin de l'Abondance,park,garden,,,,,,60,8,48.8544385,2.3136373
+way/13862204,Jardin de l'Arsenal,park,park,,24/7,https://www.paris.fr/lieux/jardin-du-port-de-l-arsenal-1783,,,60,7,48.8496559,2.368029
+way/31150105,Jardin de l'Hospice Debrousse,park,park,,,,,,60,7,48.8620243,2.4069055
+way/63198315,Jardin de l'Hôpital Saint-Louis,park,park,,"Apr-Oct Sa,Su 11:00-18:00",,,,60,7,48.8732979,2.3675483
+way/38308663,Jardin de l'Hôtel Salé-Léonor-Fini,park,garden,,,,,,60,8,48.8601671,2.3616421
+way/1076267490,Jardin de l'Hôtel de Sens,park,park,,"Mo-Fr 08:00-19:50; Sa,Su 09:00-19:50",,,,60,7,48.853626,2.3585148
+way/259626185,Jardin de l'Ilôt IV,park,garden,,,,,,60,8,48.832345,2.3635885
+relation/3865345,Jardin de l'Impératrice Eugénie,park,park,,,,,,60,7,48.8486015,2.3919565
+relation/2354933,Jardin de l'Infante,park,garden,,,,,,60,8,48.8596721,2.3373776
+way/115022783,Jardin de l'Intendant,park,park,,,,,,60,7,48.8544742,2.3109127
+way/227317746,Jardin de l'Oratoire,park,garden,,,,,,60,8,48.8613959,2.3383741
+way/183534028,Jardin de l'ancien hôpital Boucicaut,park,park,,,,,,60,7,48.8420212,2.2840694
+way/175660392,Jardin de l'hôtel-Lamoignon - Mark-Ashton,park,park,,Mo-Fr 08:00-17:00; Sa-Su 09:00-17:00,,,,60,7,48.8568463,2.3622093
+way/231579893,Jardin de l'École de botanique,park,garden,,Mo-Su 08:00-17:30,,,,60,8,48.8436278,2.3594453
+way/1369928640,Jardin de l'Église Notre-Dame-de-Fatima,park,park,,,,,,60,7,48.8788048,2.4026213
+way/93903779,Jardin de l'Église Saint-Éloi,park,park,,,,,,60,7,48.844863,2.3888016
+relation/8623576,Jardin de l'église Sainte-Jeanne-de-Chantal,park,park,,,,,,60,7,48.8385675,2.2559481
+way/278876868,Jardin de l'îlot Riquet,park,park,,24/7,,,,60,7,48.889487,2.3736631
+way/443998328,Jardin de la Belle-Feuille,park,park,,,,,,60,7,48.8386746,2.2419697
+way/31152363,Jardin de la Butte Bergeyre,park,garden,,,,,,60,8,48.8772621,2.3756397
+way/714713961,Jardin de la Cour d'Honneur,park,park,,,,,,60,7,48.8288076,2.277821
+way/71213551,Jardin de la Dalle d'Ivry,park,park,,,,,,60,7,48.8225832,2.364902
+way/939032729,Jardin de la Folie,park,park,,,,,,60,7,48.8849864,2.2297995
+way/117887012,Jardin de la Folie Titon,park,park,,May-Aug: Mo-Fr 08:00-21:30; Sa-Su 09:00-21:30,,,,60,7,48.852132,2.3857036
+way/313144545,Jardin de la Folie-Regnault,park,park,,,https://www.paris.fr/equipements/square-de-la-folie-regnault-2727,,,60,7,48.8574471,2.3878706
+way/31150090,Jardin de la Gare de Charonne,park,park,,,,,,60,7,48.8520047,2.4096163
+way/39231149,Jardin de la Gare de Reuilly - Julien Lauprêtre,park,park,,,,,,60,7,48.8409618,2.3923862
+way/268400319,Jardin de la Justice,park,park,,,,,,60,7,48.8682927,2.4085101
+relation/17339443,Jardin de la Lituanie,park,garden,,,,,,60,8,48.8823707,2.3101252
+way/4411152,Jardin de la Mairie,park,park,,,,,,60,7,48.8708832,2.2256351
+way/456447743,Jardin de la Mairie du 8e,park,park,,,,,,60,7,48.8775998,2.3179264
+way/183628959,Jardin de la Montgolfière,park,park,,,,,,60,7,48.8269975,2.3539479
+way/733722507,Jardin de la Nouvelle-France,park,garden,,,,,,60,8,48.8653714,2.3112312
+way/25422948,Jardin de la Place Souham,park,park,,,,,,60,7,48.8287518,2.3678308
+way/40000050,Jardin de la Place du Docteur Navarre,park,park,,,,,,60,7,48.8278872,2.3662216
+way/467596576,Jardin de la Pointe,park,park,,,,,,60,7,48.8242772,2.2410938
+relation/1310210,Jardin de la Porte de Saint-Cloud,park,park,,,,,,60,7,48.8376924,2.253256
+way/448361310,Jardin de la Poterne-des-Peupliers,park,park,,,,,,60,7,48.8213303,2.3528809
+way/35341750,Jardin de la Raffinerie Say,park,park,,,,,,60,7,48.83198,2.3615094
+way/202541159,Jardin de la Roseraie,park,park,,,,,,60,7,48.8184022,2.3220178
+way/81704904,Jardin de la Treille,park,garden,,,https://www.villette.com/fr/parc-villette-jardins/jardin-theme/,,,60,8,48.8929915,2.3906486
+way/455091923,Jardin de la maison des orphelins apprentis d'Auteuil,park,park,,,http://equipement.paris.fr/jardin-de-la-fondation-d-auteuil-2618,,,60,7,48.8515757,2.2716166
+way/1064418579,Jardin de la rose des vents,park,park,,,,,,60,7,48.8835782,2.2261496
+way/161718854,Jardin de la rue Ginette Neveu,park,park,,,http://equipement.paris.fr/jardin-de-la-rue-ginette-neveu-2654,,,60,7,48.9000048,2.3452328
+way/472339017,Jardin de la rue Noël Ballay,park,park,,,,,,60,7,48.8477384,2.4122689
+way/702273972,Jardin de la vanne,park,park,,,,,,60,7,48.8149691,2.3292317
+way/68995097,Jardin de l’Hôtel Salomon de Rothschild,park,park,,,,,,60,7,48.8753193,2.3027353
+way/778261293,Jardin des Abbesses,park,park,,,,,,60,7,48.8852479,2.3385536
+relation/10142347,Jardin des Ambassadeurs - Line Renaud,park,garden,,24/7,,,,60,8,48.8668672,2.3190073
+way/350179508,Jardin des Archives-Nationales,park,park,,,https://www.paris.fr/lieux/jardin-des-archives-nationales-6589,,,60,7,48.8599814,2.3587282
+way/81704924,Jardin des Bambous,park,garden,,,https://www.villette.com/fr/parc-villette-jardins/jardin-theme/,,,60,8,48.8925289,2.3920994
+way/36911930,Jardin des Buttes,park,park,,,,,,60,7,48.8663875,2.4223022
+way/1414039732,Jardin des Carmes,park,garden,,,https://www.icp.fr/vie-du-campus/paris/eglise-amp-jardin-des-carmes,,,60,8,48.8491217,2.3300383
+way/261450265,Jardin des Colonnes - Ricardo Bofill,park,park,,07:00-18:00,,,,60,7,48.8363205,2.3181423
+way/468735435,Jardin des Combattants-de-la-Nueve,park,park,,,https://www.paris.fr/lieux/jardin-des-combattants-de-la-nueve-17991,,,60,7,48.8557648,2.3521643
+way/870435310,Jardin des Copains,park,garden,,,,,,60,8,48.8870511,2.4060727
+way/149164759,Jardin des Couronnes,park,park,,,,,,60,7,48.8710124,2.3875946
+way/14457178,Jardin des Cévennes,park,park,,,,,,60,7,48.8435019,2.2758519
+way/985142447,Jardin des Dahlias,park,garden,,,,,,60,8,48.8380966,2.4461851
+way/220011097,Jardin des Deux Moulins,park,park,,,,,,60,7,48.8304951,2.3579059
+way/81704898,Jardin des Frayeurs Enfantines,park,garden,,,https://www.villette.com/fr/parc-villette-jardins/jardin-theme/,,,60,8,48.8932405,2.3926737
+way/77607229,Jardin des Grands Moulins,park,park,,24/7,,,,60,7,48.8289647,2.3792433
+way/22732250,Jardin des Grands-Explorateurs Marco Polo et Robert Cavelier-de-la-Salle,park,park,Avenue de l'Observatoire,,https://www.paris.fr/equipements/jardin-des-grands-explorateurs-marco-polo-et-cavelier-de-la-salle-2834,,,60,7,48.8416569,2.3368712
+way/591817156,Jardin des Iris,park,garden,,,,,,60,8,48.8677323,2.2433829
+way/81704871,Jardin des Miroirs,park,garden,,,,,,60,8,48.8909261,2.3893623
+way/23692345,Jardin des Mères et Grands-Mères de la Place de Mai,park,park,,24/7,,,,60,7,48.8455472,2.2766187
+way/307348464,Jardin des Nouzeaux,park,park,,,,,,60,7,48.8150471,2.2879139
+way/306857285,Jardin des Oiseaux,park,park,,,https://www.paris.fr/equipements/jardin-des-oiseaux-16215,,,60,7,48.8616297,2.4006267
+way/81704891,Jardin des Ombres,park,garden,,,https://www.villette.com/fr/parc-villette-jardins/jardin-theme/,,,60,8,48.8931387,2.393407
+way/277586683,Jardin des Orteaux,park,park,,,,,,60,7,48.8553708,2.4093557
+way/286449809,Jardin des Petites Rigoles,park,park,,,https://www.paris.fr/equipements/jardin-des-petites-rigoles-19518,,,60,7,48.8711431,2.3915288
+way/4221369,Jardin des Plantes,park,park,,Mar 01-Mar 30 08:00-18:30; Mar 31-Sep 30 07:30-20:00; Oct 01-Oct 26 08:00-18:30; Oct 27-Feb 28 08:00-17:30,https://www.jardindesplantesdeparis.fr/fr,+33 1 40 79 56 01;+33 1 40 79 54 79,limited,90,7,48.8440393,2.3596915
+way/591817157,Jardin des Présentateurs,park,garden,,,,,,60,8,48.8693452,2.2451718
+way/365878540,Jardin des Rosiers – Joseph-Migneret,park,park,,,https://www.paris.fr/lieux/jardin-des-rosiers-joseph-migneret-2828,,,60,7,48.8572946,2.3602516
+way/870435313,Jardin des Sentes,park,garden,,,,,,60,8,48.8824008,2.4048969
+way/476602310,Jardin des Terroirs,park,park,,,,,,60,7,48.8395737,2.3828938
+way/327106745,Jardin des Thermopyles,park,park,4 Rue des Thermopyles,,,,,60,7,48.8322169,2.3195123
+way/305882619,Jardin des Tourelles,park,garden,,,,,,60,8,48.8759434,2.4036471
+way/138146131,Jardin des Tournelles,park,park,,Jan: 08:00-18:00; Feb: 08:00-18:00; Mar: 08:00-18:00; Apr: 08:00-19:00; May: 08:00-20:00; Jun: 08:00-21:00; Jul: 08:00-21:00; Aug: 08:00-21:00; Sep: 08:00-20:00; Oct: 08:00-18:00; Nov: 08:00-18:00; Dec: 08:00-18:00,,,,60,7,48.8988115,2.2547194
+way/23056192,Jardin des Trois Cornets,park,park,,,,,,60,7,48.8366712,2.3223766
+way/445308069,Jardin des Trois Sens,park,park,,,,,,60,7,48.8991945,2.2517151
+way/53820452,Jardin des Tuileries,park,park,113 Rue de Rivoli,Mo-Su 07:30-21:00,https://www.parisinfo.com/musee-monument-paris/71304/Jardin-des-Tuileries,,yes,75,7,48.8636681,2.3266855
+way/278043501,Jardin des Tulipes,park,garden,,,,,,60,8,48.8387893,2.4463785
+way/81704919,Jardin des Vents et des Dunes,park,garden,,,https://www.villette.com/fr/parc-villette-jardins/jardin-theme/,,,60,8,48.8915542,2.3884852
+way/153838965,Jardin des Vignes,park,park,,,,,,60,7,48.8842026,2.2348904
+way/1087988488,Jardin des bulbes,park,garden,,,,,,60,8,48.8353022,2.3826892
+way/547449330,Jardin des cinq sens,park,garden,,,,,,60,8,48.8157272,2.4416424
+way/529731770,Jardin des couleurs,park,garden,39 Rue Maurice Bouchor,,,,,60,8,48.8653922,2.4663937
+way/1132402570,Jardin des cultures,park,garden,,,,,,60,8,48.8284537,2.2575857
+way/827131389,Jardin des délices,park,park,,,,,,60,7,48.8843643,2.225307
+way/1132402170,Jardin des graminés,park,garden,,,,,,60,8,48.8248866,2.255111
+way/870435312,Jardin des méditations et des plantes médicinales,park,garden,,,,,,60,8,48.8841972,2.4085714
+way/29857475,Jardin des rues Maronites-Pressoir,park,park,,,https://www.paris.fr/equipements/jardin-maronites-pressoir-2696,,,60,7,48.8684325,2.3835877
+way/1087988491,Jardin des senteurs,park,garden,,,,,,60,8,48.834986,2.3822685
+way/86260473,Jardin des serres d’Auteuil,park,park,3 Avenue de la Porte d'Auteuil,Mo-Fr 08:00-20:00; Sa-Su 09:00-20:00,https://www.paris.fr/equipements/jardin-des-serres-d-auteuil-1780,,,60,7,48.8467064,2.252623
+way/77646233,Jardin des Écoles,park,park,,,,,,60,7,48.830045,2.3796568
+way/81704873,Jardin des Équilibres,park,garden,,,https://www.villette.com/fr/parc-villette-jardins/jardin-theme/,,,60,8,48.8927738,2.3937222
+way/81704912,Jardin des Îles,park,garden,,,,,,60,8,48.895417,2.3913706
+way/758981029,Jardin doré,park,garden,,,,,,60,8,48.8413355,2.276442
+way/1208125226,Jardin du 13 Novembre 2015,park,garden,,,,,,60,8,48.8558206,2.3537393
+way/55620116,Jardin du Bataillon de l'ONU,park,garden,,,,,,60,8,48.8543578,2.3554613
+way/368809345,Jardin du Belvédère,park,garden,,,,,,60,8,48.882271,2.2319189
+way/25458658,Jardin du Centenaire de Malakoff,park,park,angle rue Chauvelot et rue Gambetta,,,,,60,7,48.8227626,2.3086604
+way/1339594473,Jardin du Clos des Blancs-Manteaux - Francesca Dandolo,park,park,21 Rue des Blancs-Manteaux,,https://www.paris.fr/lieux/jardin-du-clos-des-blancs-manteaux-francesca-dandolo-18595,,,60,7,48.8585896,2.3564892
+way/115643938,Jardin du Cloître,park,park,30 Rue Guilleminot,,https://www.paris.fr/lieux/jardin-du-cloitre-2547,,,60,7,48.8360411,2.3173742
+way/81132628,Jardin du Général Anselin,park,park,,,,,,60,7,48.8687422,2.2723416
+way/263312256,Jardin du Levant,park,park,,,,,,60,7,48.8463426,2.4506631
+way/128206209,Jardin du Luxembourg,park,park,,"""check website http://www.senat.fr/visite/jardin/horaires.html""; Mar Su[-1]-Sep 30 07:30-19:15+ open ""check closing time on website http://www.senat.fr/visite/jardin/horaires.html""; (sunset-00:10)-(sunrise-00:50) closed; 21:30-07:30 closed",https://www.senat.fr/visite/jardin/,+33 1 42 34 23 62,yes,90,7,48.8467137,2.3363649
+way/44756560,Jardin du Midi,park,park,,,,,,60,7,48.8470387,2.4408405
+way/23782577,Jardin du Monument aux Mères Françaises,park,park,,,,,,60,7,48.8200436,2.3559974
+way/23245272,Jardin du Moulin de la Pointe - Paul Quilès,park,park,,,,,,60,7,48.8209299,2.3574747
+way/23114922,Jardin du Moulin de la Vierge - Carole Roussopoulos,park,park,,08:00-19:30,,,,60,7,48.8335509,2.3135841
+way/4263203,Jardin du Palais Royal,park,park,,Mo-Su 08:00-22:30,,,yes,45,7,48.8650062,2.3378176
+relation/3924785,Jardin du Palais de l'Élysée,park,garden,,Su[1] 11:00-19:00,,,partial,60,8,48.8692703,2.3160003
+way/1372952237,Jardin du Pont de la Passerelle,park,park,,,,,,60,7,48.8864651,2.2269236
+way/445230047,Jardin du Potager,park,park,,,,,,60,7,48.8506293,2.3214114
+way/1380593939,Jardin du Presbytère,park,park,Place de la Vieille Église,,,,,60,7,48.8792562,2.2428584
+way/23115921,Jardin du Père Plumier,park,park,,,,,,60,7,48.8336742,2.3121798
+way/953865485,Jardin du Père Teilhard de Chardin,park,park,,,,,,60,7,48.8508538,2.3627604
+way/588324415,Jardin du Père-Armand-David,park,park,,,,,,60,7,48.8478674,2.3220972
+way/683921616,Jardin du Ranelagh,park,park,,,,,,60,7,48.8592641,2.2684699
+relation/2018488,Jardin du Regard de la Lanterne,park,park,,,,,,60,7,48.8758148,2.394529
+way/304252002,Jardin du Souvenir,park,garden,,,,,,60,8,48.837115,2.4120801
+way/997696873,Jardin du Ver Têtu,park,park,,,,,,60,7,48.8952561,2.3773943
+way/35768147,Jardin du musée Rodin,park,garden,,,,,,60,8,48.8148199,2.2517049
+way/323473308,Jardin du temple de l'amour,park,garden,,,,,,60,8,48.8895773,2.2585249
+way/97183045,Jardin ethno-botanique,park,garden,,,,,,60,8,48.841488,2.3565286
+way/159951060,Jardin exotique,park,park,,,,,,60,7,48.8486345,2.4512148
+way/504626080,Jardin intérieur Saint-Lazare,park,park,,,,,,60,7,48.8756129,2.3540248
+way/422283658,Jardin japonais d'Ichikawa,park,garden,,,https://www.issy.com/ichikawa,,,60,8,48.816612,2.2702963
+way/702547232,Jardin méditerranéen,park,garden,,,,,,60,8,48.8679056,2.2461158
+way/1132441545,Jardin médiéval,park,garden,,,,,,60,8,48.8507542,2.3443943
+way/19741465,Jardin médiéval du musée de Cluny,park,park,,,,,,60,7,48.850769,2.3440015
+way/767547602,Jardin mémorial des enfants du Vél' d'Hiv',park,park,Rue Nélaton,,,,,60,7,48.8535564,2.2887894
+way/31150149,Jardin naturel Pierre Emmanuel,park,garden,,,https://www.paris.fr/equipements/jardin-naturel-pierre-emmanuel-2703,,,60,8,48.8588142,2.3991326
+way/877538001,Jardin nourricier,park,garden,,,https://lavillette.com/page/les-nouveaux-jardins-de-la-villette_a201/1,,,60,8,48.8926383,2.3905592
+way/758981026,Jardin orange,park,garden,,,,,,60,8,48.8416971,2.2755564
+way/488243032,Jardin partagé Barruel-Sainte-Félicité,park,garden,,,,,,60,8,48.8389629,2.3047194
+way/85311366,Jardin partagé Lilolila,park,garden,,,http://lilolila19.free.fr/,,,60,8,48.8760973,2.4023024
+way/196865253,Jardin partagé de la Buttte Bergeyre,park,garden,,,https://www.habitants-butte-bergeyre.fr/fr/f,,,60,8,48.8771663,2.3756784
+node/10586484179,Jardin partagé de l’Oasis de Koufra,park,garden,,,https://loasisdekoufra.over-blog.com/,,,45,8,48.8212111,2.3240487
+way/216826268,Jardin partagé du Trèfle d'Éole,park,garden,,,,,,60,8,48.8879185,2.3670693
+way/870435316,Jardin partagé municipal Le pouce vert,park,garden,,,http://lepoucevert.org/,,,60,8,48.8841949,2.4062746
+way/474634669,Jardin promenade Cesária Évora,park,park,,24/7,,,,60,7,48.8974378,2.3763462
+way/87334036,Jardin public de l'Observatoire de Paris,park,park,,Mo-Fr 15:00-18:30,https://www.paris.fr/equipements/jardin-de-l-observatoire-de-paris-2520,,,60,7,48.8351004,2.3367387
+way/758981027,Jardin rouge,park,garden,,,,,,60,8,48.84158,2.2758576
+way/259358399,Jardin sauvage,park,garden,,,,,,60,8,48.8608824,2.3872026
+way/330237014,Jardin sauvage Saint-Vincent,park,park,,,https://www.paris.fr/lieux/jardin-sauvage-saint-vincent-1784,,,60,7,48.8881743,2.3411511
+way/448767514,Jardin secret,park,park,,,,,,60,7,48.8802402,2.2340627
+way/758981025,Jardin vert,park,garden,,,,,,60,8,48.8418145,2.2752588
+way/711659077,Jardin Élisabeth Boselli,park,park,,,,,,60,7,48.8335824,2.2849949
+way/117990783,Jardin Émile Gallé,park,park,,,,,,60,7,48.8539515,2.3908187
+node/1409053906,Jardin à l'anglaise,park,garden,,,,,,45,8,48.8474744,2.2534772
+node/1409053910,Jardin à la Japonaise,park,garden,,,,,,45,8,48.8476023,2.2513731
+node/1409053914,Jardin à la française,park,garden,,,,,,45,8,48.8470714,2.252228
+way/1128000487,Jardin à petits pas,park,garden,,,,,,60,8,48.8369833,2.4495776
+way/28894002,Jardin écologique,park,garden,,,,,,60,8,48.8442493,2.3618713
+way/143286824,Jardin éphémère Baudelique,park,garden,27 Rue Baudelique,,https://jardinbaudelire.wordpress.com,,,60,8,48.8932775,2.347497
+way/63649469,Jardinet Pihet-Beslay,park,garden,,,,,,60,8,48.8634741,2.3740502
+way/259195540,Jardinet de l'église Saint-Germain de Charonne,park,park,,,,,,60,7,48.860255,2.4037142
+way/15459327,Jardinet de l'Œil du Canal,park,park,,,,,,60,7,48.8622029,2.3723267
+way/312491947,Jardinet des Couronnes,park,garden,,,,,,60,8,48.8713939,2.3888074
+way/118650049,Jardinet du Docteur Antoine Béclère,park,garden,,,,,,60,8,48.8503714,2.3829205
+way/53826866,Jardinet place du lieutenant Henri-Karcher,park,park,,,,,,60,7,48.8632971,2.3399434
+way/531407913,Jardinets de la Place de la Porte d'Auteuil,park,park,,,,,,60,7,48.8485103,2.2583749
+way/759500195,Jardinière angles des rues Kuss - Brillat-Savarin,park,garden,,,,,,60,8,48.8220714,2.3507727
+way/625919254,Jardinières angle des rues de Tolbiac - Baudricourt,park,park,,,,,,60,7,48.8265414,2.3638093
+way/133881479,Jardinières angles des rues Daumesnil - Charenton,park,park,,,,,,60,7,48.8423892,2.3858724
+way/272407912,Jardins Rosa Luxemburg,park,park,,"Oct 01-Oct Su[-1] 09:00-18:30; Oct Su[-1]-Feb 29 09:00-17:00; Mar 01-Mar Su[-1] 09:00-18:00; Mar Su[-1]-Apr 30,Sep 09:00-19:30; May-Aug 09:00-20:30, Mo-Fr 08:00-09:00; PH 08:00-09:00 closed",,,,60,7,48.8887662,2.3631392
+relation/6750084,Jardins de l'Avenue Foch,park,park,,,,,,60,7,48.872657,2.2842255
+way/584677776,Jardins de l'Hôtel de Ville,park,park,,07:00-22:00,,,,60,7,48.8928944,2.2879422
+way/376210897,Jardins de la Solitude,park,garden,,,,,,60,8,48.8233904,2.2780201
+relation/10142349,Jardins des Champs-Élysées,park,park,,,,,,60,7,48.8661752,2.3132237
+relation/13716106,Jardins du Trocadéro,park,park,,,,,,60,7,48.8613091,2.289514
+way/1472378209,Jardins du Val-de-Grâce,park,park,,Oct: Mo-SU 09:00-19:30; nov-feb: Mo-SU 09:00-17:45; mar: Mo-SU 09:00-19:00; apr:Mo-SU 09:00-20:30; may-aug:Mo-SU 09:00-21:30; sep:Mo-SU 09:00-20:30,https://www.paris.fr/pages/les-jardins-du-val-de-grace-ouvrent-au-public-33616,,,60,7,48.8392856,2.3428014
+way/669147415,Jardins et Vignes,park,park,,,,,,60,7,48.8900176,2.3298673
+way/307348465,Jardins partagés des Nouzeaux,park,garden,,,,,,60,8,48.8154189,2.2880836
+way/878634146,"Jardins électroniques (ECEBORG, NOISE)",park,garden,,,,,,60,8,48.8512284,2.2881617
+way/397609207,La Friche Magenta,park,garden,16 Rue Magenta,,https://lafrichemagenta.wordpress.com/,,,60,8,48.9005367,2.3925473
+way/29733337,La Jardinère,park,park,,,,,,60,7,48.8520789,2.3911491
+way/339366085,La Petite Ceinture du 14e,park,park,,,,,,60,7,48.8259152,2.3198321
+way/277811053,La Petite Ceinture du 15e,park,park,,"Mo-Fr 09:00-20:30, Sa-Su 09:30-20:30",http://equipement.paris.fr/petite-ceinture-du-15e-pc-15-16841,,,60,7,48.8343945,2.2852377
+way/845793683,La Petite Ceinture du 19ème,park,park,,,,,,60,7,48.8959009,2.3789105
+way/272547170,La Petite Ceinture du 20e,park,park,11 Rue de la Mare,Mo-Fr 08:00-17:00,https://www.paris.fr/equipements/petite-ceinture-du-20e-pc-20-19205,,,60,7,48.8695565,2.3888451
+relation/11703655,La Prairie du Canal,park,garden,,Sa-Su 12:00-20:00,https://www.canalprairie.fr/,,,60,8,48.8986336,2.4407099
+way/153338996,La Roseraie de l'Île de Puteaux,park,garden,,,,,,60,8,48.8830592,2.2510761
+way/1490547245,La parcelle,park,park,,Sa-Su,,,,60,7,48.9017221,2.3707821
+way/1087988485,La vallée,park,garden,,,,,,60,8,48.8339139,2.3853963
+node/4679772364,Le Génie de la Liberté,park,park,,,,,,45,7,48.8531664,2.3691393
+way/390670774,Le Jardin d'Annam,park,garden,,,,,,60,8,48.8664151,2.393599
+way/368974898,Le Jardin d'Augustin,park,garden,,,,,,60,8,48.8762562,2.3943308
+way/273498666,Le Jardin des Soupirs,park,garden,,,https://jardindessoupirs.wordpress.com/,,,60,8,48.8687337,2.3968387
+way/41416345,Le Jardin du Couchant,park,park,,,,,,60,7,48.8473806,2.4298026
+node/7832576208,Le Jardin du Lapin Ouvrier,park,garden,,,,,,45,8,48.8335675,2.3194633
+way/714583371,Le P'tit Bol d'Herbe,park,garden,,,,,,60,8,48.888736,2.3845975
+relation/6702068,Le Pré Catelan,park,park,,,https://www.paris.fr/lieux/pre-catelan-et-jardin-shakespeare-2780,,,60,7,48.8649122,2.2529824
+way/304839991,Le Semis Urbain,park,garden,,,,,,60,8,48.841174,2.4118358
+way/958867974,Le Soulier des Fougères,park,garden,,,,,,60,8,48.8719781,2.4133869
+way/963359839,Le jardin partagé des Mots et Merveilles,park,garden,,,,,,60,8,48.8224814,2.3575945
+way/1087988483,Le jardin romantique,park,garden,,,,,,60,8,48.8332365,2.3843426
+way/285276895,Le jardin sauvage,park,garden,,,,,,60,8,48.8422413,2.4117591
+way/207628669,Le passage des Roses,park,park,,Mo-Su 09:00-19:00,,,,60,7,48.8837536,2.2423043
+way/674228121,Le rucher de Levallois,park,garden,,,,,,60,8,48.8989855,2.27612
+way/228005266,Le viaduc des arts,park,park,,,,,,60,7,48.8463235,2.3778508
+way/1280033605,Les Haies Partagées,park,garden,,,,,,60,8,48.8539696,2.4008334
+relation/11717983,Les Jardins d'Éole,park,park,,,,,,60,7,48.8876495,2.3662081
+way/86602632,Les Jardins du Ruisseau,park,park,,,https://lesjardinsduruisseau.fr/,,,60,7,48.8974781,2.342714
+way/985143974,Les Murets,park,garden,,,,,,60,8,48.8387534,2.4416601
+way/1087988486,Les treilles,park,garden,,,,,,60,8,48.8360295,2.3820192
+way/1139152268,Liberté,park,garden,,,,,,60,8,48.8215006,2.4025717
+way/314439924,Mail Chanteclair,park,garden,,,,,,60,8,48.819073,2.3912603
+way/268661677,Mail Maurice Thorez,park,park,,,,,,60,7,48.8176738,2.2995984
+way/314448998,Mail Monique Maunoury,park,garden,,,,,,60,8,48.8149045,2.3697637
+way/777477474,Mail Pierre Desproges,park,park,37-39 Rue Victor Hugo,May-Oct 08:00-19:00; Nov-Apr 09:00-18:00,https://pratique.pantin.fr/parcs-et-jardins/parcs-et-squares,,,60,7,48.8949999,2.4066759
+way/23163227,Mail de Bièvre,park,park,,,,,,60,7,48.8296832,2.344876
+way/367197755,Mail des Hirondelles,park,garden,,,,,,60,8,48.8262994,2.2589207
+way/85610346,Mail du Maréchal Juin,park,park,,,,,,60,7,48.8335676,2.2354934
+way/294880067,Mail Émile Bollaert,park,garden,,,,,,60,8,48.8999445,2.373814
+way/560569267,Mare Bris,park,park,,,,,,60,7,48.8608673,2.4606091
+node/1409053917,Massif de terre de bruyère,park,garden,,,,,,45,8,48.8477749,2.2536813
+way/186981699,Mur végétal,park,garden,,,https://parisladefense.com/fr/decouvrir/oeuvres-art/mur-vegetal-quatre-temps,,,60,8,48.8912131,2.2369793
+way/25415932,Nouvelle Place Dépinoy,park,park,,,,,,60,7,48.821842,2.3063361
+way/208037010,Parc Alsace,park,park,,,,,,60,7,48.8921504,2.2985502
+way/151567211,Parc André Citroën,park,park,,"May-Aug Mo-Fr 08:00-21:30; May-Aug Sa,Su 09:00-21:30; Sep Mo-Fr 08:00-20:30; Sep Sa,Su 09:00-20:30; Oct Mo-Fr 08:00-19:30; Oct Sa 09:00-19:30; Oct Su 09:15-19:30; Nov-Apr Mo-Fr 08:00-17:45; Nov-Apr Sa,Su 09:00-17:45",https://www.paris.fr/lieux/parc-andre-citroen-1791,,,60,7,48.8413065,2.2746384
+way/13860363,Parc André Malraux,park,park,,24/7,http://www.promenades92.fr/web/nature/parc-andre-malraux/,,,60,7,48.8928829,2.2194453
+way/1264278853,Parc Anna Jacquin,park,park,,,,,,60,7,48.8471709,2.228245
+way/1168981349,Parc Aretha Franklin,park,park,,,,,,60,7,48.861636,2.4117575
+relation/9268649,Parc Chapelle-Charbon,park,park,,,,,,60,7,48.8967094,2.3638103
+way/358637324,Parc Charles Lorilleux,park,park,,,,,,60,7,48.8860388,2.2327679
+way/44792012,Parc Charras,park,park,,,,,,60,7,48.8951222,2.2508459
+relation/12273749,Parc Clichy-Batignolles Martin Luther King,park,park,,"May-Aug Mo-Fr 07:00-21:30; May-Aug Sa,Su 08:00-21:30; Sep Mo-Fr 07:00-20:30; Sep Sa,Su 08:00-20:30; Oct Mo-Fr 07:00-19:30; Oct Sa,Su 08:00-19:30; Nov-Apr Mo-Fr 07:00-17:45; Nov-Apr Sa,Su 08:00-17:45",https://www.paris.fr/lieux/parc-clichy-batignolles-martin-luther-king-2817,,,60,7,48.8911906,2.313643
+relation/5995374,Parc Communal de Romainville,park,park,,,,,,60,7,48.8884039,2.4406708
+way/44781617,Parc Diderot,park,park,,Jan: 08:00-18:00; Feb: 08:00-18:00; Mar: 08:00-18:00; Apr: 08:00-19:00; May: 08:00-20:00; Jun: 08:00-21:00; Jul: 08:00-21:00; Aug: 08:00-21:00; Sep: 08:00-20:00; Oct: 08:00-18:00; Nov: 08:00-18:00; Dec: 08:00-18:00,,,,60,7,48.891941,2.250246
+relation/15854844,Parc Floral de Paris,park,park,,,http://www.parcfloraldeparis.com/,,,90,7,48.8372866,2.4444216
+way/1022523481,Parc Foucault,park,park,,,,,,60,7,48.9006799,2.3109703
+way/24606663,Parc François Mitterrand,park,park,,,http://www.st-ouen-tourisme.com/fr/decouvertes/fiche/468-parc-f-mitterrand.html,,yes,60,7,48.9029374,2.324142
+way/17244850,Parc Frédéric Pic,park,park,,,,,,60,7,48.8187562,2.2817103
+way/43324060,Parc Georges Brassens,park,park,,"08:00-17:45, Sa,Su,PH 08:00-09:00 off, Mar 01-Mar Su[-1] 17:45-19:00, Mar Su[-1]-Apr 30 17:45-20:30, May 01-Aug 31 17:45-21:30, Sep 01-Sep 30 17:45-20:30, Oct 01-Oct Su[-1] 17:45-19:30",,,,60,7,48.8314646,2.2998427
+way/159685544,Parc Gilbert Gauer,park,park,,,,,,60,7,48.8150319,2.2266717
+way/976689814,Parc Gustave Eiffel,park,park,,,,,,60,7,48.8908538,2.2932802
+way/4810516,Parc Henri Barbusse,park,park,,"May-Aug 07:30-20:30; Apr,Sep 07:30-19:30; Oct-Mar PH 07:30-18:30",https://www.issy.com/ma-ville/environnement/profitez-des-espaces-verts/profitez-des-espaces-verts,+33 1 41 23 80 00,,60,7,48.820526,2.2666228
+way/98903390,Parc Jacques Cartier,park,park,,Jan 08:00-18:00; Feb 08:00-18:00; Apr 08:00-19:00; Jun 08:00-21:00; Jul 08:00-21:00; Aug 08:00-21:00; Sep 08:00-20:00; Nov 08:00-18:00; Dec 08:00-18:00; Mar 08:00-19:00; May 08:00-21:00; Oct 08:00-20:00,,,,60,7,48.8967852,2.239002
+way/764437306,Parc Jacques Chirac,park,park,,,,,,60,7,48.8174664,2.4646834
+way/236116735,Parc Jean-Loup Metton,park,park,,,,,,60,7,48.8168006,2.3145941
+way/31352451,Parc Josette et Maurice Audin,park,park,,,,,,60,7,48.8742718,2.4226243
+way/77727267,Parc Juliette Dodu,park,park,,,,,,60,7,48.875517,2.3694089
+way/21001359,Parc Kellermann,park,park,,,,,,60,7,48.8184469,2.3552745
+way/35598630,Parc Lebaudy,park,park,,,,,,60,7,48.8838422,2.2520625
+way/358375852,Parc Marcel Bich,park,park,,,,,,60,7,48.8970032,2.3047018
+way/320510584,Parc Mathilde Girault,park,park,,,,,,60,7,48.8964454,2.2817152
+relation/2826933,Parc Monceau,park,park,,Oct-Apr 07:00-20:00; May-Aug 07:00-22:00; Sep 07:00-21:00,,,,60,7,48.8793714,2.3088916
+way/365579410,Parc Montreau,park,park,,"Mar-May,Sep,Oct 08:00-19:00; Jun-Aug 07:00-21:00; Nov-Feb 08:00-17:30",,,,60,7,48.8655105,2.4722453
+relation/4050160,Parc Montsouris,park,park,,"Sep PH,Mo-Su 07:00-20:30; Oct 01-Oct Su[-1] PH,Mo-Su 07:00-19:30; Oct Su[-1]-Oct 31,Nov-Feb PH,Mo-Su 07:00-17:45; Mar 01-Mar Su[-1] PH,Mo-Su 07:00-19:00; Mar Su[-1]-Apr 30 PH,Mo-Su 07:00-20:30; May-Jun PH,Mo-Su 07:00-20:30; Jul-Aug PH,Mo-Su 07:00-24:00",https://www.paris.fr/lieux/parc-montsouris-1810,,yes,75,7,48.8222357,2.3380114
+way/968156415,Parc Morel (skateboard),park,park,,,,,,60,7,48.9004194,2.3193783
+way/115331941,Parc Nautique de l'Île de Monsieur,park,park,,,https://www.ile-de-monsieur.fr/,+33 1 46 29 00 00,,60,7,48.8319556,2.2239631
+way/174958888,Parc Nelson Mandela,park,park,,,,,,60,7,48.8983706,2.2324407
+way/42783268,Parc Offenbach,park,park,,,,,,60,7,48.8826033,2.2306881
+way/4788836,Parc Rodin,park,park,,24/7,,,,60,7,48.8183911,2.2588269
+way/4810522,Parc Saint-Jean-Paul II,park,park,,"Apr-Sep 7:30-20:00, Oct-Mar 7:30-19:00",https://www.issy.com/ma-ville/environnement/profitez-des-espaces-verts/profitez-des-espaces-verts,+33 1 41 23 80 00,,60,7,48.8236965,2.2793221
+way/682409543,Parc Sainte-Périne,park,park,,,,,,60,7,48.8443087,2.2690658
+way/537779921,Parc Simone Veil,park,park,,Oct 08:00-19:00; Nov-Feb 08:00-17:30; Mar-May 08:00-19:00; Jun-Sep 08:00-21:00,,,,60,7,48.877103,2.412911
+way/431659522,Parc Stalingrad,park,park,,May-Oct 08:00-21:00; Nov-Apr 09:00-19:30,https://pratique.pantin.fr/parcs-et-jardins/parcs-et-squares,,,60,7,48.8914168,2.4078616
+way/14036411,Parc Suzanne Lenglen,park,park,,,https://www.paris.fr/lieux/parc-omnisport-suzanne-lenglen-2544,,,60,7,48.8305377,2.2720184
+way/288012532,Parc Youri Gagarine,park,park,,,,,,60,7,48.8928849,2.2949591
+way/489240050,Parc de Bagatelle,park,park,Route de Sèvres à Neuilly,Mo-Su 09:30-20:00,https://www.paris.fr/pages/le-jardin-botanique-de-paris-3539#le-parc-de-bagatelle,,,75,7,48.8703285,2.2474017
+way/154892778,Parc de Belleville,park,park,,Mo-Fr 08:00-19:00; Sa-Su 09:00-19:00; Mar 27-Apr 30 Mo-Su 09:00-20:30,https://www.paris.fr/equipements/parc-de-belleville-1777,,,60,7,48.8715484,2.3849526
+way/4083189,Parc de Bercy,park,park,,,,,,75,7,48.8354139,2.3821188
+way/83653102,Parc de Billancourt,park,park,,,,,,60,7,48.826124,2.2361111
+way/148870079,Parc de Boulogne - Edmond de Rothschild,park,park,,,https://www.boulognebillancourt.com/cms/index.php?option=com_content&task=view&id=231?&leftid=477&mpid=3&submid=0&submid2=1&Itemid=489,,,60,7,48.8506096,2.2301582
+way/121309566,Parc de Bécon,park,park,,Jan: 08:00-18:00; Feb: 08:00-18:00; Mar: 08:00-18:00; Apr: 08:00-19:00; May: 08:00-20:00; Jun: 08:00-21:00; Jul: 08:00-21:00; Aug: 08:00-21:00; Sep: 08:00-20:00; Oct: 08:00-18:00; Nov: 08:00-18:00; Dec: 08:00-18:00,,,,60,7,48.8998375,2.2703293
+way/34056444,Parc de Choisy,park,park,,"08:00-17:45; PH,Sa,Su 08:00-09:00 off, Mar 01-Mar Su[-1] 17:45-19:00, Oct 01-Oct Su[-1] 17:45-19:30, Mar Su[-1]-Apr 30,Sep 17:45-20:30, May 01-Aug 31 17:45-21:30",,,,60,7,48.828072,2.3602842
+way/142054673,Parc de Conflans,park,park,,Dec-Feb 08:00-18:00; Mar-Apr 08:00-20:00; May-Sep 08:00-21:00; Oct-Nov 08:00-20:00,,,,60,7,48.8215508,2.4058266
+way/25058403,Parc de Freudenstadt,park,park,,,,,,60,7,48.8944915,2.2499555
+way/45702382,Parc de Lattre de Tassigny,park,park,,,,,,60,7,48.8947524,2.2605055
+way/83862956,Parc de Passy,park,park,,,,,,60,7,48.8557318,2.2836801
+way/1375030420,Parc de l'Hôtel de Ville,park,park,,,,,,60,7,48.8199474,2.4167371
+way/13860642,Parc de l'Île de la Jatte,park,park,,,,,,60,7,48.8993457,2.2770735
+way/4791756,Parc de l'île Saint-Germain,park,park,,Jan 08:00-17:00; Feb 08:00-18:00; Mar 07:30-19:00; Apr 07:00-20:30; May 07:00-21:00; Jun 07:00-21:00; Jul 07:00-21:00; Aug 07:00-20:30; Sep 07:30-20:00; Oct 09:00-19:00; Nov 08:00-17:00; Dec 08:00-17:00,http://promenades.hauts-de-seine.net/parc-ile-saint-germain,,,60,7,48.8265644,2.2552576
+way/19578842,Parc de la Butte du Chapeau Rouge,park,park,,,http://equipement.paris.fr/parc-de-la-butte-du-chapeau-rouge-1811,,,60,7,48.8818015,2.3984739
+way/156987771,Parc de la Ferme,park,park,,,https://www.issy.com/ma-ville/environnement/profitez-des-espaces-verts/profitez-des-espaces-verts,+33 1 41 23 80 00,,60,7,48.818722,2.2482388
+way/114197655,Parc de la Folie Saint-James,park,park,,,,,,60,7,48.8823574,2.257948
+way/29227451,Parc de la Hauteur,park,garden,,,,,,60,8,48.837836,2.364016
+way/244813369,Parc de la Manufacture des tabacs,park,park,140 Avenue Jean Lolive,06:00-20:00,https://pratique.pantin.fr/parcs-et-jardins/parcs-et-squares,,,60,7,48.8930921,2.4151577
+way/31452303,Parc de la Planchette,park,park,,,,,,60,7,48.8951762,2.2860693
+relation/5995375,Parc de la République,park,park,,,,,,60,7,48.8880251,2.4249073
+way/137378342,Parc de la Résistance,park,park,,,,,,60,7,48.8199319,2.2515633
+relation/7574623,Parc de la Villette,park,park,,,https://lavillette.com/,,,120,7,48.8934773,2.3893334
+way/479550073,Parc de la résidence de la vega,park,park,,,,,,60,7,48.8392212,2.4053532
+way/1333317932,Parc des 5 Continents - jardin européen,park,park,,,,,,60,7,48.8986389,2.2887489
+way/766245486,Parc des Beaumonts,park,park,,,,,,60,7,48.8584469,2.453309
+way/82250603,Parc des Bruyères,park,park,,,,,,60,7,48.9017256,2.2624557
+way/173204460,Parc des Buttes-Chaumont,park,park,,"Apr,Sep 07:00-21:00; Oct-Mar 07:00-20:00; May-Aug 07:00-22:00",https://www.paris.fr/equipements/parc-des-buttes-chaumont-1757,,,90,7,48.8795444,2.383804
+way/1333317933,Parc des Cinq Continents - Jacques Chirac,park,park,,,,,,60,7,48.8977181,2.2895462
+way/86060265,Parc des Glacières,park,park,,,,,,60,7,48.8287589,2.2410144
+relation/11806312,Parc des Guillaumes,park,park,,,,,,60,7,48.882092,2.4641925
+way/54386321,Parc des Impressionnistes,park,park,,,,,,60,7,48.9015038,2.2931223
+way/243936691,Parc des Justes,park,park,,,,,,60,7,48.8980394,2.2842969
+way/152041536,Parc des Montalets,park,park,,,,,,60,7,48.817993,2.2426696
+way/44803976,Parc des Pleïades,park,park,,,,,,60,7,48.8947328,2.255057
+way/37746266,Parc du Château,park,park,,,,,,60,7,48.8645139,2.2255706
+relation/7615434,Parc du Lycée Michelet,park,park,,,,,,60,7,48.8246272,2.2840831
+way/234754007,Parc du Millénaire,park,park,,Jan: 08:00-18:00; Feb: 08:00-18:00; Mar: 08:00-19:00; Apr: 08:00-19:00; May: 08:00-21:00; Jun: 08:00-21:00; Jul: 08:00-21:00; Aug: 08:00-21:00; Sep: 08:00-20:00; Oct: 08:00-20:00; Nov: 08:00-18:00; Dec: 08:00-18:00,,,,60,7,48.8977867,2.236915
+way/25993831,Parc du Moulin,park,park,,,,,,60,7,48.8835713,2.2321964
+way/547449326,Parc du domaine de Château Gaillard,park,park,,,,,,60,7,48.8147362,2.4348246
+way/1473572886,Parc départemental Gauthier-Mougin,park,park,,,,,,60,7,48.8233147,2.2333361
+relation/6530383,Parc départemental Jean-Moulin - Les Guilands,park,park,,"Jan,Nov 01-15 08:00-18:00; Feb 01-14 ""check website""; Feb 15-Apr 30 07:30-19:30; Sep 15-Oct 09 07:30-20:00; May 01-Sep 14 07:30-21:00; Oct 10-31 08:00-19:00; Nov 16-Dec 31 08:00-17:30",http://parcsinfo.seine-saint-denis.fr/-Parc-Jean-Moulin-les-Guilands-.html,+33 1 43 93 98 42,,60,7,48.8630132,2.4248968
+relation/958722,Parc départemental de la Bergère,park,park,,24/7,http://parcsinfo.seine-saint-denis.fr/-Parc-de-la-Bergere-.html,+33 1 43 93 98 42,,60,7,48.9029571,2.4543929
+relation/5676653,Parc départemental des Cormailles,park,park,Avenue Georges Gosnat,sunrise-sunset,,,,60,7,48.8158017,2.3871003
+way/28887274,Parc municipal Lucie-Aubrac,park,park,,Mo-Su 08:00-17:30,,,,60,7,48.878186,2.4172315
+way/722752931,Passage des glycines,park,park,,,,,,60,7,48.8824264,2.2254873
+way/26007827,Pelouse de Reuilly,park,park,,,,,,60,7,48.8298048,2.4067771
+node/10734409754,Pensées (fleurs),park,garden,,,,,,45,8,48.8465924,2.2665785
+way/305314220,Petit Luxembourg,park,garden,,,,,,60,8,48.8486415,2.3352094
+way/180668566,Petite Ceinture du 16e,park,park,,,https://www.paris.fr/lieux/petite-ceinture-du-16e-pc-16-16227,,,60,7,48.8533657,2.265673
+way/1451795480,Petite Ceinture du 18e,park,park,,We-Fr 08:00-19:30; Sa-Su 09:00-19:30,https://www.paris.fr/lieux/petite-ceinture-du-18e-pc-18-rue-du-ruisseau-poissonniers-20615,,,60,7,48.8975062,2.3460205
+way/878389179,Petite Ceinture du 19e,park,park,30 Rue de Thionville,Tu-Su 12:00-17:00,https://www.paris.fr/equipements/petite-ceinture-du-19e-pc19-19572,,,60,7,48.8886571,2.3847387
+way/278043512,Pivoines,park,garden,,,,,,60,8,48.8369553,2.4461598
+way/49796276,Place Charles Digeon,park,garden,,,,,,60,8,48.8433201,2.4183987
+way/278108961,Place Charles Monselet,park,park,,,,,,60,7,48.8793053,2.4007452
+way/74333139,Place Corneille,park,park,,,,,,60,7,48.830252,2.2482019
+way/53567907,Place Dauphine,park,park,,,,,,60,7,48.8564818,2.3425186
+way/421885105,Place Gabriel García Márquez,park,garden,,,,,,60,8,48.8567887,2.3273925
+way/77807654,Place Jean-Baptiste Clément,park,garden,,,,,,60,8,48.8866242,2.3389174
+way/1184939377,Place José Martí,park,park,Place José Marti,24/7,,,,60,7,48.8617506,2.2853034
+way/45670290,Place Louis de Funès,park,park,,,,,,60,7,48.8997368,2.263503
+way/23114968,Place Louise-Losserand,park,park,,,,,,60,7,48.8311455,2.3133332
+way/772905391,Place Niki de Saint-Phalle,park,park,,,,,,60,7,48.8734726,2.4678737
+way/1098704177,Place Philippe de Broca,park,park,,,,,,60,7,48.8469195,2.366706
+way/600709332,Place Racine,park,park,,,,,,60,7,48.8303255,2.2489329
+way/56692691,Place Renée Vivien,park,park,,,,,,60,7,48.8617345,2.357066
+way/367835068,Place Sainte-Foy,park,park,,,,,,60,7,48.8848977,2.2680067
+way/30066116,Place Salvador Allende,park,park,,,,,,60,7,48.8973902,2.400923
+way/149271339,Place de Valois,park,park,,,,,,60,7,48.8188811,2.4165751
+way/22950049,Place de la République,park,park,,,,,,60,7,48.8532411,2.4241324
+way/45748426,Place des Trois Frères Rocquigny,park,park,,,,,,60,7,48.8968254,2.2595943
+way/42448013,Place des Vins de France,park,park,,,,,,60,7,48.8323617,2.3874695
+way/313996098,Place du 8 Mai 1945,park,park,,,,,,60,7,48.8248335,2.2951116
+way/68507724,Place du Guatémala,park,park,,,,,,60,7,48.8765224,2.3182782
+way/81041449,Place du Maréchal de Lattre de Tassigny,park,park,,,,,,60,7,48.8716219,2.2749197
+way/920639481,Plaine de jeux,park,park,,,,,,60,7,48.8860846,2.4591607
+way/1275223120,Plantes de tourbière,park,garden,,,,,,60,8,48.8468975,2.2535396
+way/1127741419,Plantes des origines,park,garden,,,,,yes,60,8,48.83942,2.4395201
+way/626482709,Porte du Louvre,park,garden,,,,,,60,8,48.8624069,2.3431235
+way/964864016,Potager,park,garden,,,,,,60,8,48.8632012,2.3252923
+way/33134894,Potager des Oiseaux,park,garden,,,,,,60,8,48.8630306,2.3617112
+way/1137653579,Potager du Parc des Princes,park,garden,,,,,,60,8,48.8400335,2.2519026
+relation/19147649,Prairie des géants,park,park,,,,,,60,7,48.8153329,2.40775
+way/278108936,Promenade Amália Rodrigues,park,park,,,,,,60,7,48.8815777,2.400215
+way/976945590,Promenade Bernard Lafray,park,park,,,,,,60,7,48.8892053,2.2952046
+way/53746481,Promenade Gilberte Brossolette,park,park,,,,,,60,7,48.8842284,2.2958547
+relation/13048395,Promenade Jane et Paulette Nardal,park,park,,,https://www.paris.fr/equipements/promenade-jane-et-paulette-nardal-19528,,,60,7,48.8279524,2.310715
+way/968787390,Promenade Jean-Jacques Sempé,park,park,,,,,,60,7,48.8495883,2.3329384
+way/53746526,Promenade Pereire,park,park,,,,,,60,7,48.8813449,2.2905313
+way/53746498,Promenade Rosemonde Pujol,park,park,,,,,,60,7,48.8834298,2.2943897
+way/44803978,Promenade Saint-Nicolas,park,park,,,,,,60,7,48.8948482,2.2484302
+way/53746503,Promenade Thérèse Pierre,park,park,,,,,,60,7,48.8825274,2.2927176
+way/230125065,Promenade d'Australie,park,park,,24/7,,,,60,7,48.8562709,2.2897202
+way/1006466988,Promenade des Jardins,park,park,,,,,,60,7,48.8272543,2.2217978
+way/562994619,Promenade des Pins,park,park,,,,,,60,7,48.8988418,2.2376746
+way/71900172,Promenade des petits bois,park,park,,,,,,60,7,48.8143072,2.379995
+way/253670807,Promenade du Quai André Citroën,park,park,,,,,,60,7,48.8463173,2.2778146
+way/993266491,Roseraie,park,garden,,,,,,60,8,48.8219654,2.3359838
+way/589868286,Roseraie de Bagatelle,park,garden,,,,,,60,8,48.8672952,2.2441531
+node/1409053922,Roses anciennes et pivoines,park,garden,,,,,,45,8,48.847587,2.2519285
+way/591817155,Rosiers du paysage,park,garden,,,,,,60,8,48.8721727,2.2506056
+way/698719357,Résidence Séverine,park,park,,24/7,,,,60,7,48.8295175,2.2806451
+way/376210896,Résidence du Parc,park,garden,,,,,,60,8,48.8226383,2.2784299
+way/120675296,Résidence du Rouvray,park,garden,,,,,,60,8,48.8437928,2.2287105
+way/84882379,Solarium et pelouse de la piscine,park,park,,,,,,60,7,48.8302599,2.2408725
+node/12628923043,Square,park,park,,,,,,45,7,48.8774594,2.4567045
+way/78009019,Square Alain Bashung,park,park,,,,,,60,7,48.885345,2.3561989
+way/61406614,Square Alban Satragne,park,park,,,,,,60,7,48.8755508,2.3552823
+way/27089043,Square Albert Besnard,park,park,,,,,,60,7,48.8849414,2.2973032
+way/472237323,Square Albert Schweitzer,park,park,,,,,,60,7,48.8543151,2.3579323
+way/118852153,Square Albert Tournaire,park,park,,"Sa-Su 09:00-17:00, PH 09:00-17:00, Mar 01-Mar Su[-1] 09:30-18:00, Mar Su[-1]-Apr 30 09:30-19:30, May-Aug 09:30-20:30, Sep 09:30-19:30, Oct 01-Oct Su[-1] 09:30-18:30, Oct Su[-1]-Feb 29 09:30-17:00",https://www.paris.fr/lieux/square-albert-tournaire-2846,,,60,7,48.8452393,2.3678042
+way/50437933,Square Alberto-Giacometti,park,garden,,,,,,60,8,48.8319371,2.3196896
+way/107257915,Square Alex Biscarre,park,park,,Mo-Su 09:00-19:00,,,,60,7,48.8785098,2.33667
+way/82325107,Square Alexandre 1er de Yougoslavie,park,park,,,,,,60,7,48.8636323,2.2682044
+relation/17541388,Square Alexandre et René-Parodi,park,park,,,,,,60,7,48.8766819,2.2811427
+way/342601519,Square Alexandre-Luquet,park,park,,,,,,60,7,48.8712709,2.3866251
+way/542998428,Square Alexis-Clerel de Tocqueville,park,park,,,,,,60,7,48.8866777,2.3066831
+way/85893149,Square Alfred Capus,park,park,,,,,,60,7,48.8509003,2.2599091
+way/129921838,Square Alfred Sisley,park,park,,,,,,60,7,48.8967586,2.2688694
+way/777830924,Square Anatole France,park,park,,24/7,https://pratique.pantin.fr/parcs-et-jardins/parcs-et-squares,,,60,7,48.8917825,2.4229861
+way/20105409,Square André Lefèvre,park,park,,,,,,60,7,48.8516815,2.3455028
+way/1425515740,Square André Turpin,park,park,,,,,,60,7,48.8875225,2.2349668
+way/193131723,Square André-Malraux,park,park,,,,,yes,60,7,48.8412889,2.4332771
+way/456850415,Square Anna de Noailles,park,park,,,,,,60,7,48.8752687,2.2779341
+way/400470877,Square Anne Franck,park,park,rue Magenta,,,,,60,7,48.9010357,2.391558
+way/164373084,Square Antoine Blondin,park,park,,,,,,60,7,48.8607016,2.4053074
+way/29700227,Square Aristide Cavaillé-Coll,park,park,8 Place Franz Liszt,,,,,60,7,48.8783688,2.3517697
+way/466421968,Square Arnaud Beltrame,park,park,,08:30-18:00 / 08:30-20:00,,,,60,7,48.8927618,2.4572163
+relation/6377923,Square Auguste Balagny,park,park,,,,,,60,7,48.8865454,2.2891305
+way/97602191,Square Auguste Mariette-Pacha,park,park,,,,,,60,7,48.8491483,2.345955
+way/863196567,Square Barbara,park,park,,,,,,60,7,48.8678823,2.4372963
+way/33189664,Square Barye,park,park,,24/7,https://www.paris.fr/portail/loisirs/Portal.lut?page=equipment&template=equipment.template.popup&document_equipment_id=29,,,60,7,48.8499067,2.3597039
+way/143230157,Square Baudin,park,park,,,,,,60,7,48.8957541,2.2791363
+way/239050610,Square Belleville-Télégraphe,park,park,,,,,,60,7,48.8753414,2.3995673
+way/1041624552,Square Bessin,park,park,,,,,,60,7,48.8306613,2.3053713
+relation/6901878,Square Boucicaut,park,park,,,,,,60,7,48.8513017,2.3258157
+way/576370050,Square Brancion,park,park,,,http://equipement.paris.fr/square-brancion-16252,,,60,7,48.8262402,2.3012914
+way/457478598,Square Brignole-Galliera,park,park,,,,,,60,7,48.865507,2.2966973
+way/15273713,Square Béla-Bartók,park,park,,,,,,60,7,48.8510564,2.285734
+way/16811641,Square Cambronne,park,park,,,,,,60,7,48.8481127,2.3024942
+way/25848058,Square Carlo Sarabezolles,park,park,,,http://equipement.paris.fr/square-carlo-sarrabezolles-2542,,,60,7,48.8372707,2.27273
+way/299292272,Square Carnot,park,garden,,,,,,60,8,48.8396715,2.4332131
+way/623935833,Square Carnot - Jardin du Roy,park,park,,,,,,60,7,48.8415458,2.4333305
+way/232871805,Square Carpeaux,park,park,,,https://www.paris.fr/equipements/square-carpeaux-2646,,,60,7,48.8916885,2.3316484
+way/863128188,Square Casanova,park,park,,,,,,60,7,48.8744566,2.4536062
+way/14351065,Square Castagnary,park,park,,,,,,60,7,48.8297441,2.3047281
+way/27280127,Square Chaptal,park,park,,,,,,60,7,48.8869973,2.2861262
+way/31153132,Square Charles Hermite,park,park,,,http://equipement.paris.fr/square-charles-hermite-2648,,,60,7,48.8999857,2.3668797
+relation/6393068,Square Charles Péguy,park,park,,May-Aug: Mo-Fr 08:00-21:30; May-Aug: Sa-Su 09:00-21:30; Sep: Mo-Fr 08:00-20:30; Sep: Sa-Su 09:00-20:30; Oct 01-24: Mo-Fr 08:00-19:30; Oct 01-24: Sa-Su 09:00-19:30; Oct 25-Feb 28: Mo-Fr 08:00-17:45; Oct 25-Feb 28: Sa-Su 09:00-17:45,https://www.paris.fr/equipements/square-charles-peguy-2575,,,60,7,48.8384326,2.4064068
+way/55848929,Square Charles Victor Langlois,park,park,,,https://www.paris.fr/lieux/square-charles-victor-langlois-30,,,60,7,48.8587354,2.357953
+way/256327425,Square Charles de Gaulle,park,park,,,,,,60,7,48.8163781,2.3277485
+way/326203889,Square Clara Zetkin,park,park,,,,,,60,7,48.8731764,2.4541346
+way/217621811,Square Claude Bernard,park,park,176 Boulevard Macdonald,"Oct 01-Oct Su[-1] 08:00-19:30; Oct Su[-1]-Feb 29 08:00-17:45; Mar 01-Mar Su[-1] 08:00-19:00; Mar Su[-1]-Apr 30,Sep 08:00-20:30; May 01-Aug 31 08:00-21:30; Sa,Su,PH 08:00-09:00 closed",http://equipement.paris.fr/square-claude-bernard-2682,,,60,7,48.8993363,2.3751976
+way/25861852,Square Claude Nicolas Ledoux,park,park,,24/7,http://equipement.paris.fr/full/details/details/details/?eid=2533&tid=91,,,60,7,48.8343019,2.3315563
+way/148890976,Square Claude-Charpentier,park,park,,,http://equipement.paris.fr/square-claude-charpentier-ex-du-mont-cenis-2674,,,60,7,48.8875022,2.3418023
+way/296037215,Square Colbert,park,park,,,,,,60,7,48.8563684,2.389286
+way/296939041,Square Compans,park,park,,,,,,60,7,48.878015,2.392647
+way/55620180,Square Couperin,park,garden,,,,,,60,8,48.8556231,2.3556777
+way/129890096,Square Courteline,park,park,,,,,,60,7,48.8449581,2.4022524
+way/183821262,Square Curial,park,park,,,,,,60,7,48.8956419,2.374963
+way/744113704,Square Dalayrac,park,park,,,,,,60,7,48.8477412,2.4675028
+way/183821348,Square Dampierre-Rouvet,park,park,,,,,,60,7,48.8939967,2.384231
+way/874431518,Square Daniel Rops,park,park,,,,,,60,7,48.8866982,2.2775951
+way/23071565,Square Danielle Mitterrand,park,park,,,,,,60,7,48.8505904,2.35003
+way/453420514,Square Danton,park,park,,,,,,60,7,48.887565,2.2863429
+way/129128860,Square Daumesnil,park,park,,,,,,60,7,48.8500896,2.4373641
+way/115797132,Square Denis Poulot,park,garden,,,,,,60,8,48.857836,2.3796262
+way/43476880,Square Denise Buisson,park,park,,,,,,60,7,48.8570277,2.4271928
+way/907866063,Square Denise Legrix,park,park,,,,,,60,7,48.8233864,2.429653
+way/99000167,Square Deschanel,park,park,,Nov-Feb 08:00-18:00; Mar-Apr 08:00-19:00; May-Aug 08:00-21:00; Sep-Oct 08:00-20:00,,,,60,7,48.9006589,2.2431803
+way/1124870446,Square Django Reinhardt,park,park,,,,,,60,7,48.8517209,2.421393
+way/15275096,Square Dominique Bernard,park,park,,,,,,60,7,48.8676687,2.368171
+way/863195789,Square Dulcie September,park,park,,,,,,60,7,48.8589334,2.4383666
+way/116823214,Square Duranton,park,park,,,,,,60,7,48.8411342,2.2856427
+way/252087842,Square Edith de Villepin,park,park,,,,,,60,7,48.8943517,2.2941881
+relation/9807510,Square Edmond Champeaud,park,park,,,,,,60,7,48.8186513,2.3207275
+way/31353825,Square Edmond Pépin,park,park,,,,,,60,7,48.8837465,2.4028979
+way/304423650,Square Edmée Chandon,park,park,,,,,,60,7,48.855893,2.3855628
+way/131979604,Square Emily Dickinson,park,park,,,,,,60,7,48.8509192,2.40017
+way/31150070,Square Emmanuel Fleury,park,park,,,,,,60,7,48.8705546,2.411767
+way/47032962,Square Ernest Gouin,park,park,Rue Boulay,"Mo-Fr 08:00-19:30, Sa-Su 09:00-19:30",https://www.paris.fr/lieux/square-ernest-gouin-2796,,,60,7,48.894104,2.3183239
+way/180688616,Square Ernest-Chausson,park,park,,,,,,60,7,48.8873875,2.3250098
+way/259704287,Square Eugène Christophe,park,garden,,,,,,60,8,48.8219821,2.2977432
+way/265281962,Square Eugène Féburier,park,park,,,,,,60,7,48.8167205,2.2947625
+way/40496627,Square Eugène Thomas,park,park,,,,,,60,7,48.8411562,2.3876283
+way/26954399,Square Eugène Varlin,park,park,,24/7,https://www.paris.fr/equipements/square-eugene-varlin-17517,,,60,7,48.878076,2.3658886
+way/289601041,Square Eugénie Cotton,park,park,,,,,,60,7,48.878513,2.3934603
+way/25490900,Square Fabienne Chauvière,park,park,,,,,,60,7,48.8232916,2.306801
+way/437067246,Square Faidherbe,park,park,,,,,,60,7,48.8842518,2.4111958
+way/25992413,Square Federico-García-Lorca,park,park,,,,,,60,7,48.8547442,2.3531977
+way/13622851,Square Ferdinand Brunot,park,garden,,,,,,60,8,48.8325519,2.3265889
+way/683451954,Square Fernand Foureau,park,park,,,,,,60,7,48.8464817,2.4116554
+way/211636671,Square Florence Blumenthal,park,park,,,,,,60,7,48.827655,2.3673477
+way/777830921,Square Formagne,park,park,16 Rue Formagne,May-Oct 08:00-21:00; Nov-Apr 09:00-18:30,https://pratique.pantin.fr/parcs-et-jardins/parcs-et-squares,,,60,7,48.8940476,2.4219961
+way/115671979,Square Francis Lemarque,park,park,,,,,,60,7,48.8560581,2.3767898
+way/62522583,Square Francis Poulenc,park,park,,,,,,60,7,48.8495279,2.3376503
+way/15807896,Square Franck Bauer,park,park,,"08:00-17:45; PH,Sa,Su 08:00-09:00 off, Mar 01-Mar Su[-1] 17:45-19:00, Oct 01-Oct Su[-1] 17:45-19:30, Mar Su[-1]-Apr 30,Sep 17:45-20:30, May 01-Aug 31 17:45-21:30",,,,60,7,48.8512111,2.2957761
+way/216269238,Square Françoise-Hélène Jourda,park,park,,,,,,60,7,48.8865799,2.3622552
+way/15799349,Square Frédéric Bazille,park,park,,,,,,60,7,48.8302203,2.3168887
+way/129148726,Square Frédéric Rossif,park,park,,,,,,60,7,48.8435465,2.3852893
+way/76910095,Square Frédérick Lemaître,park,park,,,,,,60,7,48.8693255,2.3668597
+way/62287123,Square Félix Desruelles,park,park,168b Boulevard Saint-Germain,,https://www.paris.fr/lieux/square-felix-desruelles-2456,,,60,7,48.8536947,2.3345069
+way/62238366,Square Gabriel Pierné,park,park,,,,,,60,7,48.8569321,2.336828
+way/16811756,Square Garibaldi,park,park,,,,,,60,7,48.8484407,2.3018807
+way/15800289,Square Gaston Baty,park,park,,,,,,60,7,48.8408346,2.3236435
+way/628293918,Square Georges Bouzerait,park,park,,,,,,60,7,48.8186898,2.3244884
+node/1440894897,Square Georges Contenot,park,park,,,,,,45,7,48.8373537,2.3964048
+way/141048438,Square Georges Duhamel,park,park,,,,,,60,7,48.8320347,2.3782213
+way/311824309,Square Georges Gay,park,park,,Mo-Sa 10:00-17:30; Su 10:00-19:30,,,,60,7,48.88301,2.4180549
+way/30992402,Square Georges Lamarque,park,park,,,,,,60,7,48.8347523,2.3305611
+way/130697130,Square Georges Méliès,park,park,,,,,,60,7,48.8412134,2.4097978
+way/289451440,Square Georges Sarre,park,park,,,,,,60,7,48.8660297,2.3806445
+way/293462525,Square Georges Valbon,park,park,,,,,,60,7,48.879081,2.4159816
+way/57832967,Square Georges-Cain,park,garden,,,http://equipement.paris.fr/square-georges-cain-2435,,,60,8,48.8580566,2.3627488
+way/14349366,Square Gerbert-Blomet,park,park,,,,,,60,7,48.8398848,2.2979896
+way/23017558,Square Gustave Mesureur,park,park,,,,,,60,7,48.8337517,2.3624196
+way/107351766,Square Hector Berlioz,park,park,,,,,,60,7,48.8831619,2.3298581
+way/919995792,Square Hellen-Keller,park,park,,,,,,60,7,48.880542,2.4582263
+way/26954406,Square Henri Christiné,park,park,,24/7,https://www.paris.fr/equipements/square-henri-christine-2482,,,60,7,48.8779611,2.3661926
+way/83934819,Square Henri Collet,park,park,,,,,,60,7,48.8519099,2.2752741
+relation/2080074,Square Henri Galli,park,park,,,,,,60,7,48.8513526,2.3618562
+way/296037217,Square Henri Huchard,park,park,,,,,,60,7,48.8996911,2.3307321
+way/723111644,Square Henri Regnault,park,park,,,,,,60,7,48.8942513,2.2424507
+way/302430135,Square Henri Sellier,park,park,,,,,,60,7,48.8835696,2.4095194
+way/187796957,Square Henri-Cadiou,park,garden,,,,,,60,8,48.8341791,2.3425269
+way/107420896,Square Henri-Karcher,park,park,Rue des Pyrénées,Mo-Su 09:30-17:00,https://www.paris.fr/equipements/square-henri-karcher-2701,,,60,7,48.8598335,2.4007923
+relation/3372098,Square Henri-Rousselle,park,park,,,,,,60,7,48.8278323,2.3521871
+way/85891822,Square Henry Bataille,park,park,,,,,,60,7,48.8552043,2.2625547
+way/167865907,Square Hilaire Hega Penda,park,park,,,,,,60,7,48.8564256,2.428672
+way/62297777,Square Honoré Champion,park,park,,,,,,60,7,48.8573993,2.3362477
+way/24241484,Square Héloïse et Abélard,park,park,,,,,,60,7,48.8313645,2.3701044
+way/23782701,Square Hélène Boucher,park,park,,,,,,60,7,48.8184709,2.3603333
+way/15800393,Square Jacques Antoine,park,park,,,,,,60,7,48.834719,2.3318056
+way/55263339,Square Jacques Bidault,park,park,,,,,,60,7,48.8698572,2.3499616
+way/26799003,Square Jacques Grynberg,park,park,,,https://www.paris.fr/equipements/square-jacques-grynberg-15231,,,60,7,48.8636384,2.3889992
+way/1104894585,Square Jacques Manavian,park,park,,,,,,60,7,48.899006,2.3245959
+way/130035826,Square Jacques Prévert,park,park,,,,,,60,7,48.8948336,2.2685239
+way/391792674,Square Jean Allemane,park,park,,,,,,60,7,48.8566706,2.3834786
+way/293412110,Square Jean Chastagner,park,park,,,,,,60,7,48.9016955,2.4666181
+way/14334838,Square Jean Chérioux,park,park,,,https://www.paris.fr/lieux/square-jean-cherioux-2516,,,60,7,48.8401918,2.3006179
+way/26203118,Square Jean Cocteau,park,park,,,,,,60,7,48.8387105,2.2804997
+way/293414134,Square Jean Jaurès,park,park,,,,,,60,7,48.895171,2.4605903
+way/281320579,Square Jean Leclaire,park,park,,,,,,60,7,48.8960028,2.3256518
+way/32299349,Square Jean Mermoz,park,park,,Jan-Mar: 08:00-18:00; Apr: 08:00-19:00; May: 08:00-20:00; Jun-Aug: 08:00-21:00; Sep: 08:00-20:00; Oct-Dec: 08:00-18:00,,,,60,7,48.9020773,2.2749578
+way/65237132,Square Jean Morin,park,park,,,http://equipement.paris.fr/square-jean-morin-2600,,,60,7,48.8386537,2.3889151
+way/166054977,Square Jean Moulin,park,park,,,,,,60,7,48.8239254,2.3187109
+way/67029487,Square Jean Perrin,park,garden,,,,,,60,8,48.8669753,2.3116513
+way/20444455,Square Jean XXIII,park,park,,,https://www.paris.fr/portail/loisirs/Portal.lut?page=equipment&template=equipment.template.popup&document_equipment_id=35,,,60,7,48.8523775,2.3503406
+way/67889224,Square Jean de Grissac,park,park,,,,,,60,7,48.8970402,2.2770174
+way/165814454,Square Jean-Claude Nicolas Forestier,park,park,,,,,,60,7,48.8192571,2.3478177
+way/376212245,Square Jean-Jaurès,park,garden,,,,,,60,8,48.8228809,2.2758886
+way/302424722,Square Jean-Moulin,park,park,,,,,,60,7,48.8793273,2.4102485
+way/142320229,Square Jehan Rictus,park,park,,,,,,60,7,48.884868,2.3387222
+way/347398395,Square Joël Le Tac,park,park,,,,,,60,7,48.8892411,2.338154
+way/43103577,Square Jules Ferry,park,park,,,,,,60,7,48.8593802,2.4175069
+way/146724427,Square Jules Noël,park,park,47 Rue de Paris,,,,,60,7,48.8190978,2.4153359
+way/113735650,Square Jules Verne,park,park,,,,,,60,7,48.870299,2.3751231
+way/1170413363,Square Jules-Durand,park,park,,,,,,60,7,48.8308885,2.3223847
+way/23123602,Square Julia Bartet,park,park,,24/7,,,,60,7,48.8263439,2.3036844
+way/87326189,Square Jérôme Bellat,park,park,,,,,,60,7,48.8859281,2.293841
+way/130206605,Square Kruger,park,park,,Jan: 08:00-18:00; Feb: 08:00-18:00; Mar: 08:00-18:00; Apr: 08:00-19:00; May: 08:00-20:00; Jun: 08:00-21:00; Jul: 08:00-21:00; Aug: 08:00-21:00; Sep: 08:00-20:00; Oct: 08:00-18:00; Nov: 08:00-18:00; Dec: 08:00-18:00,,,,60,7,48.8983538,2.2562111
+way/81305633,Square Lamartine,park,park,,24/7,,,,60,7,48.864897,2.2751646
+way/401638983,Square Lapérouse,park,park,42 Avenue Édouard Vaillant,sunrise-sunset,https://www.pantin.fr/annuaires/annuaire-de-la-ville/square-laperouse-1-916,,,60,7,48.9012136,2.3951103
+way/26583593,Square Laurent Prache,park,park,1 place Saint-Germain-des-Prés,,,,,60,7,48.8542556,2.333953
+way/84262127,Square Leroy Beaulieu,park,garden,,,,,,60,8,48.8538747,2.2697168
+way/320863521,Square Louis Lumière,park,park,,,,,,60,7,48.859953,2.4116314
+way/308436943,Square Louis Vicat,park,park,,,,,,60,7,48.8252477,2.3000538
+way/456447739,Square Louis XVI,park,park,,,,,,60,7,48.8738116,2.3231576
+relation/571765,Square Louis-XIII,park,park,,,,,,60,7,48.8556164,2.3655435
+way/45189726,Square Louise Michel,park,park,,"08:00-17:45; PH,Sa,Su 08:00-09:00 off, Mar 01-Mar Su[-1] 17:45-19:00, Oct 01-Oct Su[-1] 17:45-19:30, Mar Su[-1]-Apr 30,Sep 17:45-20:30, May 01-Aug 31 17:45-21:30",,,,60,7,48.8853618,2.3438234
+way/112072675,Square Louise de Marillac,park,park,,,,,,60,7,48.8847174,2.3600291
+way/974326175,Square Louison Bobet,park,garden,,,,,,60,8,48.8933813,2.3004854
+way/544411872,Square Lounès Matoub,park,park,28 Rue Pierre Semard,08:30-18:00; 08:30-20:00,,,,60,7,48.8941061,2.4566402
+way/26277958,Square Louvois,park,park,,,,,,60,7,48.8679732,2.3375739
+way/331686334,Square Lucienne Noublanche,park,park,,,,,,60,7,48.8852757,2.4000986
+way/25423021,Square Léo Ferré,park,park,,,,,,60,7,48.8496849,2.3806486
+way/37134121,Square Léon,park,park,,,,,,60,7,48.8861024,2.3534296
+way/53349792,Square Léon Blum,park,park,,,,,,60,7,48.8395503,2.2349825
+way/121881971,Square Léon Jamin,park,park,,,,,,60,7,48.9000698,2.2853366
+way/1202405145,Square Léon Zack,park,park,,,,,,60,7,48.827452,2.2677824
+way/35537824,Square Léon-Frapié,park,park,,,https://www.paris.fr/equipements/square-leon-frapie-2722,,,60,7,48.8729846,2.4119027
+way/36855294,Square Léon-Serpollet,park,park,,,,,,60,7,48.8921879,2.3384239
+way/322758768,Square Léopold Achille,park,park,,,,,,60,7,48.8583622,2.3631779
+way/186005861,Square Léopold Patriarche,park,park,,,,,,60,7,48.8618611,2.4403786
+way/241898171,Square Madeleine Tribolati,park,park,,,http://equipement.paris.fr/square-madeleine-tribolati-ex-robert-blache-2485,,yes,60,7,48.8771593,2.3643554
+way/85900099,Square Malherbe,park,park,,,,,,60,7,48.8493697,2.2587931
+way/258962403,Square Marc Lanvin,park,park,,,,,,60,7,48.8194461,2.2983269
+way/216269243,Square Marc-Seguin,park,park,,,,,,60,7,48.8919489,2.3611955
+way/863196666,Square Marcel Cachin,park,park,,,,,,60,7,48.869686,2.4504876
+way/806315631,Square Marcel Dupré,park,park,,,,,,60,7,48.8167097,2.2467714
+way/863559570,Square Marcel Montarnal,park,park,19 Rue de Sully,,,,,60,7,48.8198879,2.4174603
+way/63246416,Square Marcel Mouloudji,park,park,,,,,,60,7,48.8854008,2.3771778
+way/67725863,Square Marcel Pagnol,park,park,,,,,,60,7,48.8759354,2.3203969
+way/114992323,Square Marcel Rajman,park,park,,,,,,60,7,48.8603366,2.3852102
+way/35194283,Square Marcel Sembat,park,park,,,,,,60,7,48.8987453,2.338316
+way/148523783,Square Marcel-Bleustein-Blanchet,park,park,,,http://equipement.paris.fr/square-marcel-bleustein-blanchet-2695,,,60,7,48.8878483,2.3437578
+way/28685652,Square Marguerite Long,park,park,,,,,,60,7,48.8819402,2.2839212
+way/550244201,Square Maria Vérone,park,park,,,,,,60,7,48.8969236,2.3358878
+way/1426361738,Square Marie Curie,park,park,,,,,,60,7,48.8406295,2.3628153
+way/17249266,Square Marie Trintignant,park,park,,24/7,,,,60,7,48.8530479,2.3594008
+way/574683225,Square Marin,park,park,,,,,,60,7,48.827574,2.3098681
+way/167103323,Square Marin la Meslée,park,park,,,,,,60,7,48.8346932,2.2839353
+way/281323266,Square Marius-Constant,park,park,,,,,,60,7,48.8434279,2.3504778
+way/749236404,Square Marjolin,park,park,26,,,,,60,7,48.8960053,2.2920926
+way/404683604,Square Martial Massiani,park,park,,,,,,60,7,48.8885415,2.2667497
+relation/8743141,Square Maurice Arnoux,park,park,,,,,,60,7,48.8146034,2.3105087
+way/137016150,Square Maurice Daumain,park,park,,,,,,60,7,48.8535556,2.4519194
+way/5095262,Square Maurice Gardette,park,park,,sunrise-sunset,https://www.paris.fr/equipements/square-maurice-gardette-2725,,,60,7,48.8616892,2.379081
+way/28804468,Square Maurice Kriegel-Valrimont,park,park,,,,,,60,7,48.8930087,2.3465353
+way/107420151,Square Maître-Jacques,park,park,,,,,,60,7,48.8399223,2.2430544
+way/97602192,Square Michel Foucault,park,park,,,,,,60,7,48.8493381,2.3452413
+way/475591498,Square Miss.Tic,park,park,,,,,,60,7,48.8397407,2.3505403
+way/149743025,Square Monseigneur Maillet,park,park,,,,,,60,7,48.8769537,2.3933291
+way/167647007,Square Montgolfier,park,park,,08:00-19:00,https://pratique.pantin.fr/parcs-et-jardins/parcs-et-squares,,,60,7,48.8933447,2.4031291
+way/579263858,Square Montholon,park,park,,,,,,60,7,48.8769805,2.3464647
+way/744559574,Square Moreau David,park,park,,,,,,60,7,48.8435536,2.4653849
+node/3267950264,Square Nahmani,park,garden,,,,,,45,8,48.8331241,2.3651858
+way/14320763,Square Necker,park,park,,,http://equipement.paris.fr/square-necker-2497,,,60,7,48.8395515,2.3065295
+way/15807969,Square Nicole de Hauteclocque,park,park,,Tu 09:00-18:30; Apr : 09:00-20:00; May-Aug : 09:00-21:00; Sep : 09:00-20:00; Oct : 09:00-18:30; Nov-Feb : 09:00-17:00,https://www.paris.fr/lieux/square-nicole-de-hauteclocque-2558,,,60,7,48.8521943,2.2943621
+way/86278152,Square Nokovitch,park,park,,Jan: 08:00-18:00; Feb: 08:00-18:00; Mar: 08:00-18:00; Apr: 08:00-19:00; May: 08:00-20:00; Jun: 08:00-21:00; Jul: 08:00-21:00; Aug: 08:00-21:00; Sep: 08:00-20:00; Oct: 08:00-18:00; Nov: 08:00-18:00; Dec: 08:00-18:00,,,,60,7,48.8972511,2.2626556
+way/375053653,Square Normandie,park,park,,,,,,60,7,48.9004331,2.2411924
+way/33636518,Square Normandie-Niémen,park,park,,,,,,60,7,48.8188643,2.2942911
+way/53746355,Square Olave et Robert Baden-Powell,park,park,,,http://equipement.paris.fr/square-olave-et-robert-baden-powell-ex-bayen-2630,,,60,7,48.882481,2.290582
+way/392493782,Square Olga Bancic,park,park,,,,,,60,7,48.8561959,2.3809019
+way/744830347,Square Oronce Fine,park,park,Rue Lhomond,"closed ""fermé au public""",,,,60,7,48.8432543,2.3467945
+way/1216747679,Square Oum Kaltoum,park,park,,,,,,60,7,48.9018387,2.3299484
+way/50385010,Square Ozanam,park,park,,,,,,60,7,48.8433483,2.3274308
+way/15808271,Square Pablo Casals,park,park,,,,,,60,7,48.8488726,2.2860227
+way/782757953,Square Pablo Neruda,park,park,,,,,,60,7,48.8793608,2.4609026
+way/105480109,Square Paganini,park,park,,,,,,60,7,48.8516454,2.4114825
+way/25370787,Square Paul Gilot,park,park,,,,,,60,7,48.844065,2.2804391
+relation/3396566,Square Paul Grimault,park,park,,,,,,60,7,48.8228204,2.3479528
+way/473958172,Square Paul Langevin,park,park,,,https://www.paris.fr/portail/loisirs/Portal.lut?page=equipment&template=equipment.template.popup&document_equipment_id=2446,,,60,7,48.8477438,2.3501443
+way/239486233,Square Paul Robin,park,park,,,,,,60,7,48.8936084,2.363358
+way/863564350,Square Paul Éluard,park,park,2 Rue Paul Éluard,,,,,60,7,48.8196763,2.4112685
+way/198055405,Square Petit,park,park,,,,,,60,7,48.8850869,2.3820588
+way/777250205,Square Petit Auger,park,park,,May-Oct 08:00-19:00; Nov-Apr 09:00-18:00,https://pratique.pantin.fr/parcs-et-jardins/parcs-et-squares,,,60,7,48.8933361,2.3992057
+way/434818234,Square Petit Méhul,park,park,26-28 Rue Méhul,24/7,https://pratique.pantin.fr/parcs-et-jardins/parcs-et-squares,,,60,7,48.8890195,2.4151723
+way/79290309,Square Philippe Farine,park,garden,,,http://equipement.paris.fr/square-philippe-farine-ex-square-du-mail-gatbois-2601,,,60,8,48.8444195,2.3791871
+way/1187671443,Square Philippe de Vogüe,park,park,,,,,,60,7,48.8922371,2.2750445
+way/1459358023,Square Pierre Demours,park,park,,,https://www.paris.fr/lieux/square-pierre-demours-20616,,,60,7,48.8809066,2.293444
+way/153410232,Square Pierre Larousse,park,park,Rue Henri Martin,1er avril au 30 juin : 8h - 20h  1er juillet au 31 août : 8h - 22h  1er novembre au 31 mars : 8h - 18h,,,,60,7,48.8226959,2.3026932
+way/130888996,Square Pierre Pasquier,park,park,,,,,,60,7,48.8358723,2.4081721
+way/266377593,Square Pierre Valette,park,park,,,,,,60,7,48.816886,2.302319
+way/34107132,Square Pierre de Gaulle,park,park,,,,,,60,7,48.8509647,2.3132006
+way/14349861,Square Pierre-Adrien Dalpayrat,park,park,,,,,,60,7,48.8377201,2.3133283
+way/544411870,Square Pierre-Winkopp,park,park,,,,,,60,7,48.8950923,2.4562905
+way/85900108,Square Racan,park,park,,,,,,60,7,48.8498167,2.2590625
+way/115804160,Square Raoul Nordling,park,park,,,,,,60,7,48.8526519,2.3815603
+way/496385816,Square Raspail/Kilford,park,park,,Jan: 08:00-18:00; Feb: 08:00-18:00; Mar: 08:00-18:00; Apr: 08:00-19:00; May: 08:00-20:00; Jun: 08:00-21:00; Jul: 08:00-21:00; Aug: 08:00-21:00; Sep: 08:00-20:00; Oct: 08:00-18:00; Nov: 08:00-18:00; Dec: 08:00-18:00,,,yes,60,7,48.901983,2.2547897
+way/187783800,Square Raymond Souplex,park,garden,,,https://www.paris.fr/lieux/square-raymond-souplex-2684,,,60,8,48.8917747,2.3354538
+way/245462496,Square Raymond-Queneau,park,park,,,,,,60,7,48.895822,2.3610383
+way/23757975,Square Rejane,park,park,,,,,,60,7,48.848411,2.4045857
+way/22054912,Square René Le Gall,park,park,50 Rue de Croulebarbe,06:00-19:00,,,,60,7,48.8330043,2.3494626
+way/236820131,Square René Viviani,park,park,,,,,,60,7,48.8521281,2.3474875
+way/492182788,Square Restif de la Bretonne,park,garden,,,,,,60,8,48.8515105,2.3492666
+way/26757917,Square Rhin et Danube,park,park,,,,,,60,7,48.8400429,2.2292688
+way/23782719,Square Robert Bajac,park,park,,24/7,,,,60,7,48.8185109,2.358838
+way/22946834,Square Robert Montagne,park,park,,,,,,60,7,48.8422649,2.3540627
+way/81130668,Square Robert Schuman,park,park,,,,,,60,7,48.8690899,2.2727856
+way/299680422,Square Robert de Cotte,park,park,,,,,,60,7,48.846704,2.4542901
+way/184275460,Square Rodin,park,park,,,,,,60,7,48.8994799,2.2394369
+relation/1309285,Square Roger-Coquoin,park,park,,,,,,60,7,48.8359952,2.2548363
+way/23736351,Square Roger-Stéphane,park,park,,,,,,60,7,48.852784,2.3280405
+way/349925623,Square Roland Dorgelès,park,park,,,,,,60,7,48.8884891,2.3395705
+way/559557332,Square Rosa Parks,park,park,,,,,,60,7,48.8754514,2.4506863
+way/24000240,Square Rosalind-Franklin,park,park,,24/7,,,,60,7,48.8392156,2.2827926
+way/307363485,Square Rébeval,park,park,,"Oct 01-Oct Su[-1] 09:30-18:30; Oct Su[-1]-Feb 29 09:30-17:00; Mar 01-Mar Su[-1] 09:30-18:00; Mar Su[-1]-Apr 30,Sep 09:30-19:30; May-Aug 09:30-20:30, Sa,Su,PH 09:00-09:30",,,,60,7,48.8745213,2.3770847
+way/29880464,Square Saint-Bernard - Saïd Bouziri,park,park,,,https://www.paris.fr/equipements/square-saint-bernard-said-bouziri-2686,,,60,7,48.8861141,2.3560988
+node/1426474663,Square Saint-Charles,park,garden,,,,,,45,8,48.8464236,2.3893031
+way/364239668,Square Saint-Gilles Grand Veneur - Pauline-Roland,park,park,,,http://equipement.paris.fr/square-saint-gilles-grand-veneur-pauline-roland-2428,,,60,7,48.8592381,2.365379
+relation/5292509,Square Saint-Lambert,park,park,,,https://www.paris.fr/lieux/square-saint-lambert-1768,,,60,7,48.8421753,2.2967965
+way/52525931,Square Saint-Laurent,park,park,68 Boulevard de Magenta,,,,,60,7,48.8745269,2.3581994
+way/315611807,Square Saint-Louis,park,park,,Apr-Oct: Mo-Su 09:00-20:00; Nov-Mar: Mo-Su 09:00-18:00,,,,60,7,48.8485868,2.4235826
+way/547653061,Square Saint-Pierre,park,park,,,,,,60,7,48.8201568,2.4107074
+way/23032336,Square Saint-Éloi,park,park,,,http://equipement.paris.fr/square-saint-eloi-2597,,,60,7,48.8446194,2.3876888
+way/245210084,Square Sainte Marguerite,park,park,Rue Sainte-Marguerite,May-Oct 08:00-21:00; Nov-Apr 09:00-18:30,https://www.pantin.fr/annuaires/annuaire-de-la-ville/square-sainte-marguerite-920,,,60,7,48.9019871,2.392207
+way/155119480,Square Sainte-Hélène,park,park,,,,,,60,7,48.8962254,2.3430597
+way/27600478,Square Sainte-Odile,park,park,,,,,,60,7,48.8875923,2.2932723
+way/114446149,Square Salvador Allende,park,park,,,,,,60,7,48.8860212,2.4035519
+way/1016823296,Square Sampaix,park,park,,,,,,60,7,48.8706874,2.428839
+way/71213545,Square Samuel Beckett,park,park,,,,,,60,7,48.8201108,2.3625453
+way/4433291,Square Samuel Paty,park,park,,,https://www.paris.fr/lieux/square-samuel-paty-2444,,,60,7,48.850054,2.3441227
+way/77708549,Square Samuel Rousseau,park,park,,,,,,60,7,48.859034,2.3197078
+way/15410302,Square Samuel de Champlain,park,park,,,https://www.paris.fr/equipements/jardin-samuel-de-champlain-1770,,,60,7,48.8638735,2.3926117
+way/103214099,Square Santiago du Chili,park,park,,"May-Aug: Mo-Fr 08:00-20:30; May-Aug:Sa,Su,PH 09:00-20:30;Sep: Mo-Fr 08:00-19:30; Sep:Sa,Su,PH 09:00-19:30",,,,60,7,48.8575867,2.3107745
+way/1282408164,Square Santos Dumont,park,park,,,https://www.issy.com/espaces-verts,,,60,7,48.828384,2.2668557
+way/23757948,Square Sarah Bernhardt,park,park,,,,,,60,7,48.849403,2.403903
+way/44774327,Square Schnarbach,park,park,,,,,,60,7,48.8673792,2.4208847
+way/30097285,Square Serge Reggiani,park,park,,,,,,60,7,48.8889585,2.3791325
+way/34932338,Square Sergent Aurélie Salel,park,park,,,https://www.paris.fr/equipements/square-du-sergent-aurelie-salel-ex-sorbier-2717,,,60,7,48.8670535,2.3915986
+way/154690027,Square Suzanne Buisson,park,park,,,,,,60,7,48.8882157,2.3372454
+way/31150082,Square Séverine,park,park,,,,,,60,7,48.8656133,2.4102306
+way/221696653,Square TBS,park,park,,,,,,60,7,48.8189404,2.2390175
+way/66608003,Square Tarass-Chevtchenko,park,park,,,,,,60,7,48.8546003,2.3308943
+way/24928306,Square Thomas Jefferson,park,park,,,,,,60,7,48.8679736,2.2942228
+way/100183214,Square Théodore Monod,park,park,,,,,,60,7,48.8387444,2.3536989
+way/27611972,Square Théophile Gautier,park,park,,,,,,60,7,48.8476565,2.2703201
+way/85891809,Square Tolstoï,park,park,,,,,,60,7,48.8530339,2.2611555
+way/118878250,Square Trousseau,park,park,,,,,,60,7,48.8504057,2.3771319
+way/1453530657,Square Truffaut,park,park,,,,,,60,7,48.8875559,2.4509998
+way/584358762,Square Trébois,park,park,,,,,,60,7,48.8895935,2.2912487
+way/251072921,Square Ulysse Trélat,park,garden,,,,,,60,8,48.8231133,2.3678057
+way/29065192,Square Valentin,park,park,,,,,,60,7,48.8902379,2.2947296
+way/621322870,Square Valentine Schlegel,park,park,,,,,,60,7,48.8303928,2.3133875
+way/131549198,Square Van Vollenhoven,park,park,,"09:30-17:00, PH,Sa,Su 09:00-09:30, Mar 01-Mar Su[-1] 17:00-18:00, Oct 01-Oct Su[-1] 17:00-18:30, Mar Su[-1]-Apr 30,Sep 17:00-19:30, May 01-Aug 31 17:00-20:30",,,,60,7,48.8345779,2.4067941
+way/777334888,Square Vaucanson,park,park,Rue des Grilles,May-Oct 08:00-21:00; Nov-Apr 09:00-18:30,https://pratique.pantin.fr/parcs-et-jardins/parcs-et-squares,,,60,7,48.8896788,2.4043481
+way/23114982,Square Vercingetorix-Jonquilles,park,park,,,,,,60,7,48.8300284,2.3081775
+way/122185768,Square Villebois-Mareuil,park,park,,Jan-Mar 08:00-18:00; Apr: 08:00-19:00; May: 08:00-20:00; Jun-Aug: 08:00-21:00; Sep: 08:00-20:00; Oct-Dec 08:00-18:00,,,,60,7,48.9019194,2.2680628
+way/14378202,Square Violet,park,park,,,,,,60,7,48.8440427,2.2897951
+way/559553734,Square Virginia Woolf,park,park,,,,,,60,7,48.8499435,2.428276
+way/265776130,Square Volta,park,park,,,,,,60,7,48.9020178,2.2693958
+way/448561695,Square William Lévy,park,garden,,,,,,60,8,48.8827791,2.2336747
+way/52105731,Square Wilson,park,garden,,,,,,60,8,48.8895319,2.2921805
+way/97602197,Square Yves Coppens,park,park,,,,,,60,7,48.8489867,2.346343
+way/122389763,Square Yves Klein,park,park,,,,,,60,7,48.8390534,2.3311747
+way/14348928,Square Yvette Chauviré,park,park,Place du Commerce,,,,,60,7,48.8450282,2.2929506
+way/36928703,Square aux Chats,park,park,Rue Eugène Martin,,,,,60,7,48.8507549,2.4583445
+way/115022785,Square d'Ajaccio,park,garden,,,,,,60,8,48.8574574,2.3145978
+way/160276699,Square d'Alleray La Quintinie,park,park,,,,,,60,7,48.8372404,2.3042256
+way/24303537,Square d'Alleray Labrouste-Saint-Amand,park,park,,,,,,60,7,48.8358496,2.3084018
+way/34675527,Square d'Anvers - Jean-Claude-Carrière,park,park,,Oct 29-Feb 28: Mo-Fr 08:00-17:45; Sa-Su 09:00-17:45; Mar 01-30: Mo-Fr 08:00-19:00; Sa-Su 09:00-19:00; Mar 31-Apr 30: Mo-Fr 08:00-20:30; Sa-Su 09:00-20:30; May 01-Aug 31: Mo-Fr 08:00-21:30; Sa-Su 09:00-20:30,,,,60,7,48.8821787,2.3443692
+way/23272397,Square d'Estienne d'Orves,park,park,,Mo-Su 09:00-21:30,,,,60,7,48.8767521,2.3316112
+way/129838898,Square d'Humières,park,park,,,,,,60,7,48.8935798,2.2659109
+relation/1059776,Square de Berlin - Willy Brandt,park,garden,,,http://equipement.paris.fr/square-de-berlin-2474,,,60,8,48.8677108,2.312512
+way/112072676,Square de Jessaint,park,park,,,,,,60,7,48.8846714,2.3586794
+way/160587018,Square de La République,park,park,,Jan: 08:00-18:00; Feb: 08:00-18:00; Mar: 08:00-18:00; Apr: 08:00-19:00; May: 08:00-20:00; Jun: 08:00-21:00; Jul: 08:00-21:00; Aug: 08:00-21:00; Sep: 08:00-20:00; Oct: 08:00-18:00; Nov: 08:00-18:00; Dec: 08:00-18:00,,,yes,60,7,48.9006326,2.2492143
+way/124352831,Square de Macerata,park,park,,,,,,60,7,48.8263288,2.2701458
+way/443995227,Square de Passy,park,park,,,http://equipement.paris.fr/square-de-passy-17730,,,60,7,48.8572906,2.2623104
+way/85893170,Square de Rocamadour,park,garden,,,,,,60,8,48.8523866,2.2607428
+way/42207923,Square de Verdun,park,park,,,,,,60,7,48.8195035,2.30138
+way/82683449,Square de Yorktown,park,park,,,,,,60,7,48.8615851,2.2864292
+way/376210894,Square de l'Abbé Derry,park,park,,,https://www.issy.com/ma-ville/environnement/profitez-des-espaces-verts/profitez-des-espaces-verts,+33 1 41 23 80 00,,60,7,48.8229283,2.2796857
+way/103344111,Square de l'Abbé Esquerré,park,park,,,,,,60,7,48.8503173,2.3136601
+relation/1858698,Square de l'Abbé Migne,park,park,,,,,,60,7,48.8338119,2.3327247
+way/27600434,Square de l'Amérique Latine,park,park,Place de la Porte de Champerret,,https://mairie17.paris.fr/mairie17/jsp/site/Portal.jsp?page_id=140,,,60,7,48.8861503,2.2900421
+way/13622786,Square de l'Aspirant Dunand,park,garden,,,,,,60,8,48.8319704,2.3262472
+way/1145424635,Square de l'Eau Albienne,park,park,,,,,,60,7,48.8881486,2.2585
+way/24277437,Square de l'Hopital Vaugirard,park,park,,,,,,60,7,48.8346214,2.2931405
+relation/9792499,Square de l'Hôtel de ville,park,park,,,,,,60,7,48.8188262,2.3204075
+way/313867045,Square de l'Insurrection,park,park,,,,,,60,7,48.8208835,2.2913443
+way/14321381,Square de l'Oiseau Lunaire,park,park,,,http://equipement.paris.fr/square-de-l-oiseau-lunaire-ex-blomet-2519,,,60,7,48.8420601,2.3053951
+way/220705290,Square de l'artificier Henri François,park,park,,,,,yes,60,7,48.8157597,2.4288893
+way/326283372,Square de l'Église,park,park,,,,,,60,7,48.863606,2.4451566
+way/218118748,Square de l'Évangile,park,park,,,,,,60,7,48.8924402,2.3618463
+way/20444469,Square de l'Île-de-France,park,park,,,http://equipement.paris.fr/square-de-l-ile-de-france-32,,,60,7,48.8521129,2.3521834
+way/88298212,Square de la Bresse,park,park,,,,,,60,7,48.8373075,2.2625642
+way/133667045,Square de la Cerisaie,park,park,,,,,,60,7,48.8200187,2.4085522
+way/1119553176,Square de la Dame Blanche,park,park,,,,,,60,7,48.8871698,2.2408035
+way/448561704,Square de la Jungle,park,park,,,,,,60,7,48.8826078,2.2334401
+relation/5454847,Square de la Libération,park,park,,,,,,60,7,48.8904416,2.4686882
+way/180355685,Square de la Madone,park,park,,,,,,60,7,48.8926884,2.3614964
+way/35631119,Square de la Marseillaise,park,park,,,,,,60,7,48.8871768,2.3975596
+way/290606579,Square de la Paix,park,park,,,,,,60,7,48.848785,2.4157805
+way/577112162,Square de la Photo Hippique,park,garden,,,http://equipement.paris.fr/square-de-la-photo-hippique-8715,,,60,8,48.8670649,2.2611096
+relation/12796307,Square de la Place de la Réunion,park,park,,24/7,,,,60,7,48.8560812,2.4013159
+way/15091910,Square de la Porte de la Plaine,park,park,,,,,,60,7,48.8285308,2.2931383
+relation/13014387,Square de la Porte de la Villette,park,park,,,,,,60,7,48.8998347,2.3901654
+way/114992325,Square de la Roquette,park,park,,,https://www.paris.fr/equipements/square-de-la-roquette-1767,,,60,7,48.859612,2.3846977
+way/1136029052,Square de la Salamandre,park,park,,,,,,60,7,48.8579512,2.4060505
+way/15895172,Square de la Tour Saint-Jacques,park,park,,,https://www.paris.fr/equipements/square-de-la-tour-saint-jacques-33,,,60,7,48.857913,2.3487608
+way/379091606,Square de la Villa Sainte-Croix,park,park,,Mo-Fr 09:30-20:30; Sa-Su 09:00-20:30,,,,60,7,48.8941118,2.3248608
+way/777250207,Square de la Zac du port,park,park,Place Johan Barthold Jongkind,24/7,https://pratique.pantin.fr/parcs-et-jardins/parcs-et-squares,,,60,7,48.8952224,2.4198603
+way/445070116,Square de la gare,park,park,,,,,,60,7,48.8975874,2.2956075
+way/30781734,Square de la place Etienne Pernet,park,park,,,,,,60,7,48.84287,2.2923037
+way/487962115,Square de la pointe Paul Bert,park,park,,,,,,60,7,48.8424964,2.4146235
+way/75750052,Square de la rue Hélène,park,park,,,,,,60,7,48.8864786,2.324743
+way/256969688,Square de la rue des Mûriers,park,park,,,https://www.paris.fr/equipements/square-des-muriers-2714,,,60,7,48.8647232,2.3907489
+way/244822475,Square de l’Église,park,park,Place de l'Église,may-oct 08:00-21:00; nov-apr 09:00-18:30,https://pratique.pantin.fr/parcs-et-jardins/parcs-et-squares,,,60,7,48.8917709,2.4134948
+relation/2100826,Square de l’église Notre-Dame-de-la-Croix,park,park,,,,,,60,7,48.8687336,2.3881113
+way/852447279,Square des Ajoux,park,park,,,,,,60,7,48.9019899,2.2735448
+relation/2081003,Square des Alliés,park,park,,,,,,60,7,48.8155811,2.3744397
+relation/1761934,Square des Anciens Combattants d'Indochine,park,park,,,,,,60,7,48.8352063,2.4075103
+relation/6087528,Square des Arènes de Lutèce et Capitan,park,park,,,,,,60,7,48.8450847,2.3534295
+way/176234171,Square des Batignolles,park,park,,,,,,45,7,48.887481,2.3163402
+way/45673401,Square des Boudoux,park,park,,Jan: 08:00-18:00; Feb: 08:00-18:00; Mar: 08:00-18:00; Apr: 08:00-19:00; May: 08:00-20:00; Jun: 08:00-21:00; Jul: 08:00-21:00; Aug: 08:00-21:00; Sep: 08:00-20:00; Oct: 08:00-18:00; Nov: 08:00-18:00; Dec: 08:00-18:00,,,,60,7,48.8970897,2.2574112
+way/118767352,Square des Chamaillards,park,park,,,,,,60,7,48.8253516,2.3692146
+way/83290878,Square des Combattants d'Afrique du Nord,park,park,,,,,,60,7,48.8193787,2.3242863
+way/314010934,Square des Combattants de l'Afrique du Nord et des Territoires d'Outre-Mer,park,park,,,,,,60,7,48.8205988,2.2937639
+way/106587163,Square des Deux Nèthes,park,park,,,,,,60,7,48.8856573,2.3274074
+way/115097618,Square des Dominicaines,park,park,4-6 Rue Victor Griffuelhes,,,,,60,7,48.8302673,2.2426591
+way/25765947,Square des Epinettes,park,park,,,,,,60,7,48.8943605,2.3265728
+way/99577109,Square des Femmes Afghanes Luttant pour leur Liberté,park,park,,,,,,60,7,48.8595609,2.4061357
+way/12370408,Square des Frères Farman,park,park,,,,,,60,7,48.8366325,2.2333203
+way/314090787,Square des Frères Hautières,park,park,,,,,limited,60,7,48.8473047,2.4387189
+way/99180915,Square des Glycines,park,park,,,,,,60,7,48.8334173,2.240146
+way/313996099,Square des Hautes Bruyères,park,park,,,,,,60,7,48.8246698,2.295971
+way/42783269,Square des Larrys,park,park,,,,,,60,7,48.8850068,2.235322
+way/86071972,Square des Longs Prés,park,park,,,,,,60,7,48.8322124,2.2463095
+way/25993519,Square des Martyrs de la Résistance,park,park,,,,,,60,7,48.8834856,2.2331397
+way/16190318,Square des Missions Étrangères,park,park,,,,,,60,7,48.852336,2.3243813
+way/114014375,Square des Moines de Tibhirine,park,garden,,,,,,60,8,48.8609912,2.3753628
+way/628295773,Square des Oliviers,park,park,,,,,,60,7,48.8183315,2.3232639
+way/85903836,Square des Papillons,park,park,,,,,,60,7,48.8285314,2.2459804
+way/36928270,Square des Parapluies,park,park,,,,,,60,7,48.8531253,2.4489729
+way/86260472,Square des Poètes,park,park,,,https://www.paris.fr/equipements/square-des-poetes-2778,,,60,7,48.8474633,2.2555879
+way/834674045,Square des Périchaux,park,park,,24/7,https://www.paris.fr/equipements/square-des-perichaux-2506,,,60,7,48.8297529,2.2989946
+way/76910069,Square des Recollets,park,park,,24/7,https://www.paris.fr/equipements/square-des-recollets-2484,,,60,7,48.8737963,2.363602
+way/36953982,Square des Saint-Simoniens,park,park,2 Rue de la Duée,,https://www.paris.fr/lieux/square-des-saint-simoniens-2694,,,60,7,48.8706364,2.3966401
+way/853352000,Square des Saisons,park,park,,,,,,60,7,48.889849,2.251695
+way/1359865614,Square des Terrasses,park,park,,,,,,60,7,48.8837885,2.2354659
+way/53350099,Square des Tilleuls,park,park,,,,,,60,7,48.8441673,2.2431897
+way/1328356028,Square des Trois Frères Enghels,park,park,,Ouvert toute l'année (sauf intempéries) :  de 8 h à 18 h (novembre à février inclus) de 8 h à 19 h (de mars à avril inclus) de 8 h à 21 h (de mai à août inclus) de 8 h à 20 h (de septembre à octobre inclus),,,,60,7,48.8909541,2.2555311
+way/337990696,Square des Varennes,park,park,,"Apr-Sep Mo-Sa 07:00-20:00; Apr-Sep PH,Su 09:00-20:00; Oct-Mar Mo-Sa 07:00-19:00; Oct-Mar PH,Su 09:00-19:00",,,,60,7,48.8298202,2.2825687
+node/10073581805,Square des moineaux,park,park,58 Rue de la Fédération,,,,,45,7,48.8539643,2.4373041
+way/83664978,Square des Écrivains Combattants Morts pour la France,park,park,,,,,,60,7,48.8596268,2.2653877
+way/702119197,Square des États-Unis,park,park,,,,,,60,7,48.8174634,2.3165395
+way/132109828,Square du 11 Novembre,park,park,,,,,,60,7,48.8204463,2.4047536
+way/308432950,Square du 11 Novembre 1918,park,park,,,,,,60,7,48.8232159,2.2971525
+way/170855057,Square du 19 Mars 1962,park,park,,,,,,60,7,48.8709071,2.4228943
+way/810350537,Square du 21 Avril 1944,park,park,,"Oct 01-Oct Su[-1] 09:00-18:30; Oct Su[-1]-Feb 29 09:00-17:00; Mar 01-Mar Su[-1] 09:00-18:00; Mar Su[-1]-Apr 30,Sep 09:00-19:30; May-Aug 09:00-20:30, Mo-Fr 08:00-09:00; PH 08:00-09:00 closed",,,,60,7,48.8969435,2.3572744
+way/176843637,Square du 8 Mai 1945,park,park,,,,,,60,7,48.8186197,2.4112286
+way/428815425,Square du Caporal Peugeot,park,park,,,,,,60,7,48.8870259,2.2901217
+way/299806716,Square du Cardinal Petit de Julleville,park,garden,,,,,,60,8,48.8827349,2.2820601
+way/15091961,Square du Cardinal Verdier,park,park,,,,,,60,7,48.8296919,2.2940863
+way/22051814,Square du Cardinal-Wyszyński,park,park,,,,,,60,7,48.8362221,2.316288
+way/1093016344,Square du Chanoine Viollet,park,park,,,,,,60,7,48.8312619,2.3206523
+way/175928731,Square du Château du Loir,park,park,,Jan 08:00-18:00; Feb 08:00-18:00; Mar 08:00-19:00; Apr 08:00-19:00; May 08:00-21:00; Jun 08:00-21:00; Jul 08:00-21:00; Aug 08:00-21:00; Sep 08:00-20:00; Oct 08:00-20:00; Nov 08:00-18:00; Dec 08:00-18:00,,,yes,60,7,48.9003499,2.255433
+way/14507873,Square du Clos Feuquières,park,park,,,,,,60,7,48.8367392,2.2909774
+way/184938142,Square du Demi Cercle,park,park,,,,,,60,7,48.8561132,2.4438202
+way/15091888,Square du Docteur Calmette,park,park,,,,,,60,7,48.8286953,2.2978023
+way/34932377,Square du Docteur Jacques-Joseph Grancher,park,park,,Mo-Su 09:30-17:00; Jan 27-Feb 28 closed,https://mairie20.paris.fr/equipements/square-du-docteur-grancher-2721,,,60,7,48.8654226,2.394151
+way/183535184,Square du Docteur Variot,park,park,,24/7,,,,60,7,48.8761496,2.4066262
+way/457652441,Square du Général Morin,park,park,,,,,,60,7,48.8659082,2.3554625
+way/314004767,Square du Général de Gaulle,park,park,,,,,,60,7,48.8232566,2.2956164
+way/461712671,Square du Kosmos,park,park,,,,,,60,7,48.8527723,2.4672945
+way/504203922,Square du Maréchal de Lattre de Tassigny,park,park,,,,,yes,60,7,48.8480237,2.445632
+way/902416035,Square du Moulin Rouge,park,park,,,,,,60,7,48.8180768,2.4356179
+way/1031463804,Square du Nouveau Belleville,park,garden,,,,,,60,8,48.868611,2.3825314
+way/104494544,Square du Parchamp,park,park,,,,,,60,7,48.8463944,2.2364796
+way/152201427,Square du Passage Moncey,park,park,,,,,,60,7,48.8900031,2.3257301
+way/256336307,Square du Petit Arpajonnais,park,park,,,,,,60,7,48.8177734,2.3307567
+way/300328218,Square du Petit-Bois,park,park,,,,,,60,7,48.8857607,2.3926619
+way/612663889,Square du Quai de la Seine,park,park,16 Quai de la Seine,,https://www.paris.fr/equipements/square-du-quai-de-la-seine-2662,,,60,7,48.8853091,2.3721553
+way/202297815,Square du Serment de Koufra,park,park,,,,,,60,7,48.8215755,2.3231347
+way/99701607,Square du Tchad,park,park,,,,,,60,7,48.8464571,2.2555371
+way/16877048,Square du Temple- Elie Wiesel,park,park,,sunrise-sunset,,,,60,7,48.8644582,2.3607531
+way/153352605,Square du Théâtre,park,park,,Oct 01-May 31 09:00-19:00; Jun 01-Sep 30 Mo-Su 09:00-20:00,,,,60,7,48.8802474,2.2410507
+way/140496827,Square du Val d'Osne,park,garden,,,,,,60,8,48.823599,2.4235506
+way/53570787,Square du Vert Galant,park,park,,24/7,,,,60,7,48.8574038,2.3402065
+way/38821120,Square du capitaine Alfred Dreyfus,park,park,,,,,,60,7,48.8247797,2.272543
+way/245948822,Square grand Auger,park,park,1 Rue Auger,24/7,https://pratique.pantin.fr/parcs-et-jardins/parcs-et-squares,,,60,7,48.891099,2.4005743
+way/576417397,Square le corbusier,park,park,,,,,,60,7,48.8934879,2.2238552
+way/291323513,Square papa poule,park,park,,,,,,60,7,48.8541886,2.4408387
+way/777256200,Square partagé Langevin,park,park,,May-Oct Sa-Su 08:00-19:00; Nov-Apr Sa-Su 09:00-18:00; May-Oct SH 08:00-19:00; Nov-Apr SH 09:00-18:00,https://pratique.pantin.fr/parcs-et-jardins/parcs-et-squares,,,60,7,48.8894476,2.4147245
+way/103274110,Square Édouard-Detaille,park,park,,,,,,60,7,48.8377729,2.2484204
+way/15410871,Square Édouard-Vaillant,park,park,,,,,,60,7,48.8656111,2.4003002
+way/256437620,Square Élisa Borey,park,park,,,,,,60,7,48.8665478,2.3904787
+way/23981951,Square Émile Chautemps,park,park,,,,,,60,7,48.8671737,2.3538184
+way/130697131,Square Émile Cohl,park,park,,,,,,60,7,48.8420942,2.4102484
+way/95799711,Square Émile Dunois,park,park,,,,,,60,7,48.8438999,2.2431518
+way/17040699,Square Étienne Jarousse,park,park,,,,,,60,7,48.8245992,2.2921874
+way/334833609,TEP Ménilmontant,park,park,49 Boulevard de Ménilmontant,Mo-Su 12:30-21:00; Aug 11-Aug 18 closed; Sep 20-Oct 5 Mo-Su 12:00-20:00; Oct 6-Oct 12 Mo-Su 12:00-19:30; Oct 13-Oct 30 Mo-Su 13:00-19:00; Oct 31-Jan 31 Mo-Su 13:00-Sunset; Dec 24-Dec 31 closed,,,limited,60,7,48.8611652,2.387335
+way/167897709,Terrain d'aventures,park,park,,,https://terraindaventure.blogspot.fr/,,,60,7,48.8518026,2.4278557
+way/863124983,Terrain de Pêche-Mêle,park,park,,,,,,60,7,48.8577352,2.4655053
+way/671211475,Terrain de boules Boulevard de Reims,park,park,,,,,,60,7,48.8887271,2.2971561
+way/69224036,Terrasse du Passage,park,garden,,,,,,60,8,48.8751278,2.3274852
+node/7693067994,Théâtre de Verdure,park,park,,,,,,45,7,48.877012,2.2429323
+way/697607467,Tir aux Pigeons,park,park,,,https://www.paris.fr/lieux/tir-aux-pigeons-17400,,,60,7,48.8734657,2.2592058
+way/1059907938,Vive les Groues,park,garden,290 Rue de la Garenne,,https://vivelesgroues.org/,,,60,8,48.8993672,2.2295137
+way/236368242,fruitier Paris,park,park,,,,,,60,7,48.8514171,2.2950533
+way/290586931,jardin Blanche Hoschedé,park,park,,,,,,60,7,48.8740922,2.3733398
+way/570236762,jardin Louise-Weber-dite-La-Goulue,park,park,14 Rue Burq,"Oct 01-Oct Su[-1] 09:00-18:30; Oct Su[-1]-Feb 29 09:00-17:00; Mar 01-Mar Su[-1] 09:00-18:00; Mar Su[-1]-Apr 30,Sep 09:00-19:30; May-Aug 09:00-20:30, Mo-Fr 08:00-09:00; PH 08:00-09:00 closed",,,,60,7,48.8864089,2.3368967
+way/283779639,jardin du one-two-two,park,garden,,,,,,60,8,48.8716028,2.3894484
+way/539320770,Éco-jardin Majunga,park,park,,,,,,60,7,48.888574,2.2444181
+way/159360642,Écoparc des Carrières,park,park,,,,,,60,7,48.8512439,2.4677346
